@@ -1,0 +1,50 @@
+name: Match Pereira UPIT routes and stations
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/match-upit-routes.yml'
+      - 'scripts/match_upit_routes.py'
+      - 'tests/test_match_upit_routes.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-upit-layer-72
+          run-id: 48995360489
+          github-token: ${{ github.token }}
+          path: stations
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-upit-layer-73
+          run-id: 48995360489
+          github-token: ${{ github.token }}
+          path: routes
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-route-detail-research
+          run-id: 48995360489
+          github-token: ${{ github.token }}
+          path: catalogue
+      - run: python scripts/match_upit_routes.py --routes routes/wgs84_attributes.json --stations stations/wgs84_attributes.json --catalogue catalogue/route-detail.json --out artifacts/match
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-upit-route-match
+          path: artifacts/match/
+          retention-days: 7
+          if-no-files-found: warn
