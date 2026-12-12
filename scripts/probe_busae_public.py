@@ -13,6 +13,8 @@ BASE="https://pereira.busae.com/service_v5/"
 FIELDS={
     "stops/nearer-stops":{"latitude","longitude","lang"},
     "line/get-lines-info":{"stop_id","lang"},
+    "line/get-lines":{"stop_id","date_time","lang"},
+    "line/get-nearby-lines":{"latitude","longitude","lang","company_id"},
     "stops/stops-journey":{"line_id","journey_id"},
     "line/journey-polyline-v2":{"line_id","journey_id"},
     "line/get-line-timing":{"line_id","device_date","lang"},
@@ -34,7 +36,7 @@ def intid(x):
     return None
 def public_fields(x):
     # Restrict artifacts to transport fields; no account or credential values.
-    allowed={"success","error_code","data","lines","stop_id","stop_name","stop_code","latitude","longitude","sequance","line_id","line_code","line_name","line_color_code","journey_id","journey_code","journey_name","working_time","working_weekdays","mon","tue","wed","thu","fri","sat","sun","stops_data","polyline","geojson","last_route_update","schedule_time","schedule_time_type","time_control","from_time","to_time","each","stop_time","company_id","company_name","type","coordinates","geometry","features","properties","id"}
+    allowed={"success","error_code","data","lines","line","journeys","journey","companies","company","stops","stop_id","stop_name","stop_code","latitude","longitude","sequance","line_id","line_code","line_name","line_color_code","journey_id","journey_code","journey_name","working_time","working_weekdays","mon","tue","wed","thu","fri","sat","sun","stops_data","polyline","geojson","last_route_update","schedule_time","schedule_time_type","time_control","from_time","to_time","each","stop_time","company_id","company_name","type","coordinates","geometry","features","properties","id"}
     if isinstance(x,dict):return {k:public_fields(v) for k,v in x.items() if k in allowed}
     if isinstance(x,list):return [public_fields(v) for v in x]
     return x

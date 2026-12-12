@@ -1,0 +1,35 @@
+name: Follow up Busae public route discovery
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/probe_busae_followup.py'
+      - '.github/workflows/research-busae-followup.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-public-probe
+          run-id: 49021737298
+          github-token: ${{ github.token }}
+          path: source
+      - run: python -m py_compile scripts/probe_busae_public.py scripts/probe_busae_followup.py
+      - run: python scripts/probe_busae_followup.py --catalogue source/cuba-nearby.json --out artifacts/busae-followup
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-busae-route-discovery
+          path: artifacts/busae-followup/
+          retention-days: 30
