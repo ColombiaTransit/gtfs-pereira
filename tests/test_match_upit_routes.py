@@ -1,7 +1,7 @@
 import sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from match_upit_routes import match,project,line_length,number,norm
+from match_upit_routes import match,project,line_length,number,norm,corrected_name
 class MatchTests(unittest.TestCase):
     def setUp(self):
         self.rows=[{"slug":"ruta-4-altagracia","title":"Ruta 4 – Altagracia","label":"CUBA"},
@@ -22,6 +22,11 @@ class MatchTests(unittest.TestCase):
     def test_projection(self):
         self.assertEqual(project((10,5),[(0,0),(20,0),(20,20)]),(5,10))
         self.assertEqual(line_length([(0,0),(3,4)]),5)
+    def test_pinned_name_corrections(self):
+        for oid,raw,expected in [(12,"Ruta 19 - Montel?bano","Ruta 19 - Montelíbano"),(15,"Ruta 16 - Mil?n","Ruta 16 - Milán"),(23,"Ruta 12 - Boquer?n","Ruta 12 - Boquerón"),(28,"Ruta 9 - San Joaqu?n","Ruta 9 - San Joaquín")]:
+            self.assertEqual(corrected_name(oid,raw),expected)
+        with self.assertRaises(ValueError):corrected_name(23,"Changed")
+        self.assertEqual(corrected_name(999,"Boquer?n"),"Boquer?n")
     def test_normalization(self):
         self.assertEqual(norm("Joaquín"),"JOAQUIN")
         self.assertEqual(number("Ruta 04"),"4")
