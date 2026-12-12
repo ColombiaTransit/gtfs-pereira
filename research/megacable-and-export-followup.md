@@ -35,3 +35,17 @@ Official operator environmental portal identifies seven TPC operators in the 201
 Use as documentary lead, not evidence of route-specific assignments or current concession status. 
 
 Next: review Overpass and export artifacts, investigate historical maps and official service plans, identify public reusable KMZ/ordered stops from operator. No timetable or shape changes.
+
+## Run 48997584854 — results
+
+https://github.com/ColombiaTransit/gtfs-pereira/actions/runs/48997584854
+Both jobs successful, 18 tests passed. Exports: Primavera Asul and La Virginia return HTTP 403 for all three formats. Molivento KML is malformed (279 bytes), KMZ not a ZIP (40 bytes), shapefile HTTP 500. No usable bus geometry.
+
+Overpass returned 25 elements; raw SHA-256 831753aff3008f3497b8244cf2934abbb0d977aff4286fd39422583f3b73e764. Megacable gondola way 661036179 (22 geometry points; oneway=no; duration=14, capacity=1400, occupancy=10, OSM tags not independently verified). Four station building polygons: Olaya Herrera 909873373, Terminal 909873374, UTP 909873375, Las Brisas 909873378. Fourteen mapped pylon nodes, compared to 21 reported by municipality. Exclude unrelated zip lines and unnamed gondola way 1432390003 unless separately proven related. No cable routing relation found. Review full alignment and station-to-line order before generating GTFS. OSM attribution and ODbL apply. Raw artifacts have 30-day retention; no permanent raw data committed in this step.
+
+## Additional evidence
+- Official contingency plan for 15 August 2026 explicitly lists Primavera Azul, Molivento and La Virginia: https://www.pereira.gov.co/publicaciones/11293/megabus-inicia-este-sabado-una-prueba-operativa-para-avanzar-en-la-reactivacion-progresiva-del-servicio/ . This verifies named services at that date, not current alignments or current schedule.
+- Dosquebradas report 26 August identifies Primavera Azul and Molivento among 12 active feeders, 18 buses total, 05:00–20:00 contingency window. No route-specific headways: https://www.dosquebradas.gov.co/web/dosquebradas/ciudad/sala-de-prensa/noticias/303-vigencia-2026/10011-dosquebradas-recupera-12-rutas-alimentadoras-de-megabus-mientras-avanza-la-evaluacion-para-el-retorno-de-los-articulados
+- Operator's entity page describes Villa Santana–centre trip as 20 minutes, versus OSM duration tag 14. Do not select either as verified stop-to-stop timetable without further evidence: https://megabus.gov.co/conoce-nuestra-entidad/
+- Environmental portal links a map of operator and station locations: https://sites.google.com/megabus.gov.co/siamegabus/inicio . Investigate underlying public map as additional station evidence.
+- Public third-party listings exist for all three missing routes but not imported; prioritize operator and public-authority data.
