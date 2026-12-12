@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/match-upit-routes.yml'
       - 'scripts/match_upit_routes.py'
+      - 'scripts/probe_missing_route_datasets.py'
       - 'tests/test_match_upit_routes.py'
 permissions:
   contents: read
@@ -46,5 +47,23 @@ jobs:
         with:
           name: pereira-upit-route-match
           path: artifacts/match/
+          retention-days: 7
+          if-no-files-found: warn
+  missing-routes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/probe_missing_route_datasets.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-missing-route-datasets
+          path: artifacts/missing-routes/
           retention-days: 7
           if-no-files-found: warn
