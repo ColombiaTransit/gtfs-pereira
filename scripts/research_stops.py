@@ -7,6 +7,7 @@ import json
 import math
 from pathlib import Path
 import re
+import time
 from urllib.parse import urlencode
 import xml.etree.ElementTree as ET
 from match_upit_routes import load, attrs, norm, xy, distance, project, ROUTES_SHA, STATIONS_SHA
@@ -36,27 +37,61 @@ def save(path,obj):path.write_text(json.dumps(obj,ensure_ascii=False,indent=2),e
 def write_csv(path,rows,fields):
     with path.open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore");w.writeheader();w.writerows(rows)
+def fetch_query(query_text, attempts, label, rounds=3):
+    for attempt in range(rounds):
+        for url in ENDPOINTS:
+            try:
+                raw,_=fetch(url,urlencode({"data":query_text}).encode(),120)
+                obj=json.loads(raw)
+                if obj.get("remark"):raise ValueError(str(obj["remark"]))
+                if not isinstance(obj.get("elements"),list):raise ValueError("Invalid elements")
+                return raw,obj,url
+            except Exception as e:
+                attempts.append({"query":label,"round":attempt+1,"endpoint":url,"error":str(e)})
+        if attempt+1<rounds:time.sleep(10*(attempt+1))
+    raise RuntimeError(f"No complete Overpass result for {label}")
+
+def tiles(bbox):
+    s,w,n,e=map(float,bbox.split(","))
+    midlat=(s+n)/2;midlon=(w+e)/2
+    return [f"{a:.6f},{b:.6f},{c:.6f},{d:.6f}" for a,b,c,d in [
+        (s,w,midlat,midlon),(s,midlon,midlat,e),
+        (midlat,w,n,midlon),(midlat,midlon,n,e)]]
+
 def query(kind):
     out=ROOT/kind;out.mkdir(parents=True,exist_ok=True)
     (out/"query.overpassql").write_text(QUERIES[kind])
-    attempts=[]
-    for url in ENDPOINTS:
+    attempts=[];sources=[]
+    try:
         try:
-            raw,_=fetch(url,urlencode({"data":QUERIES[kind]}).encode(),120)
-            obj=json.loads(raw)
-            if obj.get("remark"):raise ValueError(str(obj["remark"]))
-            elements=obj["elements"]
-            if not isinstance(elements,list):raise ValueError("Invalid elements")
-            (out/"raw.json").write_bytes(raw)
-            report={"kind":kind,"endpoint":url,"sha256":hashlib.sha256(raw).hexdigest(),"elements":len(elements),"types":dict(Counter(e["type"] for e in elements)),"attempts":attempts,"attribution":"© OpenStreetMap contributors; ODbL"}
-            if kind=="routes":
-                report["relations"]=[{"id":e["id"],"name":e.get("tags",{}).get("name"),"ref":e.get("tags",{}).get("ref"),"operator":e.get("tags",{}).get("operator"),"network":e.get("tags",{}).get("network"),"from":e.get("tags",{}).get("from"),"to":e.get("tags",{}).get("to"),"members":len(e.get("members",[])),"stop_members":sum(is_stop_role(m.get("role","")) for m in e.get("members",[]))} for e in elements if e["type"]=="relation"]
-            save(out/"summary.json",report)
-            print("PEREIRA_OSM",json.dumps(report,ensure_ascii=False),flush=True)
-            return
-        except Exception as e:attempts.append({"endpoint":url,"error":str(e)})
-    save(out/"summary.json",{"kind":kind,"attempts":attempts})
-    raise RuntimeError(f"No complete Overpass {kind} response: {attempts}")
+            raw,obj,url=fetch_query(QUERIES[kind],attempts,kind,rounds=2)
+            sources.append({"endpoint":url,"sha256":hashlib.sha256(raw).hexdigest(),"query":kind})
+            (out/"source-full.json").write_bytes(raw)
+        except RuntimeError:
+            if kind!="stops":raise
+            merged={}
+            for i,bbox in enumerate(tiles(BBOX)):
+                q=QUERIES[kind].replace(BBOX,bbox)
+                label=f"tile-{i}"
+                (out/f"{label}.overpassql").write_text(q)
+                raw,part,url=fetch_query(q,attempts,label,rounds=2)
+                (out/f"{label}.json").write_bytes(raw)
+                sources.append({"endpoint":url,"sha256":hashlib.sha256(raw).hexdigest(),"query":label,"bbox":bbox})
+                for e in part["elements"]:
+                    merged[(e["type"],e["id"])]=e
+                if i<3:time.sleep(5)
+            obj={"elements":list(merged.values()),"source":"merged complete Overpass tiles"}
+            raw=json.dumps(obj,ensure_ascii=False).encode()
+        elements=obj["elements"]
+        (out/"raw.json").write_bytes(raw)
+        report={"kind":kind,"sources":sources,"sha256":hashlib.sha256(raw).hexdigest(),"elements":len(elements),"types":dict(Counter(e["type"] for e in elements)),"attempts":attempts,"attribution":"© OpenStreetMap contributors; ODbL"}
+        if kind=="routes":
+            report["relations"]=[{"id":e["id"],"name":e.get("tags",{}).get("name"),"ref":e.get("tags",{}).get("ref"),"operator":e.get("tags",{}).get("operator"),"network":e.get("tags",{}).get("network"),"from":e.get("tags",{}).get("from"),"to":e.get("tags",{}).get("to"),"members":len(e.get("members",[])),"stop_members":sum(is_stop_role(m.get("role","")) for m in e.get("members",[]))} for e in elements if e["type"]=="relation"]
+        save(out/"summary.json",report)
+        print("PEREIRA_OSM",json.dumps(report,ensure_ascii=False),flush=True)
+    except Exception as e:
+        save(out/"summary.json",{"kind":kind,"attempts":attempts,"sources":sources,"error":str(e)})
+        raise
 def is_stop_role(role):
     return role in {"stop","stop_entry_only","stop_exit_only","platform","platform_entry_only","platform_exit_only"}
 def name_key(s):
