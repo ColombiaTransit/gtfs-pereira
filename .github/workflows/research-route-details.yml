@@ -1,0 +1,38 @@
+name: Research Pereira route details and station data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/research-route-details.yml'
+      - 'scripts/research_route_details.py'
+      - 'tests/test_research_route_details.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  details:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-source-inventory
+          run-id: 48994322579
+          github-token: ${{ github.token }}
+          path: catalogue
+      - run: python scripts/research_route_details.py --catalogue catalogue/official-route-links.csv
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-route-detail-research
+          path: artifacts/route-detail/
+          retention-days: 7
+          if-no-files-found: warn
