@@ -1,10 +1,7 @@
 name: Follow up Busae public route discovery
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - 'scripts/probe_busae_followup.py'
-      - '.github/workflows/research-busae-followup.yml'
+
 permissions:
   contents: read
   actions: read

@@ -1,11 +1,7 @@
 name: Collect published Busae feeder patterns
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - 'scripts/collect_busae_feeders.py'
-      - 'tests/test_collect_busae_feeders.py'
-      - '.github/workflows/collect-busae-feeders.yml'
+
 permissions:
   contents: read
   actions: read
