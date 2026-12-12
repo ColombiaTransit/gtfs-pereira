@@ -1,0 +1,40 @@
+name: Audit Pereira directional way continuity and platform sequence
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/audit-directional-patterns.yml'
+      - 'scripts/audit_directional_patterns.py'
+      - 'tests/test_audit_directional_patterns.py'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-directional-patterns.yml'
+      - 'scripts/audit_directional_patterns.py'
+      - 'tests/test_audit_directional_patterns.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-original-relation-patterns
+          run-id: 49000311372
+          github-token: ${{ github.token }}
+          path: source
+      - run: python scripts/audit_directional_patterns.py --source source --out artifacts/directional
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pereira-directional-audit
+          path: artifacts/directional/
+          retention-days: 30
