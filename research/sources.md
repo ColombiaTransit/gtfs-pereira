@@ -1,0 +1,25 @@
+# Initial source register — 2026-12-12
+
+## Nominal Megabús catalogue
+https://megabus.gov.co/rutas/ : 43 entries including three trunk services and Megacable; 38 stations and 3.4 km of cable shown. Route numbers can recur in different basins, e.g. feeder 4 Altagracia (Cuba) and feeder 4 Camilo Torres (Dosquebradas); use stable scoped IDs. Catalogue counts are not current operating counts.
+https://archivo.megabus.gov.co/index.php/servicios/rutas : older route descriptions, usable for historical alignment comparison.
+https://megabus.gov.co/ruta/megacable/ : station sequence Parque Olaya Herrera — Terminal de Transportes — UTP — Las Brisas, reverse in the other direction. Station coordinates and current operating times still needed.
+https://mintransporte.gov.co/publicaciones/11642/megabus-pereira/ : older official benchmark: 3 trunk routes, 40 feeder/associated routes, 38 stations, 2 interchanges, 16.15 km segregated corridors; do not reconcile the older count with the current website without a route-level comparison.
+
+## Geometry
+https://gis.upit.gov.co/wa_server/rest/services/Transporte/Masivo/MapServer/72 : Estaciones_MEGABUS, point geometry, fields objectid, name, descriptio.
+https://gis.upit.gov.co/wa_server/rest/services/Transporte/Masivo/MapServer/73 : RUTAS_PEREIRA, polyline, fields objectid, name, tipo. Both layers advertise GeoJSON query support. Query count and attribute inventory first. Actual feature queries could not be verified using web retrieval. No reuse license independently confirmed. Compare route names, dates, direction and geometry with official current catalogue; do not assume these layers contain all feeder stops or current routes.
+https://www.pereira.gov.co/publicaciones/3342/datos-abiertos/ : municipal open-data catalogue lists Megabús stations, including projected future infrastructure. Separate existing from planned stations.
+
+## Operational changes
+https://megabus.gov.co/megabus-presento-balance-de-gestion-y-avances-en-la-recuperacion-de-los-sistemas-de-transporte-tras-el-sismo-del-10-de-agosto/ : official report 2026-11-12 describes post-earthquake recovery. Separate nominal catalogue from temporarily effective operations.
+https://www.dosquebradas.gov.co/web/dosquebradas/ciudad/sala-de-prensa/noticias/303-vigencia-2026/10011-dosquebradas-recupera-12-rutas-alimentadoras-de-megabus-mientras-avanza-la-evaluacion-para-el-retorno-de-los-articulados : 2026-08-26 reported 12 feeders with 18 buses, operating 05:00–20:00; historical contingency snapshot only.
+https://ciudadregion.com/regiones/risaralda/pereira/rutas-megabus-pereira-reactivan-operacion-parcial-terremoto : 2026-12-01 reported partial return of routes 1 and 3 on November 30; route 2 not yet restored at publication. Verify subsequent official announcements before choosing a service calendar.
+
+## Conventional TPC
+https://cooperativaurbanospereira.com/ : operator website includes frequency evidence; collect route-specific service descriptions next.
+https://www.coopsanfernando.coop/es/quienes-somos-PG9 : operator in AMCO.
+https://www.pulzo.com/nacion/transporte-publico-gratis-en-pereira-dosquebradas-para-elecciones-2026-PP5084495A : report of March 2026 special election routes identifies seven participating operators (Cañarte, Urbanos Superbuses, Líneas Pereiranas, Cooperativa Urbanos Pereira, Cooperativa San Fernando, Transperla del Otún, Transportes Servilujo). Not a complete route or operator assignment register; election services are out of baseline scope.
+https://publicacionesprocesales.ramajudicial.gov.co/c/document_library/get_file?groupId=6098902&uuid=ce099ffd-4b49-502e-10df-6075251a5b72 : metropolitan gazette with route operating conditions and historical resolutions, indexed only; obtain full acts, verify dates and superseding amendments before encoding.
+
+Next: compare catalogue and GIS inventories; inspect current announcements, station/stop data and geometry. Then recover day types, operating hours and frequencies; seek AMCO legal route register and operator allocation for TPC. No generated GTFS or verified reuse approval at this stage.
