@@ -23,3 +23,7 @@ https://www.pulzo.com/nacion/transporte-publico-gratis-en-pereira-dosquebradas-p
 https://publicacionesprocesales.ramajudicial.gov.co/c/document_library/get_file?groupId=6098902&uuid=ce099ffd-4b49-502e-10df-6075251a5b72 : metropolitan gazette with route operating conditions and historical resolutions, indexed only; obtain full acts, verify dates and superseding amendments before encoding.
 
 Next: compare catalogue and GIS inventories; inspect current announcements, station/stop data and geometry. Then recover day types, operating hours and frequencies; seek AMCO legal route register and operator allocation for TPC. No generated GTFS or verified reuse approval at this stage.
+
+## Inventory run #1 and direct geometry follow-up
+
+Run 48994322579 found 43 unique official catalogue URLs. Both UPIT attribute requests timed out. The maintainer supplied exact REST query form URLs for layers 72 and 73 on 12 December 2026. Preserve the full query parameters in scripts/probe_upit_geometry.py and test each layer independently. Also request all attributes and outSR=4326 explicitly; the original query leaves outFields and outSR empty. Retain the native spatial reference and detect multipart paths, invalid points and transfer limits. Do not equate GIS features with operating routes or individual platforms. Direct web access to both supplied URLs failed; runner access remains to be verified.
