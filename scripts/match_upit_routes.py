@@ -13,6 +13,20 @@ ROUTES_SHA="7f70bbc3b25a29b64afc3d416f1d6b0fad873cab8ca370f17e5e66ec7a8ca7fa"
 STATIONS_SHA="803ea5702cc657e807079f0fc84a98506477731af6eb20478fa0204191f26b7f"
 SCALE=(111195*math.cos(math.radians(4.8)),111195)
 THRESHOLDS=(15,30,50,100)
+# Explicit corrections of damaged names in the pinned UPIT response.
+# Apply only to the exact observed object ID and raw string.
+NAME_CORRECTIONS={
+    12:("Ruta 19 - Montel?bano","Ruta 19 - Montelíbano"),
+    15:("Ruta 16 - Mil?n","Ruta 16 - Milán"),
+    23:("Ruta 12 - Boquer?n","Ruta 12 - Boquerón"),
+    28:("Ruta 9 - San Joaqu?n","Ruta 9 - San Joaquín"),
+}
+def corrected_name(objectid,name):
+    pair=NAME_CORRECTIONS.get(objectid)
+    if pair:
+        if name!=pair[0]:raise ValueError("Pinned damaged name changed")
+        return pair[1]
+    return name
 def norm(value):
     return " ".join(re.findall(r"[A-Z0-9]+",unicodedata.normalize("NFKD",str(value)).encode("ascii","ignore").decode().upper()))
 def key(value):
@@ -103,7 +117,8 @@ def main():
         if len(paths)!=1 or len(paths[0])<2:raise ValueError("Unexpected geometry structure")
         points=paths[0];line=[xy(p) for p in points]
         length=line_length(line);gap=distance(line[0],line[-1])
-        result=match(at["name"],at.get("tipo",""),catalogue)
+        name=corrected_name(at["objectid"],at["name"])
+        result=match(name,at.get("tipo",""),catalogue)
         if result["status"]=="unique_identity_candidate":
             claims[result["candidates"][0]["slug"]].append(at["objectid"])
         near=[]
@@ -112,7 +127,7 @@ def main():
             if offset<=100:
                 near.append({"station_id":sid,"station_name":name,"distance_m":round(offset,2),"along_m":round(chain,2)})
         near.sort(key=lambda x:x["along_m"])
-        row={"objectid":at["objectid"],"name":at["name"],"type":at.get("tipo"),"points":len(points),
+        row={"objectid":at["objectid"],"name":at["name"],"matched_name":name,"type":at.get("tipo"),"points":len(points),
              "length_m":round(length,2),"endpoint_gap_m":round(gap,2),"closed_within_50m":gap<=50,
              "duplicate_adjacent_points":sum(x==y for x,y in zip(points,points[1:])),
              "start":points[0],"end":points[-1],
