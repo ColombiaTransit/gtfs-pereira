@@ -27,3 +27,11 @@ Next: compare catalogue and GIS inventories; inspect current announcements, stat
 ## Inventory run #1 and direct geometry follow-up
 
 Run 48994322579 found 43 unique official catalogue URLs. Both UPIT attribute requests timed out. The maintainer supplied exact REST query form URLs for layers 72 and 73 on 12 December 2026. Preserve the full query parameters in scripts/probe_upit_geometry.py and test each layer independently. Also request all attributes and outSR=4326 explicitly; the original query leaves outFields and outSR empty. Retain the native spatial reference and detect multipart paths, invalid points and transfer limits. Do not equate GIS features with operating routes or individual platforms. Direct web access to both supplied URLs failed; runner access remains to be verified.
+
+## Run #2 — recovered geometry and catalogue, 2026-12-12
+
+https://github.com/ColombiaTransit/gtfs-pereira/actions/runs/48995360489 : both exact maintainer-supplied geometry queries and the explicit WGS84 variants succeeded. Layer 73: 39 named singlepart polylines, 3 Troncal and 36 Ruta; layer 72: 40 named station points. Explicit outFields=* variants include unique object IDs. Both layers EPSG:4326, no reported transfer-limit flag. WGS84 response digests are pinned in scripts/match_upit_routes.py. The exact queries without outFields omitted object IDs and type attributes. The 39 feature count is not evidence that 39 distinct services are matched to the 43-entry official catalogue. Compare identities and direction/closure first.
+
+All 43 route detail pages returned explicit Ida/Regreso text under the parser, with no detected downloadable resources or frequency evidence. Inspect those extracted descriptions before treating them as complete itineraries. The Socrata dataset w6sc-6cef has 143 records, 40 existing and 103 projected, no geographic fields or station names, metadata license CC_40_BY_SA. It is not a station coordinate source and its license must not be automatically applied to the separate UPIT GIS data.
+
+Next audit: normalized identity candidates by scoped name and route type, closure and length screening, and station-to-shape proximity only. Use temporary artifacts from run #2 and verify raw digests. No boarding or operating service inferred from proximity.
