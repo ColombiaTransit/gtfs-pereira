@@ -11,6 +11,7 @@ from urllib.request import Request, build_opener, HTTPRedirectHandler
 
 BASE="https://pereira.busae.com/service_v5/"
 FIELDS={
+    "user/get-company-data-offline-v2":{"company_id"},
     "stops/nearer-stops":{"latitude","longitude","lang"},
     "line/get-lines-info":{"stop_id","lang"},
     "line/get-lines":{"stop_id","date_time","lang"},
