@@ -1,0 +1,85 @@
+name: Research Pereira stops and OSM bus route relations
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/research-stops.yml'
+      - 'scripts/research_stops.py'
+      - 'tests/test_research_stops.py'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/research-stops.yml'
+      - 'scripts/research_stops.py'
+      - 'tests/test_research_stops.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  osm:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        kind: [stops, routes]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/research_stops.py ${{ matrix.kind }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-osm-${{ matrix.kind }}
+          path: artifacts/stop-research/
+          retention-days: 30
+  audit:
+    needs: osm
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-upit-layer-72
+          run-id: 48995360489
+          github-token: ${{ github.token }}
+          path: source/stations
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-upit-layer-73
+          run-id: 48995360489
+          github-token: ${{ github.token }}
+          path: source/shapes
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-official-map-environment
+          run-id: 48998265561
+          github-token: ${{ github.token }}
+          path: source/kml
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-osm-stops
+          path: source/osm-stops
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-osm-routes
+          path: source/osm-routes
+      - run: python scripts/research_stops.py audit --stations source/stations/wgs84_attributes.json --shapes source/shapes/wgs84_attributes.json --kml source/kml/environment/1gnWBYHHPKpqK-1JcU7MbuEXwc8oBknc.kml --osm source/osm-stops/stops/raw.json --relations source/osm-routes/routes/raw.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-stop-source-audit
+          path: artifacts/stop-research/audit/
+          retention-days: 30
