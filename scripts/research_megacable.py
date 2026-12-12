@@ -21,7 +21,7 @@ QUERY = f'''[out:json][timeout:60];
 );
 out geom;
 '''
-ENDPOINTS = ("https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter")
+from private_overpass import query_overpass
 def fetch(url, data=None, timeout=40):
     req = urllib.request.Request(url, data=data, headers={"User-Agent":"ColombiaTransit-Pereira-research/1.0", "Accept":"*/*"})
     with urllib.request.urlopen(req, timeout=timeout) as response:
@@ -33,24 +33,17 @@ def write_json(path, obj): path.write_text(json.dumps(obj, ensure_ascii=False, i
 def cable():
     out=ROOT/"overpass"; out.mkdir(parents=True,exist_ok=True)
     (out/"query.overpassql").write_text(QUERY)
-    attempts=[]
-    for url in ENDPOINTS:
-        try:
-            raw,ctype=fetch(url, urlencode({"data":QUERY}).encode(), 85)
-            obj=json.loads(raw)
-            if "remark" in obj: raise ValueError(str(obj["remark"]))
-            elements=obj["elements"]
-            summary=[{"type":e["type"],"id":e["id"],"tags":e.get("tags",{}),"lat":e.get("lat"),"lon":e.get("lon"),"geometry_points":len(e.get("geometry",[])),"members":len(e.get("members",[]))} for e in elements]
-            (out/"raw.json").write_bytes(raw)
-            report={"endpoint":url,"sha256":digest(raw),"count":len(elements),"elements":summary,"attempts":attempts,"attribution":"© OpenStreetMap contributors; ODbL"}
-            write_json(out/"summary.json",report)
-            print("PEREIRA_OVERPASS",json.dumps(report,ensure_ascii=False),flush=True)
-            return
-        except Exception as exc:
-            attempts.append({"endpoint":url,"error":str(exc)})
-    write_json(out/"summary.json",{"attempts":attempts})
-    print("PEREIRA_OVERPASS_FAILED",json.dumps(attempts),flush=True)
-    raise RuntimeError("No complete Overpass result")
+    try:
+        raw,obj=query_overpass(QUERY)
+        elements=obj["elements"]
+        summary=[{"type":e["type"],"id":e["id"],"tags":e.get("tags",{}),"lat":e.get("lat"),"lon":e.get("lon"),"geometry_points":len(e.get("geometry",[])),"members":len(e.get("members",[]))} for e in elements]
+        (out/"raw.json").write_bytes(raw)
+        report={"endpoint":"private API_OVERPASS","sha256":digest(raw),"count":len(elements),"elements":summary,"attribution":"© OpenStreetMap contributors; ODbL"}
+        write_json(out/"summary.json",report)
+        print("PEREIRA_OVERPASS",json.dumps(report,ensure_ascii=False),flush=True)
+    except Exception as exc:
+        write_json(out/"summary.json",{"endpoint":"private API_OVERPASS","error":str(exc)})
+        raise
 def inspect_kml(raw):
     root=ET.fromstring(raw)
     if root.tag.split("}")[-1]!="kml": raise ValueError("Not KML")

@@ -5,12 +5,16 @@ on:
     paths:
       - '.github/workflows/research-stops.yml'
       - 'scripts/research_stops.py'
+      - 'scripts/private_overpass.py'
+      - 'tests/test_private_overpass.py'
       - 'tests/test_research_stops.py'
   push:
     branches: [main]
     paths:
       - '.github/workflows/research-stops.yml'
       - 'scripts/research_stops.py'
+      - 'scripts/private_overpass.py'
+      - 'tests/test_private_overpass.py'
       - 'tests/test_research_stops.py'
 permissions:
   contents: read
@@ -23,7 +27,7 @@ jobs:
       matrix:
         kind: [stops, routes]
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
@@ -32,7 +36,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -v
-      - run: python scripts/research_stops.py ${{ matrix.kind }}
+      - run: python -m pip install requests
+      - name: Query configured private Overpass or export source
+        env:
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
+        run: |
+          if [ -n "$API_OVERPASS" ]; then echo "::add-mask::$API_OVERPASS"; fi
+          python scripts/research_stops.py ${{ matrix.kind }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:

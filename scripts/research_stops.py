@@ -8,10 +8,9 @@ import math
 from pathlib import Path
 import re
 import time
-from urllib.parse import urlencode
 import xml.etree.ElementTree as ET
 from match_upit_routes import load, attrs, norm, xy, distance, project, ROUTES_SHA, STATIONS_SHA
-from research_megacable import fetch, ENDPOINTS
+from private_overpass import query_overpass, PrivateOverpassAccessError, interpreter_url
 
 ROOT=Path("artifacts/stop-research")
 # Includes La Virginia, Puerto Caldas, Pereira, Dosquebradas and eastern feeders.
@@ -37,19 +36,13 @@ def save(path,obj):path.write_text(json.dumps(obj,ensure_ascii=False,indent=2),e
 def write_csv(path,rows,fields):
     with path.open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore");w.writeheader();w.writerows(rows)
-def fetch_query(query_text, attempts, label, rounds=3):
-    for attempt in range(rounds):
-        for url in ENDPOINTS:
-            try:
-                raw,_=fetch(url,urlencode({"data":query_text}).encode(),120)
-                obj=json.loads(raw)
-                if obj.get("remark"):raise ValueError(str(obj["remark"]))
-                if not isinstance(obj.get("elements"),list):raise ValueError("Invalid elements")
-                return raw,obj,url
-            except Exception as e:
-                attempts.append({"query":label,"round":attempt+1,"endpoint":url,"error":str(e)})
-        if attempt+1<rounds:time.sleep(10*(attempt+1))
-    raise RuntimeError(f"No complete Overpass result for {label}")
+def fetch_query(query_text, attempts, label, rounds=3, allow_empty=False):
+    try:
+        raw,obj=query_overpass(query_text,allow_empty=allow_empty,rounds=rounds)
+        return raw,obj,"private API_OVERPASS"
+    except RuntimeError as e:
+        attempts.append({"query":label,"endpoint":"private API_OVERPASS","error":str(e)})
+        raise
 
 def tiles(bbox):
     s,w,n,e=map(float,bbox.split(","))
@@ -62,11 +55,14 @@ def query(kind):
     out=ROOT/kind;out.mkdir(parents=True,exist_ok=True)
     (out/"query.overpassql").write_text(QUERIES[kind])
     attempts=[];sources=[]
+    interpreter_url()
     try:
         try:
             raw,obj,url=fetch_query(QUERIES[kind],attempts,kind,rounds=2)
             sources.append({"endpoint":url,"sha256":hashlib.sha256(raw).hexdigest(),"query":kind})
             (out/"source-full.json").write_bytes(raw)
+        except PrivateOverpassAccessError:
+            raise
         except RuntimeError:
             if kind!="stops":raise
             merged={}
@@ -74,7 +70,7 @@ def query(kind):
                 q=QUERIES[kind].replace(BBOX,bbox)
                 label=f"tile-{i}"
                 (out/f"{label}.overpassql").write_text(q)
-                raw,part,url=fetch_query(q,attempts,label,rounds=2)
+                raw,part,url=fetch_query(q,attempts,label,rounds=2,allow_empty=True)
                 (out/f"{label}.json").write_bytes(raw)
                 sources.append({"endpoint":url,"sha256":hashlib.sha256(raw).hexdigest(),"query":label,"bbox":bbox})
                 for e in part["elements"]:
