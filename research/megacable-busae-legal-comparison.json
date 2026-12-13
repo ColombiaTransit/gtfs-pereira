@@ -1,0 +1,249 @@
+{
+  "status": "offline_geometry_comparison_not_publication_approval",
+  "source_artifacts": {
+    "busae": 16637079950,
+    "geometry": 16662169969,
+    "osm_inventory": 16627446498,
+    "cable_station": 16627169569
+  },
+  "method": "Local planar approximation lon*110806,lat*111195; lengths sum selected directional geometry, offsets nearest segment (not ordered). Existing stops preserved. Source names and endpoint IDs, not independent road-by-road match.",
+  "las_brisas": {
+    "busae_stop_id": 18258,
+    "osm_station_way": 909873378,
+    "stop_to_polygon_centroid_m": 2,
+    "patterns_with_terminal": 10
+  },
+  "lines": [
+    {
+      "line_id": 5659,
+      "name": "Guayabal",
+      "legal_ref": "61",
+      "ref_2025": "32",
+      "legal_length_km": 3.92,
+      "pair_m": 3730.9,
+      "relative_length_difference_percent": -4.8,
+      "journeys": [
+        {
+          "journey_id": 9292,
+          "stop_count": 9,
+          "first_stop_id": 18258,
+          "last_stop_id": 19607,
+          "length_m": 1878,
+          "max_nearest_offset_m": 23.2
+        },
+        {
+          "journey_id": 9835,
+          "stop_count": 10,
+          "first_stop_id": 19607,
+          "last_stop_id": 18258,
+          "length_m": 1853,
+          "max_nearest_offset_m": 23.2
+        }
+      ],
+      "match_status": "name_terminal_length_candidate",
+      "current_service_verified": false
+    },
+    {
+      "line_id": 7983,
+      "name": "Remanso",
+      "legal_ref": "62",
+      "ref_2025": "31",
+      "legal_length_km": 3.3,
+      "pair_m": 3334.3,
+      "relative_length_difference_percent": 1,
+      "journeys": [
+        {
+          "journey_id": 9791,
+          "stop_count": 8,
+          "first_stop_id": 19592,
+          "last_stop_id": 18258,
+          "length_m": 1787,
+          "max_nearest_offset_m": 20
+        },
+        {
+          "journey_id": 9824,
+          "stop_count": 10,
+          "first_stop_id": 18258,
+          "last_stop_id": 19592,
+          "length_m": 1548,
+          "max_nearest_offset_m": 19.9
+        }
+      ],
+      "match_status": "name_terminal_length_candidate",
+      "current_service_verified": false
+    },
+    {
+      "line_id": 5660,
+      "name": "Tokio",
+      "legal_ref": "63",
+      "ref_2025": "33",
+      "legal_length_km": 2.54,
+      "pair_m": 2558,
+      "relative_length_difference_percent": 0.7,
+      "journeys": [
+        {
+          "journey_id": 9293,
+          "stop_count": 8,
+          "first_stop_id": 18258,
+          "last_stop_id": 19624,
+          "length_m": 1123,
+          "max_nearest_offset_m": 19.6
+        },
+        {
+          "journey_id": 9834,
+          "stop_count": 8,
+          "first_stop_id": 19624,
+          "last_stop_id": 18258,
+          "length_m": 1435,
+          "max_nearest_offset_m": 22.8
+        }
+      ],
+      "match_status": "name_terminal_length_candidate",
+      "current_service_verified": false
+    },
+    {
+      "line_id": 5661,
+      "name": "Margaritas - Otoño",
+      "legal_ref": "64",
+      "ref_2025": null,
+      "legal_length_km": 4.43,
+      "pair_m": 4074.1,
+      "relative_length_difference_percent": -8,
+      "journeys": [
+        {
+          "journey_id": 9294,
+          "stop_count": 12,
+          "first_stop_id": 18258,
+          "last_stop_id": 19639,
+          "length_m": 1625,
+          "max_nearest_offset_m": 22.5
+        },
+        {
+          "journey_id": 9832,
+          "stop_count": 12,
+          "first_stop_id": 19639,
+          "last_stop_id": 18258,
+          "length_m": 2450,
+          "max_nearest_offset_m": 22.5
+        }
+      ],
+      "match_status": "name_terminal_length_candidate",
+      "current_service_verified": false
+    },
+    {
+      "line_id": 5662,
+      "name": "Monserrate_Canceles",
+      "legal_ref": "65",
+      "ref_2025": null,
+      "legal_length_km": null,
+      "legal_variant_lengths_km": [
+        4.59,
+        5.64
+      ],
+      "pair_m": 5197.2,
+      "relative_length_difference_percent": null,
+      "journeys": [
+        {
+          "journey_id": 9295,
+          "stop_count": 12,
+          "first_stop_id": 19664,
+          "last_stop_id": 18258,
+          "length_m": 2370,
+          "max_nearest_offset_m": 22.5
+        },
+        {
+          "journey_id": 9833,
+          "stop_count": 15,
+          "first_stop_id": 18258,
+          "last_stop_id": 19664,
+          "length_m": 2827,
+          "max_nearest_offset_m": 22.5
+        }
+      ],
+      "match_status": "family_match_variant_conflict",
+      "current_service_verified": false
+    },
+    {
+      "line_id": 5654,
+      "name": "Málaga",
+      "legal_ref": null,
+      "ref_2025": null,
+      "legal_length_km": null,
+      "pair_m": 25918.3,
+      "relative_length_difference_percent": null,
+      "journeys": [
+        {
+          "journey_id": 9287,
+          "stop_count": 30,
+          "first_stop_id": 19551,
+          "last_stop_id": 18267,
+          "length_m": 7293,
+          "max_nearest_offset_m": 6.7
+        },
+        {
+          "journey_id": 9836,
+          "stop_count": 30,
+          "first_stop_id": 18267,
+          "last_stop_id": 19551,
+          "length_m": 18626,
+          "max_nearest_offset_m": 6.6
+        }
+      ],
+      "match_status": "outside_022_not_cable_feeder",
+      "current_service_verified": false
+    },
+    {
+      "line_id": 7982,
+      "name": "Mirador de Llano Grande",
+      "legal_ref": null,
+      "ref_2025": null,
+      "legal_length_km": null,
+      "pair_m": 18099.9,
+      "relative_length_difference_percent": null,
+      "journeys": [
+        {
+          "journey_id": 9790,
+          "stop_count": 18,
+          "first_stop_id": 19787,
+          "last_stop_id": 19520,
+          "length_m": 8796,
+          "max_nearest_offset_m": 9.9
+        },
+        {
+          "journey_id": 9827,
+          "stop_count": 20,
+          "first_stop_id": 19520,
+          "last_stop_id": 19787,
+          "length_m": 9304,
+          "max_nearest_offset_m": 14.5
+        }
+      ],
+      "match_status": "outside_022_not_cable_feeder",
+      "current_service_verified": false
+    }
+  ],
+  "corroborating_sources": [
+    {
+      "date": "2025-12-31",
+      "url": "https://megabus.gov.co/images/transparencia/informacion_financiera/estados_financieros/Notas_Estados_Financieros/2025/Notas_Estados_Financieros_a_Diciembre_2025.pdf",
+      "pdf_page": 7,
+      "findings": "2025 diagram lists Remanso, Guayabal, Tokio, Margaritas, Monserrate as five routes with 11 feeder vehicles; six associated destinations also listed. Not current 2026 fleet or timetable."
+    },
+    {
+      "date": "2025-06-18",
+      "url": "https://www.pereira.gov.co/publicaciones/9862/cierre-temporal-de-megacable-por-mantenimiento-preventivo/",
+      "findings": "31 Remanso, 32 Guayabal, 33 Tokio continue; 34/35 temporarily fused into 36C Monserrate–Margaritas; no permanent exact 34/35 assignment inferred."
+    },
+    {
+      "date": "2024-09",
+      "url": "https://www.pereira.gov.co/publicaciones/8553/megacable-tendra-cierre-por-mantenimiento-preventivo-del-25-al-30-de-septiembre/",
+      "findings": "Same 31/32/33 numbers and temporary 36C. Keep TPC 31–35 distinct."
+    }
+  ],
+  "remaining": [
+    "Exact road-by-road verification and ordered projection of 10 cable directions; determine whether 5662 combines variants or replaces prior separate operations.",
+    "Operating windows and frequencies after 2022 remain unverified; 2025 fleet differs from 2022 minimum 12.",
+    "Málaga and Mirador de Llano Grande link to other Megabús stations, not Las Brisas; review separately. Málaga has large directional length asymmetry.",
+    "Busae reuse permission unresolved. No GTFS modifications."
+  ]
+}

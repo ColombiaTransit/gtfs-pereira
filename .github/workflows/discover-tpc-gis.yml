@@ -1,0 +1,33 @@
+name: Discover municipal TPC GIS datasets and test legal inventory
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/discover_tpc_gis.py'
+      - 'research/megacable-busae-legal-comparison.json'
+      - 'research/tpc-amco-consolidated-2025.json'
+      - 'tests/test_amco_later_amendments.py'
+      - 'tests/test_cable_legal_comparison.py'
+      - '.github/workflows/discover-tpc-gis.yml'
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_amco_later_amendments.py -v
+      - run: python -m unittest discover -s tests -p test_cable_legal_comparison.py -v
+      - run: python scripts/discover_tpc_gis.py --out artifacts/tpc-gis
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-tpc-gis-discovery
+          path: artifacts/tpc-gis/
+          retention-days: 30
