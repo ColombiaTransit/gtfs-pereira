@@ -1,0 +1,30 @@
+name: Research AMCO TPC route authorizations and operator sources
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/research_tpc_sources.py'
+      - 'tests/test_research_tpc_sources.py'
+      - '.github/workflows/research-tpc.yml'
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install pymupdf beautifulsoup4
+      - run: python -m unittest discover -s tests -p test_research_tpc_sources.py -v
+      - run: python scripts/research_tpc_sources.py --out artifacts/tpc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-tpc-source-evidence
+          path: artifacts/tpc/
+          retention-days: 30

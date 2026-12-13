@@ -1,0 +1,77 @@
+{
+  "status": "historical_source_candidates_not_current_register",
+  "source": "https://atransec.com/lipsa-servicios/",
+  "operator": "Líneas Pereiranas S.A.",
+  "routes": [
+    {
+      "ref": "3",
+      "places": "Guaduales / El Campín (Belmonte)",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "3A",
+      "places": "Limonar / El Campín (Belmonte)",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "11",
+      "places": "La Unidad / Ormaza",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "13",
+      "places": "El Estanquillo / Campestre C / La Libertad",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "16",
+      "places": "Los Pinos / Frailes",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "27",
+      "places": "UTP / La Virginia",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "44",
+      "places": "Molinos / Expofuturo",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "8",
+      "places": "Tokio / Jardín II",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "25",
+      "places": "Tokio / Montelíbano / UTP",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    },
+    {
+      "ref": "25A",
+      "places": "Tokio / Montelíbano / UTP",
+      "current_operation": null,
+      "geometry": null,
+      "headway": null
+    }
+  ]
+}
