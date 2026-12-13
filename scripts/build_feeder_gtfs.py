@@ -6,6 +6,7 @@ import argparse,csv,datetime as dt,json,math,zipfile
 from collections import defaultdict
 from pathlib import Path
 from review_busae_directions import ordered,source_segments
+from feeder_display_names import display_name
 
 AGENCY_ID="megabus"
 NS="busae:4257"
@@ -111,13 +112,14 @@ def build(busae,evidence,plan,out,start,end,version,scenario):
     if len(service_blocks)!=39*3:raise ValueError("Unexpected route/day scope in frequency plan")
     public_holidays=holidays.country_holidays("CO",years=range(start.year,end.year+1))
     cal,exceptions=calendar_tables(start,end,public_holidays)
-    routes=[];trips=[];frequencies=[];stop_times=[];shape_rows=[];stops={};mapping=[];diagnostics=[];excluded=[]
+    routes=[];trips=[];frequencies=[];stop_times=[];shape_rows=[];stops={};mapping=[];diagnostics=[];excluded=[];original_names={"routes":{},"stops":{}}
     for line in sorted(catalogue,key=lambda x:int(x["line_id"])):
         lid=int(line["line_id"]);rid=route_id(lid)
         if line["scope"]!="baseline":
             excluded.append({"source_line_id":lid,"reserved_route_id":rid,"source_journey_ids":[j["journey_id"] for j in line["journeys"]],"status":"not_in_draft"})
             continue
-        routes.append({"route_id":rid,"agency_id":AGENCY_ID,"route_short_name":line["ref"],"route_long_name":line["name"],"route_type":3})
+        original_names["routes"][rid]=line["name"]
+        routes.append({"route_id":rid,"agency_id":AGENCY_ID,"route_short_name":line["ref"],"route_long_name":display_name(line["name"]),"route_type":3})
         if {DIRECTIONS[int(j["journey_id"])] for j in line["journeys"]}!={0,1}:raise ValueError("Direction registry mismatch")
         for j in sorted(line["journeys"],key=lambda v:int(v["journey_id"])):
             jid=int(j["journey_id"]);direction=DIRECTIONS[jid]
@@ -139,7 +141,9 @@ def build(busae,evidence,plan,out,start,end,version,scenario):
                 shape_rows.append({"shape_id":sid_shape,"shape_pt_lat":lat,"shape_pt_lon":lon,"shape_pt_sequence":i,"shape_dist_traveled":dist})
             for s in chosen:
                 sid=stop_id(s["stop_id"])
-                item={"stop_id":sid,"stop_code":s.get("stop_code",""),"stop_name":s["stop_name"],"stop_lat":float(s["latitude"]),"stop_lon":float(s["longitude"]),"location_type":0}
+                if sid in original_names["stops"] and original_names["stops"][sid]!=s["stop_name"]:raise ValueError(f"Conflicting original stop name {sid}")
+                original_names["stops"][sid]=s["stop_name"]
+                item={"stop_id":sid,"stop_code":s.get("stop_code",""),"stop_name":display_name(s["stop_name"]),"stop_lat":float(s["latitude"]),"stop_lon":float(s["longitude"]),"location_type":0}
                 if sid in stops and stops[sid]!=item:raise ValueError(f"Conflicting source stop {sid}; review, do not merge")
                 stops[sid]=item
             entry={"source_company_id":4257,"source_line_id":lid,"source_journey_id":jid,"route_id":rid,"shape_id":sid_shape,"direction_id":direction,"trips_by_day_type":{},"stop_occurrences":seqmap}
@@ -148,7 +152,7 @@ def build(busae,evidence,plan,out,start,end,version,scenario):
             diagnostics.append({"route_id":rid,"source_journey_id":jid,"geometry_status":f["properties"]["status"],"geometry_source":f["properties"]["source"],"max_projected_offset_m":max_offset,"shape_dist_traveled_available":chainages[0] is not None,"estimated_duration_seconds":times[-1],"source_timing_evidence":pat["timing_evidence"],"length_review":re["length_review"],"d14_geometry_exception":re["d14_geometry_exception"],"stop_order_candidate_pending":re["stop_order_candidate_pending"],"time_estimate_basis":"18 km/h along monotone projected shape chainage, not observed"})
             for day in DAYS:
                 tid=trip_id(jid,day);entry["trips_by_day_type"][day]=tid
-                trips.append({"route_id":rid,"service_id":service_id(day),"trip_id":tid,"trip_headsign":line["name"] if direction==0 else chosen[-1]["stop_name"],"direction_id":direction,"shape_id":sid_shape})
+                trips.append({"route_id":rid,"service_id":service_id(day),"trip_id":tid,"trip_headsign":display_name(line["name"] if direction==0 else chosen[-1]["stop_name"]),"direction_id":direction,"shape_id":sid_shape})
                 for n,(s,t,dist) in enumerate(zip(chosen,times,chainages),1):
                     stop_times.append({"trip_id":tid,"arrival_time":clock(t),"departure_time":clock(t),"stop_id":stop_id(s["stop_id"]),"stop_sequence":n,"timepoint":0,"shape_dist_traveled":dist if dist is not None else ""})
                 previous_end=-1
@@ -170,11 +174,12 @@ def build(busae,evidence,plan,out,start,end,version,scenario):
     write_table(static,"frequencies.txt",frequencies)
     write_table(static,"calendar.txt",cal)
     if exceptions:write_table(static,"calendar_dates.txt",exceptions)
-    write_table(static,"feed_info.txt",[{"feed_publisher_name":"ColombiaTransit (research draft)","feed_publisher_url":"https://github.com/ColombiaTransit/gtfs-pereira","feed_lang":"es","feed_start_date":start.strftime("%Y%m%d"),"feed_end_date":end.strftime("%Y%m%d"),"feed_version":version}])
+    write_table(static,"feed_info.txt",[{"feed_publisher_name":"ColombiaTransit (research draft)","feed_publisher_url":"https://github.com/ColombiaTransit/gtfs-pereira","feed_contact_url":"https://github.com/ColombiaTransit/gtfs-pereira/issues","feed_lang":"es","feed_start_date":start.strftime("%Y%m%d"),"feed_end_date":end.strftime("%Y%m%d"),"feed_version":version}])
     with zipfile.ZipFile(out/"pereira-feeders-research.zip","w",compression=zipfile.ZIP_DEFLATED) as z:
         for f in sorted(static.glob("*.txt")):z.write(f,f.name)
     def save(name,obj):(out/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2))
     save("rt-identity-map.json",{"schema_version":1,"feed_version":version,"scenario":scenario,"timezone":"America/Bogota","source_company_id":4257,"service_day_types":{d:service_id(d) for d in DAYS},"frequency_trip_relationship":"UNSCHEDULED","frequency_trip_instance_key":["trip_id","start_date","start_time"],"patterns":mapping,"reserved_not_in_feed":excluded})
+    save("source-display-names.json",original_names)
     save("geometry-and-timing-provenance.json",diagnostics)
     summary={"status":"research_only_not_for_release","scenario":scenario,"feed_version":version,"routes":len(routes),"stops":len(stops),"patterns":len(mapping),"trips":len(trips),"frequency_rows":len(frequencies),"stop_time_rows":len(stop_times),"calendar_exceptions":len(exceptions),"rt_mapping_patterns":len(mapping),"excluded_additional_lines":len(excluded),"limitations":"Nominal external windows and estimated frequencies applied to both directions by assumption. Stop times estimated from geometry at 18 km/h, timepoint=0, no observed departures. Geometry and stop-order candidates not approved, including D14. Actual RT start times and vehicle-trip matching not available. No redistribution permission inferred; artifact is not a public release."}
     save("summary.json",summary);print("GTFS_RESEARCH_DRAFT",json.dumps(summary,ensure_ascii=False),flush=True)
