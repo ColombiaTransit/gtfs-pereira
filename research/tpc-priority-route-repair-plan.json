@@ -1,0 +1,420 @@
+{
+  "status": "targeted_research_repairs",
+  "patches": [
+    {
+      "ref": "27",
+      "start": 254,
+      "end": 264,
+      "max_offset_m": 65,
+      "max_deviation_m": 100,
+      "why": "Legacy interurban highway section after La Virginia: 41–47m lateral deviation. Keep the urban CODY area untouched."
+    },
+    {
+      "ref": "27",
+      "start": 335,
+      "end": 337,
+      "max_offset_m": 65,
+      "max_deviation_m": 85,
+      "why": "Legacy interurban highway local offset near Cerritos."
+    },
+    {
+      "ref": "37",
+      "start": 18,
+      "end": 24,
+      "max_offset_m": 55,
+      "max_deviation_m": 85,
+      "why": "Local road offset near historic route start."
+    },
+    {
+      "ref": "37",
+      "start": 132,
+      "end": 152,
+      "max_offset_m": 65,
+      "max_deviation_m": 110,
+      "why": "Legacy Galicia approach offset on current corridor; preserve source endpoints and intermediate witnesses."
+    }
+  ],
+  "place_specs": [
+    {
+      "label": "Frailes",
+      "aliases": [
+        "Frailes",
+        "Barrio Frailes"
+      ],
+      "bbox": [
+        -75.68,
+        4.81,
+        -75.64,
+        4.85
+      ],
+      "max_snap": 200
+    },
+    {
+      "label": "Montebonito",
+      "aliases": [
+        "Montebonito",
+        "Monte Bonito"
+      ],
+      "bbox": [
+        -75.685,
+        4.81,
+        -75.65,
+        4.85
+      ],
+      "max_snap": 180
+    },
+    {
+      "label": "Altos de Santa Mónica",
+      "aliases": [
+        "Altos de Santa Monica",
+        "Altos de Santa Mónica"
+      ],
+      "bbox": [
+        -75.69,
+        4.81,
+        -75.66,
+        4.83
+      ],
+      "max_snap": 180
+    },
+    {
+      "label": "La Sultana",
+      "aliases": [
+        "La Sultana",
+        "Sultana"
+      ],
+      "bbox": [
+        -75.69,
+        4.81,
+        -75.66,
+        4.84
+      ],
+      "max_snap": 180
+    },
+    {
+      "label": "Mirador de Santa Mónica",
+      "aliases": [
+        "Mirador de Santa Monica",
+        "Mirador de Santa Mónica"
+      ],
+      "bbox": [
+        -75.69,
+        4.81,
+        -75.66,
+        4.84
+      ],
+      "max_snap": 180
+    },
+    {
+      "label": "La Popa",
+      "aliases": [
+        "La Popa"
+      ],
+      "bbox": [
+        -75.7,
+        4.81,
+        -75.675,
+        4.83
+      ],
+      "max_snap": 180
+    },
+    {
+      "label": "Terminal de Transportes",
+      "aliases": [
+        "Terminal de Transportes de Pereira",
+        "Terminal de Transportes",
+        "Terminal de Transporte"
+      ],
+      "bbox": [
+        -75.705,
+        4.79,
+        -75.68,
+        4.81
+      ],
+      "max_snap": 200,
+      "road_names": [
+        "Calle 17"
+      ]
+    },
+    {
+      "label": "San Fernando",
+      "aliases": [
+        "San Fernando",
+        "Barrio San Fernando"
+      ],
+      "bbox": [
+        -75.76,
+        4.785,
+        -75.71,
+        4.82
+      ],
+      "max_snap": 200
+    },
+    {
+      "label": "La Isla",
+      "aliases": [
+        "La Isla"
+      ],
+      "bbox": [
+        -75.77,
+        4.77,
+        -75.72,
+        4.81
+      ],
+      "max_snap": 200
+    },
+    {
+      "label": "Glorieta de Corales",
+      "aliases": [
+        "Glorieta de Corales",
+        "Glorieta Corales",
+        "Corales"
+      ],
+      "bbox": [
+        -75.78,
+        4.77,
+        -75.72,
+        4.82
+      ],
+      "max_snap": 200
+    },
+    {
+      "label": "San Joaquín",
+      "aliases": [
+        "San Joaquín",
+        "San Joaquin"
+      ],
+      "bbox": [
+        -75.78,
+        4.76,
+        -75.71,
+        4.81
+      ],
+      "max_snap": 220
+    },
+    {
+      "label": "El Cardal",
+      "aliases": [
+        "El Cardal",
+        "Cardal"
+      ],
+      "bbox": [
+        -75.78,
+        4.75,
+        -75.71,
+        4.81
+      ],
+      "max_snap": 220
+    },
+    {
+      "label": "Ciudadela Villa Nova",
+      "aliases": [
+        "Ciudadela Villa Nova",
+        "Villa Nova",
+        "Villanova"
+      ],
+      "bbox": [
+        -75.79,
+        4.74,
+        -75.71,
+        4.81
+      ],
+      "max_snap": 250
+    },
+    {
+      "label": "Nuevo Sol",
+      "aliases": [
+        "Nuevo Sol"
+      ],
+      "bbox": [
+        -75.79,
+        4.74,
+        -75.71,
+        4.81
+      ],
+      "max_snap": 200
+    },
+    {
+      "label": "Vereda El Cóngolo",
+      "aliases": [
+        "El Cóngolo",
+        "El Congolo",
+        "Cóngolo",
+        "Congolo"
+      ],
+      "bbox": [
+        -75.8,
+        4.7,
+        -75.7,
+        4.8
+      ],
+      "max_snap": 300
+    }
+  ],
+  "junction_nodes": [
+    {
+      "junction": [
+        "Carrera 19A",
+        "Calle 9"
+      ],
+      "id": 892267045
+    },
+    {
+      "junction": [
+        "Calle 9",
+        "Carrera 16 Bis"
+      ],
+      "id": 892256639
+    },
+    {
+      "junction": [
+        "Calle 12",
+        "Carrera 21"
+      ],
+      "id": 3055837188
+    },
+    {
+      "junction": [
+        "Carrera 4",
+        "Calle 14"
+      ],
+      "id": 903330414
+    },
+    {
+      "junction": [
+        "Avenida del Ferrocarril",
+        "Carrera 12"
+      ],
+      "id": 881263484
+    },
+    {
+      "junction": [
+        "Carrera 12",
+        "Calle 18"
+      ],
+      "id": 901466709
+    },
+    {
+      "junction": [
+        "Calle 18",
+        "Carrera 15"
+      ],
+      "id": 899263629
+    },
+    {
+      "junction": [
+        "Carrera 15",
+        "Calle 17"
+      ],
+      "id": 921748702
+    },
+    {
+      "junction": [
+        "Carrera 25",
+        "Calle 66 Bis"
+      ],
+      "id": 881238187
+    },
+    {
+      "junction": [
+        "Calle 17",
+        "Carrera 10"
+      ],
+      "id": 919619793
+    },
+    {
+      "junction": [
+        "Carrera 10",
+        "Calle 14"
+      ],
+      "id": 919619792
+    },
+    {
+      "junction": [
+        "Calle 14",
+        "Carrera 11"
+      ],
+      "id": 901470118
+    },
+    {
+      "junction": [
+        "Carrera 11",
+        "Calle 13"
+      ],
+      "id": 881264165
+    },
+    {
+      "junction": [
+        "Calle 13",
+        "Carrera 5"
+      ],
+      "id": 881165943
+    },
+    {
+      "junction": [
+        "Carrera 5",
+        "Calle 10"
+      ],
+      "id": 892270316
+    },
+    {
+      "junction": [
+        "Calle 10",
+        "Carrera 4"
+      ],
+      "id": 892247881
+    }
+  ],
+  "required43": [
+    "Frailes",
+    "Montebonito",
+    "Mirador de Santa Mónica",
+    "Terminal de Transportes",
+    "Ciudadela Villa Nova",
+    "San Joaquín",
+    "Nuevo Sol"
+  ],
+  "la_virginia": {
+    "source": "2022:227 p19",
+    "outbound": [
+      "Calle 5",
+      "Carrera 8",
+      "Calle 9",
+      "Carrera 10",
+      "Calle 10",
+      "Carrera 5",
+      "Calle 12",
+      "Carrera 9",
+      "Calle 15",
+      "Carrera 12",
+      "Calle 15",
+      "Carrera 5A",
+      "Carrera 6A",
+      "Calle 19"
+    ],
+    "return": [
+      "Calle 19",
+      "Carrera 6A",
+      "Calle 18",
+      "Carrera 4A",
+      "Calle 16C",
+      "Calle 15",
+      "Carrera 9A",
+      "Calle 12",
+      "Carrera 5",
+      "Transversal 6",
+      "Calle 7",
+      "Carrera 8",
+      "Calle 8A",
+      "Carrera 9",
+      "Calle 5"
+    ],
+    "bbox": [
+      -75.9,
+      4.89,
+      -75.87,
+      4.925
+    ],
+    "notes": "No full local replacement until CODY and missing street connections confirmed; inventory true OSM intersections separately. Historical IDEAM 2013 report table5-5 describes station beside principal cemetery; exact location/current operation not verified."
+  }
+}
