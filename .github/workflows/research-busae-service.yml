@@ -1,11 +1,7 @@
 name: Probe Busae public realtime service during nominal hours
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - 'scripts/probe_busae_service.py'
-      - 'tests/test_probe_busae_service.py'
-      - '.github/workflows/research-busae-service.yml'
+
 permissions:
   contents: read
   actions: read
