@@ -1,0 +1,209 @@
+{
+  "source": {
+    "act": "2021:159",
+    "title": "Gaceta Metropolitana Extraordinaria No. 33 de abril 09 de 2021",
+    "sha256": "eb7e02ed04c8417c514fa6787c2d49d53c90f8d259fab21fcadd7d42dd725bd0",
+    "method": "Visual transcription of scanned original PDF pages; no inferred operating days or main-route windows"
+  },
+  "patterns": [
+    {
+      "ref": "4",
+      "variant": "Samaria I - Centro - Samaria I",
+      "pdf_pages": [
+        14,
+        15
+      ],
+      "windows": [
+        {
+          "start": "05:30",
+          "end": "07:00",
+          "headway_min": 15
+        },
+        {
+          "start": "11:00",
+          "end": "14:00",
+          "headway_min": 15
+        },
+        {
+          "start": "17:30",
+          "end": "21:00",
+          "headway_min": 15
+        }
+      ],
+      "day_types": null,
+      "notes": "Note 2, separate from alternating alignment in note 1."
+    },
+    {
+      "ref": "6",
+      "variant": "Sector E - Mirador Altos de Llano Grande - Málaga - Concentración Escolar La Julita - Málaga - Mirador Altos de Llano Grande - Sector E",
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "departures": [
+        {
+          "origin": "Mirador Altos de Llano Grande",
+          "times": [
+            "06:00",
+            "06:15",
+            "06:30",
+            "11:30",
+            "11:45",
+            "12:00",
+            "13:30",
+            "13:45",
+            "14:00",
+            "17:30",
+            "17:45",
+            "18:00"
+          ]
+        },
+        {
+          "origin": "La Julita",
+          "times": [
+            "21:00",
+            "21:30",
+            "22:00"
+          ]
+        }
+      ],
+      "day_types": null,
+      "notes": "Note 2, named places support AMCO label '6 (Llano Grande-La Julita)' as variant evidence; not proof of exact boarding assignment. Note 1 alternating Mirador extension distinct."
+    },
+    {
+      "ref": "24",
+      "variant": "Crucero de Combia extension",
+      "pdf_pages": [
+        37
+      ],
+      "departures": [
+        {
+          "origin": null,
+          "times": [
+            "06:30",
+            "11:30",
+            "17:30"
+          ]
+        }
+      ],
+      "day_types": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday"
+      ],
+      "notes": "Note 1, Saturdays and Sundays alternating dispatches; no exact headway inferred."
+    },
+    {
+      "ref": "24",
+      "variant": "Los Pinos - Mirador Altos de Llano Grande - Los Pinos (note 2 alignment)",
+      "pdf_pages": [
+        38
+      ],
+      "departures": [
+        {
+          "origin": null,
+          "times": [
+            "06:30",
+            "07:00",
+            "07:30",
+            "08:00",
+            "08:30",
+            "11:30",
+            "12:00",
+            "17:00",
+            "17:30",
+            "18:00"
+          ]
+        }
+      ],
+      "day_types": null,
+      "notes": "Separate note 2 alignment; do not combine with note 1 times."
+    },
+    {
+      "ref": "31",
+      "variant": "Esperanza Galicia extension via Estación Santa Bárbara",
+      "pdf_pages": [
+        46
+      ],
+      "windows": [
+        {
+          "start": "05:30",
+          "end": "07:00",
+          "headway_min": 15
+        },
+        {
+          "start": "11:00",
+          "end": "14:00",
+          "headway_min": 15
+        },
+        {
+          "start": "17:30",
+          "end": "19:00",
+          "headway_min": 15
+        }
+      ],
+      "day_types": null
+    },
+    {
+      "ref": "31",
+      "variant": "Jordán - Parque Consotá - Jordán",
+      "pdf_pages": [
+        47
+      ],
+      "departures": [
+        {
+          "origin": "Jordán",
+          "times": [
+            "06:30",
+            "07:00",
+            "10:00",
+            "15:00"
+          ]
+        },
+        {
+          "origin": "Parque Consotá",
+          "times": [
+            "07:30",
+            "08:00",
+            "11:00",
+            "16:00"
+          ]
+        }
+      ],
+      "day_types": null,
+      "notes": "First set of departures printed before the explicitly labeled weekend/holiday block; weekdays not asserted."
+    },
+    {
+      "ref": "31",
+      "variant": "Jordán - Parque Consotá - Jordán",
+      "pdf_pages": [
+        47
+      ],
+      "departures": [
+        {
+          "origin": "Jordán",
+          "times": [
+            "08:30",
+            "10:00"
+          ]
+        },
+        {
+          "origin": "Parque Consotá",
+          "times": [
+            "16:00",
+            "16:30"
+          ]
+        }
+      ],
+      "day_types": [
+        "saturday",
+        "sunday",
+        "holiday"
+      ],
+      "notes": "Potential extension to Parque Ukumarí according to need, no fixed times."
+    }
+  ],
+  "limitations": "Historical legal variant evidence, not current operations; all main-route working windows and exact variant geometry still require review."
+}
