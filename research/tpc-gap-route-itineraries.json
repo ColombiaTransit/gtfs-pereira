@@ -578,11 +578,11 @@
         "Calle 37",
         "Carrera 10",
         "Calle 26",
-        "Carrera 14",
-        "Calle 15",
         "Carrera 11",
+        "Calle 18",
+        "Carrera 15",
         "Calle 17",
-        "Colegio Comercial La 14",
+        "Centro Comercial La 14",
         "Terminal de Transportes",
         "UTP",
         "Álamos",
@@ -597,7 +597,8 @@
         "La Libertad",
         "Gilberto Peláez Ángel",
         "Matecaña"
-      ]
+      ],
+      "transcription_correction": "Re-read original 2022:227 PDF page 18 at high resolution: Carrera 11, Calle 18, Carrera 15, Calle 17, Centro Comercial La 14 (not Carrera 14, Calle 15, Carrera 11, Calle 17, Colegio Comercial)."
     },
     {
       "ref": "26A",
