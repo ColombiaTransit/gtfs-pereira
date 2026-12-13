@@ -4,6 +4,9 @@ on:
   pull_request:
     paths:
       - 'scripts/build_feeder_gtfs.py'
+      - 'scripts/feeder_display_names.py'
+      - 'scripts/audit_feeder_geometry_outliers.py'
+      - 'tests/test_feeder_display_names.py'
       - 'scripts/repair_feeder_geometry.py'
       - 'scripts/check_feeder_integrity.py'
       - 'scripts/summarize_mobilitydata.py'
@@ -72,8 +75,9 @@ jobs:
           echo "Validator baseline exit: $status"
           test -f artifacts/validator/baseline/report.json
       - run: python scripts/repair_feeder_geometry.py --busae source/busae --evidence source/evidence --local-roads source/refinement/d14/original-local-ways.json --out artifacts/refined-evidence
-      - run: python scripts/build_feeder_gtfs.py --busae source/busae --evidence artifacts/refined-evidence --plan source/plan --out artifacts/draft --start 2026-12-13 --end 2027-12-31 --version research-20261213-v2 --scenario nominal_estimate
+      - run: python scripts/build_feeder_gtfs.py --busae source/busae --evidence artifacts/refined-evidence --plan source/plan --out artifacts/draft --start 2026-12-13 --end 2027-12-31 --version research-20261213-v3 --scenario nominal_estimate
       - run: python scripts/check_feeder_integrity.py --draft artifacts/draft --baseline source/baseline --out artifacts/integrity
+      - run: python scripts/audit_feeder_geometry_outliers.py --draft artifacts/draft --out artifacts/integrity
       - name: Validate refined draft
         run: |
           mkdir -p artifacts/validator/refined

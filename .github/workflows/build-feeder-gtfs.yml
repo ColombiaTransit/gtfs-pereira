@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - 'scripts/build_feeder_gtfs.py'
+      - 'scripts/feeder_display_names.py'
+      - 'scripts/repair_feeder_geometry.py'
       - 'tests/test_build_feeder_gtfs.py'
       - '.github/workflows/build-feeder-gtfs.yml'
 permissions:
@@ -19,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install holidays
+      - run: python -m pip install holidays shapely
       - run: python -m unittest discover -s tests -p test_build_feeder_gtfs.py -v
       - uses: actions/download-artifact@v4
         with:
@@ -39,7 +41,14 @@ jobs:
           run-id: 49085389196
           github-token: ${{ github.token }}
           path: source/plan
-      - run: python scripts/build_feeder_gtfs.py --busae source/busae --evidence source/evidence --plan source/plan --out artifacts/draft --start 2026-12-13 --end 2027-12-31 --version research-20261213-v1 --scenario nominal_estimate
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-refinement
+          run-id: 49030618768
+          github-token: ${{ github.token }}
+          path: source/refinement
+      - run: python scripts/repair_feeder_geometry.py --busae source/busae --evidence source/evidence --local-roads source/refinement/d14/original-local-ways.json --out source/refined-evidence
+      - run: python scripts/build_feeder_gtfs.py --busae source/busae --evidence source/refined-evidence --plan source/plan --out artifacts/draft --start 2026-12-13 --end 2027-12-31 --version research-20261213-v3 --scenario nominal_estimate
       - uses: actions/upload-artifact@v4
         with:
           name: pereira-feeder-gtfs-research
