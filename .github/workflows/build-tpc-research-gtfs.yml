@@ -1,0 +1,54 @@
+name: Build and validate TPC research GTFS
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/build_tpc_research_gtfs.py'
+      - 'tests/test_build_tpc_research_gtfs.py'
+      - '.github/workflows/build-tpc-research-gtfs.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: python -m pip install shapely
+      - run: python -m unittest discover -s tests -p test_build_tpc_research_gtfs.py -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-tpc-integrated-research
+          run-id: 49128472659
+          github-token: ${{ github.token }}
+          path: source/integrated
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-tpc-combined-evidence
+          run-id: 49136476971
+          github-token: ${{ github.token }}
+          path: source/combined
+      - run: python scripts/build_tpc_research_gtfs.py --integrated source/integrated --combined source/combined --legal research/tpc-amco-consolidated-2025.json --gap research/tpc-gap-route-itineraries.json --out artifacts/draft
+      - name: Validate TPC research feed with pinned MobilityData CLI
+        run: |
+          curl --fail --location --retry 2 -o validator.jar https://github.com/MobilityData/gtfs-validator/releases/download/v8.0.1/gtfs-validator-8.0.1-cli.jar
+          echo '19293ddd9b6f954f216d4f12054bd8a3232921751c4484339e339764a91000e2  validator.jar' | sha256sum --check
+          mkdir -p artifacts/validator/tpc
+          java -jar validator.jar -i artifacts/draft/pereira-tpc-research.zip -o artifacts/validator/tpc -c co
+      - run: python scripts/summarize_mobilitydata.py artifacts/validator/tpc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-tpc-gtfs-research
+          path: artifacts/
+          retention-days: 30
