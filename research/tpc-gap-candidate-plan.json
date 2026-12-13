@@ -621,9 +621,10 @@
       ],
       "source": {
         "type": "osm_node",
-        "id": 5228635791
+        "id": 5228635794
       },
-      "snap_max_m": 25
+      "snap_max_m": 25,
+      "note": "Westbound Avenida del Ferrocarril at Carrera10, not previous eastbound carriageway. Carrera12 exit remains separately anchored; actual legal turn sequence to be verified."
     },
     {
       "refs": [
@@ -842,15 +843,14 @@
       ],
       "label": "Intersección de Turín",
       "source": {
-        "type": "osm_place",
-        "osm_type": "relation",
-        "id": 7707091
+        "type": "osm_node",
+        "id": 4974403033
       },
-      "snap_max_m": 150,
+      "snap_max_m": 10,
       "road_names": [
         "Avenida 30 de Agosto"
       ],
-      "note": "Turín transit platform reference; carriageway still subject to route audit."
+      "note": "Westbound actual Av 30 road node in Turin corridor; already lies on prior candidate."
     },
     {
       "refs": [
@@ -1324,6 +1324,72 @@
       },
       "snap_max_m": 10,
       "note": "Westbound continuation from Laguneta."
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Avenida 30 de Agosto",
+      "source": {
+        "type": "osm_node",
+        "id": 4988968289
+      },
+      "snap_max_m": 10,
+      "occurrence": 1,
+      "note": "Eastbound Av30 way512127048; first passage absent from v2 shape."
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Avenida 30 de Agosto",
+      "source": {
+        "type": "osm_node",
+        "id": 4974401445
+      },
+      "snap_max_m": 10,
+      "occurrence": 2,
+      "note": "Eastbound Av30 way546432764, prior candidate passes exactly."
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "label": "Calle 17",
+      "source": {
+        "type": "osm_node",
+        "id": 881263565
+      },
+      "snap_max_m": 10,
+      "occurrence": 2,
+      "note": "Northbound Calle17 way909829096 after terminal; already present on v2 candidate. Separate landmark-delimited occurrence."
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Carrera 7",
+      "source": {
+        "type": "osm_node",
+        "id": 5163971415
+      },
+      "snap_max_m": 10,
+      "note": "Actual common node Carrera7 / Avenida del Ferrocarril; prior route missed this connection."
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Calle 15",
+        "Carrera 16 Bis"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 892248380
+      },
+      "snap_max_m": 10,
+      "note": "OSM Carrera 16B / Calle15, already on v2 route. Local alias candidate only."
     }
   ],
   "required": [
@@ -1393,5 +1459,5 @@
     }
   ],
   "limitations": "Source coordinates are geographic waypoints, not verified boarding/turnaround positions. Omitted labels and ordered road coverage must be reported. No public release.",
-  "revision": "v2_pinned_capture_municipal_veredas_and_directed_corrections"
+  "revision": "v3_targeted_carriageways_and_ordered_evidence"
 }

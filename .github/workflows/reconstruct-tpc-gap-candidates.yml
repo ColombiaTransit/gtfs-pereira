@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - 'scripts/reconstruct_tpc_gap_candidates.py'
+      - 'scripts/audit_tpc_candidate_legs.py'
+      - 'tests/test_tpc_ordered_legs.py'
       - 'research/tpc-gap-route-itineraries.json'
       - 'research/tpc-gap-candidate-plan.json'
       - 'tests/test_tpc_gap_candidates.py'
@@ -22,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install requests shapely
+      - run: python -m pip install requests shapely numpy
       - run: python -m unittest discover -s tests -p test_tpc_gap_candidates.py -v
       - uses: actions/download-artifact@v4
         with:
@@ -42,6 +44,13 @@ jobs:
           run-id: 49106623027
           github-token: ${{ github.token }}
           path: source/capture
+      - run: python -m unittest discover -s tests -p test_tpc_ordered_legs.py -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-tpc-gap-route-candidates
+          run-id: 49107391528
+          github-token: ${{ github.token }}
+          path: source/prior
       - name: Route refined candidates with private GraphHopper
         env:
           API_OVERPASS: ${{ vars.API_OVERPASS }}
@@ -52,6 +61,7 @@ jobs:
           if [ -n "$API_OVERPASS" ]; then echo "::add-mask::$API_OVERPASS"; fi
           if [ -n "$GRAPHHOPPER_URL" ]; then echo "::add-mask::$GRAPHHOPPER_URL"; fi
           python scripts/reconstruct_tpc_gap_candidates.py --source source/anchors --capture source/capture --gis source/gis --itineraries research/tpc-gap-route-itineraries.json --plan research/tpc-gap-candidate-plan.json --out artifacts/candidates
+      - run: python scripts/audit_tpc_candidate_legs.py --prior source/prior --candidate artifacts/candidates --out artifacts/candidates
       - uses: actions/upload-artifact@v4
         if: always()
         with:
