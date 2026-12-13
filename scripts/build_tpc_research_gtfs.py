@@ -17,6 +17,10 @@ def clock(s):
 def sec(t):
     h,m=map(int,t.split(":"));return h*3600+m*60
 def travel(m):return round(m*3.6/SPEED_KMH)
+def stop_distance(chainage,length):
+    # The source candidate chainage is rounded to centimetres, whereas shape
+    # distances are rounded to millimetres. Never exceed the last shape value.
+    return f"{min(round(length,3),max(0,chainage)):.3f}"
 
 def windows(row):
     if row.get("explicit_windows"):
@@ -91,7 +95,7 @@ def main():
             prev=-1
             for i,(r,stop_id) in enumerate(zip(selected,selected_ids)):
                 t=max(prev+1,base+travel(r["chainage_m"]-first));prev=t
-                times.append({"trip_id":tid,"arrival_time":clock(t),"departure_time":clock(t),"stop_id":stop_id,"stop_sequence":i+1,"shape_dist_traveled":f'{r["chainage_m"]:.2f}',"timepoint":1 if i in (0,len(selected)-1) else 0})
+                times.append({"trip_id":tid,"arrival_time":clock(t),"departure_time":clock(t),"stop_id":stop_id,"stop_sequence":i+1,"shape_dist_traveled":stop_distance(r["chainage_m"],chain),"timepoint":1 if i in (0,len(selected)-1) else 0})
             return tid
         origin_offset=travel(first)
         if ref=="26A":
@@ -109,7 +113,7 @@ def main():
     if {r["parent_ref"] for f in fs for r in [f["properties"]] if r["pattern"]=="main"}!=set(legal):raise ValueError("Parent geometry mismatch")
     if len(routes)!=41:raise ValueError("Expected 40 parent routes plus 26A")
     cal=[{"service_id":"tpc:scenario:all_days",**{k:1 for k in ("monday","tuesday","wednesday","thursday","friday","saturday","sunday")},"start_date":start.strftime("%Y%m%d"),"end_date":end.strftime("%Y%m%d")}]
-    info=[{"feed_publisher_name":"ColombiaTransit (research only)","feed_publisher_url":"https://github.com/ColombiaTransit/gtfs-pereira","feed_lang":"es","feed_start_date":start.strftime("%Y%m%d"),"feed_end_date":end.strftime("%Y%m%d"),"feed_version":"tpc-research-"+start.isoformat()}]
+    info=[{"feed_publisher_name":"ColombiaTransit (research only)","feed_publisher_url":"https://github.com/ColombiaTransit/gtfs-pereira","feed_lang":"es","feed_start_date":start.strftime("%Y%m%d"),"feed_end_date":end.strftime("%Y%m%d"),"feed_version":"tpc-research-"+start.isoformat(),"feed_contact_url":"https://github.com/ColombiaTransit/gtfs-pereira/issues"}]
     data={"agency.txt":agencies,"routes.txt":list(routes.values()),"trips.txt":trips,"stops.txt":list(used.values()),"stop_times.txt":times,"frequencies.txt":freq,"shapes.txt":shapes,"calendar.txt":cal,"feed_info.txt":info}
     folder=a.out/"tables";folder.mkdir(exist_ok=True)
     for name,rows in data.items():table(folder/name,list(rows[0]),rows)
