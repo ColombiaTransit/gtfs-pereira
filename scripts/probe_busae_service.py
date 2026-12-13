@@ -33,10 +33,17 @@ def safe_fields(value):
     return None
 
 def local_now():return dt.datetime.now(COLOMBIA)
-def reference_days(day):
-    # Next occurrence including today, plus Monday following that Sunday.
-    sun=day+dt.timedelta(days=(6-day.weekday())%7)
-    return (sun,sun+dt.timedelta(days=1))
+def eligible_sample(lid, when):
+    # Conservative common window: 06:00–21:00, irrespective of day/holiday.
+    # C24's split nominal service is shorter; use the intersection of its
+    # weekday and Sunday/holiday published windows, with margin at boundaries.
+    local=when.astimezone(COLOMBIA)
+    mins=local.hour*60+local.minute
+    if not 360<=mins<1260:
+        return False
+    if lid==5648:
+        return 360<=mins<540 or 915<=mins<1170
+    return True
 
 def samples_for_data(root,key):
     return [r[key] for r in objects(root) if key in r and r[key] is not None]
@@ -74,26 +81,33 @@ def main():
     def call(label,endpoint,fields):
         data=probe.call(label,endpoint,fields)
         item=summarize(label,data)
+        item["observed_at_local"]=local_now().isoformat()
         reports.append(item)
         save(a.out/"service-probe-report.json",reports)
         print("BUSAE_SERVICE_RESULT",json.dumps(item,ensure_ascii=False),flush=True)
     try:
-        # Single documented company request, not the previously failing offline-v2 route.
-        call("company","user/get-company-data",{"company_id":COMPANY})
-        for day in reference_days(local_now().date()):
-            for lid,_,_ in SAMPLES:
-                call(f"timing-{lid}-{day.isoformat()}","line/get-line-timing",{"line_id":lid,"device_date":day.isoformat(),"lang":"es"})
-        for lid,jid,sid in SAMPLES[:2]:
-            call(f"synoptic-{jid}","line/synoptic-service",{"line_id":lid,"journey_id":jid})
-            call(f"next-bus-{jid}","stops/next-bus",{"journey_id":jid,"stop_id":sid,"date_time":local_now().strftime("%Y-%m-%d %H:%M:%S"),"lang":"es"})
-            # APK signature is a single integer serialized using the literal field stop_ids[].
-            call(f"arrivals-{sid}","passenger-arrivals/next",{"stop_ids[]":sid})
+        # Run only during nominal service, and ask about today's actual local date.
+        # The previous company query returned 00:00–23:59:59; no need to repeat.
+        # passenger-arrivals/next returned 401 and is deliberately excluded.
+        for lid,jid,sid in SAMPLES:
+            if not eligible_sample(lid,local_now()):
+                print(f"BUSAE_SAMPLE_SKIPPED {lid}: outside conservative nominal window",flush=True)
+                continue
+            day=local_now().date().isoformat()
+            call(f"timing-{lid}-{day}","line/get-line-timing",{"line_id":lid,"device_date":day,"lang":"es"})
+            if eligible_sample(lid,local_now()):
+                call(f"synoptic-{jid}","line/synoptic-service",{"line_id":lid,"journey_id":jid})
+            if eligible_sample(lid,local_now()):
+                call(f"next-bus-{jid}","stops/next-bus",{"journey_id":jid,"stop_id":sid,"date_time":local_now().strftime("%Y-%m-%d %H:%M:%S"),"lang":"es"})
     except AccessDenied:
         print("BUSAE_ACCESS_BLOCKED: stop; no credentials or alternate access attempted",flush=True)
     finally:
         save(a.out/"service-probe-report.json",reports)
         print("BUSAE_SERVICE_SUMMARY",json.dumps({
             "requests_completed":len(reports),
+            "http_attempts":len(probe.reports),
+            "observed_at_local":local_now().isoformat(),
+            "no_samples_in_nominal_window":not probe.reports,
             "json_results":sum(r["response_available"] for r in reports),
             "company_windows":[w for r in reports if r["label"]=="company" for w in r["service_windows"]],
             "timing_nonempty":[r["label"] for r in reports if r["label"].startswith("timing-") and r["nonempty_schedule_objects"]],

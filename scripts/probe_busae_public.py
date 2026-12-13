@@ -14,7 +14,6 @@ FIELDS={
     "user/get-company-data":{"company_id"},
     "line/synoptic-service":{"line_id","journey_id"},
     "stops/next-bus":{"journey_id","stop_id","date_time","lang"},
-    "passenger-arrivals/next":{"stop_ids[]"},
     "user/get-company-data-offline-v2":{"company_id"},
     "stops/nearer-stops":{"latitude","longitude","lang"},
     "line/get-lines-info":{"stop_id","lang"},

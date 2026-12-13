@@ -2,9 +2,8 @@ import datetime as dt
 import sys
 import unittest
 from pathlib import Path
-from urllib.parse import urlencode
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from probe_busae_service import safe_fields,summarize,reference_days,SAMPLES
+from probe_busae_service import safe_fields,summarize,eligible_sample,COLOMBIA,SAMPLES
 from probe_busae_public import FIELDS
 class ServiceProbeTests(unittest.TestCase):
     def test_company(self):
@@ -23,12 +22,20 @@ class ServiceProbeTests(unittest.TestCase):
         self.assertEqual(summarize("timing",safe_fields(raw))["schedule_rows"],0)
         raw["data"][0]["schedule_time"]=[{"from_time":"05:00","to_time":"08:30","each":"10"}]
         self.assertEqual(summarize("timing",safe_fields(raw))["schedule_rows"],1)
-    def test_reference_days(self):
-        self.assertEqual(reference_days(dt.date(2026,12,13)),(dt.date(2026,12,13),dt.date(2026,12,14)))
-        self.assertEqual(reference_days(dt.date(2026,12,12)),(dt.date(2026,12,13),dt.date(2026,12,14)))
-    def test_form_encoding(self):
-        self.assertEqual(FIELDS["passenger-arrivals/next"],{"stop_ids[]"})
-        self.assertEqual(urlencode({"stop_ids[]":18343}),"stop_ids%5B%5D=18343")
+    def test_nominal_window(self):
+        def at(h,m):return dt.datetime(2026,12,13,h,m,tzinfo=COLOMBIA)
+        self.assertFalse(eligible_sample(5628,at(3,0)))
+        self.assertTrue(eligible_sample(5628,at(6,0)))
+        self.assertFalse(eligible_sample(5628,at(21,0)))
+        self.assertTrue(eligible_sample(5648,at(8,59)))
+        self.assertFalse(eligible_sample(5648,at(9,0)))
+        self.assertFalse(eligible_sample(5648,at(12,0)))
+        self.assertTrue(eligible_sample(5648,at(15,15)))
+        self.assertFalse(eligible_sample(5648,at(19,30)))
+    def test_local_time_conversion(self):
+        self.assertTrue(eligible_sample(5628,dt.datetime(2026,12,13,11,0,tzinfo=dt.timezone.utc)))
+    def test_public_allowlist(self):
+        self.assertNotIn("passenger-arrivals/next",FIELDS)
         self.assertEqual(FIELDS["stops/next-bus"],{"journey_id","stop_id","date_time","lang"})
         self.assertEqual(len(SAMPLES),3)
     def test_unavailable(self):

@@ -1,4 +1,4 @@
-name: Probe Busae company hours and passenger arrival predictions
+name: Probe Busae public realtime service during nominal hours
 on:
   workflow_dispatch:
   pull_request:
