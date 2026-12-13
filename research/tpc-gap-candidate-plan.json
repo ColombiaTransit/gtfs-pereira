@@ -1,0 +1,1398 @@
+{
+  "status": "research_only_curated_source_anchor_candidates",
+  "reference_sources": {
+    "anchor_run": 49099414337,
+    "gis_run": 49098562041
+  },
+  "rules": [
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Los Pinos",
+      "source": {
+        "type": "historical_vertex",
+        "object_id": 654,
+        "index": 0
+      },
+      "snap_max_m": 45
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Bosques de la Acuarela",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 13360108
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Tejares de la Loma",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Tejares de la Loma"
+        ],
+        "bbox": [
+          -75.675,
+          4.84,
+          -75.64,
+          4.87
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "El Mandarino",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "El Mandarino",
+          "Mandarino"
+        ],
+        "bbox": [
+          -75.69,
+          4.83,
+          -75.64,
+          4.88
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 150
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Agua Azul",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Agua Azul",
+          "Aguazul"
+        ],
+        "bbox": [
+          -75.7,
+          4.84,
+          -75.64,
+          4.9
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Avenida Los Molinos",
+      "source": {
+        "type": "historical_vertex",
+        "object_id": 707,
+        "index": 72
+      },
+      "snap_max_m": 30,
+      "note": "Historical route 38 corroborates the local Carrera 21 corridor; alias not proven"
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "La Pradera",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "La Pradera"
+        ],
+        "bbox": [
+          -75.685,
+          4.82,
+          -75.67,
+          4.84
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Avenida Las Torres",
+      "source": {
+        "type": "historical_vertex",
+        "object_id": 707,
+        "index": 82
+      },
+      "snap_max_m": 30,
+      "note": "Historical nearby Transversal 21 candidate; not a verified street alias"
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "La Popa",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "La Popa"
+        ],
+        "bbox": [
+          -75.69,
+          4.818,
+          -75.68,
+          4.825
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 120
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Puente Mosquera",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Puente Mosquera"
+        ],
+        "bbox": [
+          -75.69,
+          4.81,
+          -75.68,
+          4.825
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 100
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Glorieta Avenida del Río",
+      "source": {
+        "type": "historical_vertex",
+        "object_id": 641,
+        "index": 91
+      },
+      "snap_max_m": 45,
+      "note": "Historical TC13 near Avenida del Río"
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "La Curva",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "La Curva"
+        ],
+        "bbox": [
+          -75.71,
+          4.77,
+          -75.67,
+          4.8
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Caracol",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7809368
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Huertas",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 8181197
+      },
+      "snap_max_m": 200
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Guacarí",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Guacarí",
+          "Guacari",
+          "Condina Guacarí",
+          "Bosques de Guacarí"
+        ],
+        "bbox": [
+          -75.72,
+          4.73,
+          -75.64,
+          4.79
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 200
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "El Jordán",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "node",
+        "id": 1398079595
+      },
+      "snap_max_m": 180,
+      "note": "Vereda El Jordan kindergarten; southern rural locality, not northern homonym"
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Laguneta",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Laguneta"
+        ],
+        "bbox": [
+          -75.66,
+          4.71,
+          -75.62,
+          4.75
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 200
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "El Manzano",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "node",
+        "id": 703494596
+      },
+      "snap_max_m": 200
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Canchas Villa Carola",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Canchas Villa Carola",
+          "Cancha Villa Carola",
+          "Villa Carola"
+        ],
+        "bbox": [
+          -75.68,
+          4.85,
+          -75.63,
+          4.9
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "San Marcos",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "San Marcos"
+        ],
+        "bbox": [
+          -75.68,
+          4.85,
+          -75.63,
+          4.9
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Tubos Concisa",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Tubos Concisa",
+          "Concisa"
+        ],
+        "bbox": [
+          -75.68,
+          4.85,
+          -75.63,
+          4.9
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 150
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Punto 30",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Punto 30",
+          "Punto 30 La Tijera"
+        ],
+        "bbox": [
+          -75.72,
+          4.73,
+          -75.64,
+          4.79
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 150
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "La Gramínea",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "La Gramínea",
+          "La Graminea",
+          "Vía La Graminea"
+        ],
+        "bbox": [
+          -75.71,
+          4.72,
+          -75.64,
+          4.78
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 250
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Guayabal",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Guayabal",
+          "Vereda Guayabal",
+          "Escuela Guayabal"
+        ],
+        "bbox": [
+          -75.73,
+          4.7,
+          -75.64,
+          4.78
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 200
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Alegrías",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Alegrías",
+          "Alegrias"
+        ],
+        "bbox": [
+          -75.7,
+          4.74,
+          -75.65,
+          4.77
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 220
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Montelargo",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Montelargo",
+          "Monte Largo"
+        ],
+        "bbox": [
+          -75.74,
+          4.73,
+          -75.7,
+          4.78
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 220
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Guayabo",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Guayabo",
+          "El Guayabo"
+        ],
+        "bbox": [
+          -75.74,
+          4.72,
+          -75.65,
+          4.78
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 220
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Guadalajara",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Guadalajara"
+        ],
+        "bbox": [
+          -75.74,
+          4.72,
+          -75.65,
+          4.78
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 220
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Santa Mónica",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Santa Mónica",
+          "Santa Monica"
+        ],
+        "bbox": [
+          -75.69,
+          4.82,
+          -75.67,
+          4.835
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 150
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "El Progreso",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "El Progreso"
+        ],
+        "bbox": [
+          -75.68,
+          4.825,
+          -75.65,
+          4.845
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 150
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "label": "Los Molinos",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Los Molinos"
+        ],
+        "bbox": [
+          -75.68,
+          4.825,
+          -75.65,
+          4.845
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Avenida Simón Bolívar",
+        "Calle 43"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 6127161624
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Avenida La Pradera",
+        "Carrera 19"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 892254067
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Carrera 19",
+        "Calle 15"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 892276566
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Carrera 6",
+        "Calle 10"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 1812072769
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Carrera 8",
+        "Calle 8"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 903331783
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Calle 8",
+        "Carrera 12 Bis"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901472652
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Carrera 12 Bis",
+        "Calle 13"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901466270
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Calle 13",
+        "Carrera 10"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 881172102
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Carrera 10",
+        "Avenida del Ferrocarril"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 5228635791
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Avenida del Ferrocarril",
+        "Carrera 12"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 881263484
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Carrera 12",
+        "Calle 18"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901466709
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Calle 18",
+        "Carrera 15"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 899263629
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Carrera 15",
+        "Calle 17"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 899271099
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Calle 17",
+        "Carrera 10"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 919619793
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Carrera 10",
+        "Calle 9"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 903329917
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Calle 9",
+        "Carrera 7"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 881214225
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "junction": [
+        "Calle 43",
+        "Avenida Simón Bolívar"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 6127161626
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Barrio Matecaña",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "node",
+        "id": 5145546229
+      },
+      "snap_max_m": 150,
+      "note": "Cancha in barrio Matecaña; approximate dispatch area, not confirmed terminus"
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Matecaña",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "node",
+        "id": 5145546229
+      },
+      "snap_max_m": 150
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Gilberto Peláez Ángel",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Gilberto Peláez Ángel",
+          "Gilberto Peláez",
+          "Gilberto Pelaez"
+        ],
+        "bbox": [
+          -75.755,
+          4.806,
+          -75.725,
+          4.825
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "La Libertad",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7679074
+      },
+      "snap_max_m": 150
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Aeropuerto",
+      "source": {
+        "type": "historical_vertex",
+        "object_id": 641,
+        "index": 167
+      },
+      "snap_max_m": 70,
+      "note": "Historical TC13 airport terminal approach; current public access must be checked"
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "El Viajero",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7436917
+      },
+      "road_names": [
+        "Avenida 30 de Agosto"
+      ],
+      "snap_max_m": 150
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Intersección Turín",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Turín",
+          "Turin",
+          "Iglesia de Fátima",
+          "Nuestra Señora de Fátima"
+        ],
+        "bbox": [
+          -75.722,
+          4.811,
+          -75.71,
+          4.821
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Intersección de Turín",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "Turín",
+          "Turin",
+          "Iglesia de Fátima",
+          "Nuestra Señora de Fátima"
+        ],
+        "bbox": [
+          -75.722,
+          4.811,
+          -75.71,
+          4.821
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Centro Comercial La 14",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "La 14",
+          "Centro Comercial La 14",
+          "Almacenes La 14"
+        ],
+        "bbox": [
+          -75.7,
+          4.795,
+          -75.685,
+          4.807
+        ],
+        "kind": "place"
+      },
+      "road_names": [
+        "Calle 17"
+      ],
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "label": "Nacederos",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7679134
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Carrera 8 Bis",
+        "Calle 44"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901464579
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Calle 44",
+        "Carrera 9 Bis"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901466780
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Carrera 9 Bis",
+        "Calle 41"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 4556158244
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Calle 41",
+        "Carrera 9"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 4556158243
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Carrera 9",
+        "Calle 37"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901463031
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Calle 37",
+        "Carrera 10"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901466206
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Carrera 10",
+        "Calle 26"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 920030886
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Calle 26",
+        "Carrera 11"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901471554
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Carrera 11",
+        "Calle 18"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901471668
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Calle 18",
+        "Carrera 15"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 899263629
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Carrera 15",
+        "Calle 17"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 899271099
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26"
+      ],
+      "junction": [
+        "Calle 17",
+        "Carrera 12"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 881267263
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14",
+        "26",
+        "26A"
+      ],
+      "label": "Terminal de Transporte",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 6775847
+      },
+      "road_names": [
+        "Calle 17"
+      ],
+      "snap_max_m": 200,
+      "note": "Bus terminal landmark, not entry into intermunicipal platform"
+    },
+    {
+      "refs": [
+        "14",
+        "26",
+        "26A"
+      ],
+      "label": "Terminal de Transportes",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 6775847
+      },
+      "road_names": [
+        "Calle 17"
+      ],
+      "snap_max_m": 200,
+      "note": "Bus terminal landmark, not entry into intermunicipal platform"
+    },
+    {
+      "refs": [
+        "26",
+        "26A"
+      ],
+      "label": "UTP",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "way",
+        "id": 909873375
+      },
+      "snap_max_m": 180,
+      "note": "Cable station as geographic anchor, not TPC boarding stop"
+    },
+    {
+      "refs": [
+        "26",
+        "26A"
+      ],
+      "label": "Álamos",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7752528
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "label": "Puente Gaitán",
+      "source": {
+        "type": "historical_vertex",
+        "object_id": 635,
+        "index": 0
+      },
+      "snap_max_m": 55,
+      "note": "Historic TC10 departure/turnaround area corroborated by TC42 OID714 start"
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "label": "Pimpollo",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7801669
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "label": "Kennedy",
+      "source": {
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7750113
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "label": "INVICO",
+      "source": {
+        "type": "unique_target",
+        "names": [
+          "INVICO",
+          "Invico"
+        ],
+        "bbox": [
+          -75.7,
+          4.8,
+          -75.68,
+          4.815
+        ],
+        "kind": "place"
+      },
+      "snap_max_m": 180
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "junction": [
+        "Avenida Santander",
+        "Carrera 9"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 903330608
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "junction": [
+        "Carrera 9",
+        "Calle 14"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 901466792
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "junction": [
+        "Calle 13",
+        "Carrera 10"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 881172102
+      },
+      "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "26A"
+      ],
+      "junction": [
+        "Carrera 10",
+        "Avenida Santander"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 1812079748
+      },
+      "snap_max_m": 25
+    }
+  ],
+  "required": [
+    {
+      "ref": "14",
+      "patterns": [
+        "main",
+        "alternate"
+      ],
+      "labels": [
+        "Los Pinos",
+        "El Jordán"
+      ]
+    },
+    {
+      "ref": "14",
+      "patterns": [
+        "el-manzano"
+      ],
+      "labels": [
+        "Canchas Villa Carola",
+        "El Manzano"
+      ]
+    },
+    {
+      "ref": "14",
+      "patterns": [
+        "guayabal-alegrias"
+      ],
+      "labels": [
+        "Los Pinos",
+        "Guayabal",
+        "Alegrías"
+      ]
+    },
+    {
+      "ref": "14",
+      "patterns": [
+        "montelargo"
+      ],
+      "labels": [
+        "Los Pinos",
+        "Montelargo"
+      ]
+    },
+    {
+      "ref": "26",
+      "patterns": [
+        "main"
+      ],
+      "labels": [
+        "Barrio Matecaña",
+        "Matecaña",
+        "Aeropuerto",
+        "UTP"
+      ]
+    },
+    {
+      "ref": "26A",
+      "patterns": [
+        "timed"
+      ],
+      "labels": [
+        "Puente Gaitán",
+        "UTP"
+      ]
+    }
+  ],
+  "limitations": "Source coordinates are geographic waypoints, not verified boarding/turnaround positions. Omitted labels and ordered road coverage must be reported. No public release."
+}
