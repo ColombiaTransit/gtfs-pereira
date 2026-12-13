@@ -1,0 +1,49 @@
+name: Build RT-compatible research feeder GTFS
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/build_feeder_gtfs.py'
+      - 'tests/test_build_feeder_gtfs.py'
+      - '.github/workflows/build-feeder-gtfs.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install holidays
+      - run: python -m unittest discover -s tests -p test_build_feeder_gtfs.py -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-feeder-patterns
+          run-id: 49022747447
+          github-token: ${{ github.token }}
+          path: source/busae
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-feeder-service-evidence
+          run-id: 49082455842
+          github-token: ${{ github.token }}
+          path: source/evidence
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-estimated-feeder-plan
+          run-id: 49085389196
+          github-token: ${{ github.token }}
+          path: source/plan
+      - run: python scripts/build_feeder_gtfs.py --busae source/busae --evidence source/evidence --plan source/plan --out artifacts/draft --start 2026-12-13 --end 2027-12-31 --version research-20261213-v1 --scenario nominal_estimate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pereira-feeder-gtfs-research
+          path: |
+            artifacts/draft/*.zip
+            artifacts/draft/*.json
+          retention-days: 30
