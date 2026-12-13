@@ -6,7 +6,9 @@ import argparse,hashlib,json,math,os,re
 from pathlib import Path
 from urllib.parse import urlsplit
 from collections import defaultdict
-from shapely.geometry import LineString,Point
+from shapely.geometry import LineString,Point,shape
+from shapely.ops import nearest_points
+from shapely.affinity import scale
 from shapely.strtree import STRtree
 from private_overpass import query_overpass
 from resolve_tpc_gap_anchors import fold,bus_way,names
@@ -44,6 +46,26 @@ def collect(source,out,plan):
         (out/f"target-{slug}.json").write_bytes(raw)
         for el in data["elements"]:places[(el["type"],el["id"])]=el
     return roads,nodes,places
+def municipal_areas(out):
+    import requests
+    url="https://services3.arcgis.com/Zdpg0E6lri7EggIc/arcgis/rest/services/Veredas_del_municipio_de_Pereira/FeatureServer/0/query"
+    base={"where":"1=1","outFields":"FID,nombre,corregimie","outSR":"4326","returnGeometry":"true","f":"geojson"}
+    response=requests.get(url,params=base,timeout=(15,60),allow_redirects=False)
+    response.raise_for_status()
+    data=response.json()
+    if data.get("type")!="FeatureCollection" or data.get("exceededTransferLimit"):raise ValueError("Incomplete municipal area source")
+    save(out/"municipal-veredas.geojson",data)
+    return data["features"]
+def replay_capture(source,capture,out):
+    expected="483e8030fa33d4fcb3a08d598c664097ad2ddb119272ca37373a482b7b421603"
+    raw=(capture/"original-roads.json").read_bytes()
+    if hashlib.sha256(raw).hexdigest()!=expected:raise ValueError("Pinned road capture changed")
+    roads=[w for w in json.loads(raw)["elements"] if bus_way(w)]
+    nodes={n:[p["lon"],p["lat"]] for w in roads for n,p in zip(w["nodes"],w["geometry"])}
+    places={}
+    for f in [*source.glob("original-place-candidates-*.json"),*capture.glob("target-*.json")]:
+        for el in read(f)["elements"]:places[(el["type"],el["id"])]=el
+    return roads,nodes,places
 def get_source(spec,nodes,places,gis):
     kind=spec["type"]
     if kind=="osm_node":
@@ -76,6 +98,30 @@ class RoadIndex:
         self.roads=roads
         self.lines=[LineString([xy([p["lon"],p["lat"]]) for p in w["geometry"]]) for w in roads]
         self.tree=STRtree(self.lines)
+    def area_snap(self,spec,areas,limit,road_names=None):
+        wanted={fold(v) for v in spec["names"]}
+        hits=[f for f in areas if fold(str(f["properties"].get("nombre") or "")) in wanted]
+        if len(hits)!=1:return None,{"reason":"municipal_area_missing_or_ambiguous","names":spec["names"],"matches":[f["properties"] for f in hits]}
+        f=hits[0];geom=shape(f["geometry"])
+        if geom.is_empty or not geom.is_valid:return None,{"reason":"invalid_municipal_polygon","properties":f["properties"]}
+        # Geographic area is not a stop. Select a real public road section
+        # inside it, preferably explicitly named, near representative point.
+        poly=scale(geom,xfact=110806,yfact=111195,origin=(0,0))
+        p=poly.representative_point();want={fold(n) for n in road_names or []}
+        ranked=[]
+        for i in self.tree.query(poly):
+            i=int(i);w=self.roads[i];tags=w.get("tags",{})
+            if tags.get("highway") not in {"primary","secondary","tertiary","unclassified","residential","trunk"}:continue
+            if tags.get("access") in {"no","private","customers"}:continue
+            if want and not names(w)&want:continue
+            segment=self.lines[i].intersection(poly)
+            if segment.is_empty or segment.length<10:continue
+            q=nearest_points(p,segment)[1];d=p.distance(q)
+            if d<=limit:ranked.append((d,w["id"],q,w))
+        if not ranked:return None,{"reason":"no_matching_public_road_inside_area","properties":f["properties"]}
+        d,wid,q,w=min(ranked,key=lambda a:(a[0],a[1]))
+        pt=lonlat((q.x,q.y))
+        return {"coordinate":pt,"offset_m":round(d,2),"osm_way":wid,"road_name":w["tags"].get("name")},{"type":"municipal_area_road_candidate","properties":f["properties"],"source_coordinate":lonlat((p.x,p.y)),"candidate_count":len(ranked),"warning":"Not a verified dispatch or stop location"}
     def snap(self,p,limit,road_names=None):
         pt=Point(xy(p));want={fold(n) for n in road_names or []}
         candidates=self.tree.query(pt.buffer(limit))
@@ -89,11 +135,18 @@ class RoadIndex:
         d,i=min(ranked)
         line=self.lines[i];q=line.interpolate(line.project(pt))
         return {"coordinate":lonlat((q.x,q.y)),"offset_m":round(d,2),"osm_way":self.roads[i]["id"],"road_name":self.roads[i].get("tags",{}).get("name")}
-def prepare(record,rules,nodes,places,gis,roads):
+def prepare(record,rules,nodes,places,gis,roads,areas=()):
     seq=record["itinerary"];anchors=[];unresolved=[];covered=set()
     for i,label in enumerate(seq):
-        matches=[r for r in rules if record["ref"] in r["refs"] and (r.get("label")==label or r.get("junction")==seq[i:i+2])]
+        matches=[r for r in rules if record["ref"] in r["refs"] and (not r.get("patterns") or record["pattern"] in r["patterns"]) and (not r.get("occurrence") or seq[:i+1].count(label)==r["occurrence"]) and (r.get("label")==label or r.get("junction")==seq[i:i+2])]
         for rule in matches:
+            if rule["source"]["type"]=="municipal_area":
+                snapped,prov=roads.area_snap(rule["source"],areas,rule.get("snap_max_m",3000),rule.get("road_names"))
+                meta={"sequence":i+1,"label":label,"junction":None,"source":prov,"note":rule.get("note")}
+                if snapped:
+                    anchors.append({**meta,**snapped,"source_coordinate":prov["source_coordinate"]});covered.add(i+1)
+                else:unresolved.append(meta)
+                continue
             p,prov=get_source(rule["source"],nodes,places,gis)
             meta={"sequence":i+1,"label":label,"junction":rule.get("junction"),"source":prov,"note":rule.get("note")}
             if p is None:unresolved.append(meta);continue
@@ -146,16 +199,18 @@ def road_review(seq,path):
 def main():
     p=argparse.ArgumentParser()
     for k in ("source","gis","itineraries","plan","out"):p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--capture",type=Path)
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     raw=(a.gis/"municipal-sitp/layer-2-features.json").read_bytes()
     if hashlib.sha256(raw).hexdigest()!=GIS_SHA:raise ValueError("Pinned GIS source changed")
     gis={f["attributes"]["OBJECTID"]:f for f in json.loads(raw)["features"]}
     plan=read(a.plan);records=read(a.itineraries)["routes"]
-    roadlist,nodes,places=collect(a.source,a.out,plan);roads=RoadIndex(roadlist)
+    roadlist,nodes,places=replay_capture(a.source,a.capture,a.out) if a.capture else collect(a.source,a.out,plan);roads=RoadIndex(roadlist)
+    areas=municipal_areas(a.out)
     reports=[];features=[];abort=False
     for record in records:
         ref,pattern=record["ref"],record["pattern"]
-        anchors,unresolved,uncovered=prepare(record,plan["rules"],nodes,places,gis,roads)
+        anchors,unresolved,uncovered=prepare(record,plan["rules"],nodes,places,gis,roads,areas)
         requirement=next(r for r in plan["required"] if ref==r["ref"] and pattern in r["patterns"])
         missing=[l for l in requirement["labels"] if not any(x["label"]==l for x in anchors)]
         item={"ref":ref,"pattern":pattern,"source_act":record["source_act"],"anchors":anchors,"unresolved_anchor_rules":unresolved,"unanchored_legal_occurrences":uncovered,"missing_required_labels":missing,"complete_verified_route":False}

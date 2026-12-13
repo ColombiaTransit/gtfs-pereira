@@ -36,7 +36,13 @@ jobs:
           run-id: 49098562041
           github-token: ${{ github.token }}
           path: source/gis
-      - name: Route candidates with private services
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-tpc-gap-route-candidates
+          run-id: 49106623027
+          github-token: ${{ github.token }}
+          path: source/capture
+      - name: Route refined candidates with private GraphHopper
         env:
           API_OVERPASS: ${{ vars.API_OVERPASS }}
           GRAPHHOPPER_URL: ${{ vars.GRAPHHOPPER_URL }}
@@ -45,7 +51,7 @@ jobs:
         run: |
           if [ -n "$API_OVERPASS" ]; then echo "::add-mask::$API_OVERPASS"; fi
           if [ -n "$GRAPHHOPPER_URL" ]; then echo "::add-mask::$GRAPHHOPPER_URL"; fi
-          python scripts/reconstruct_tpc_gap_candidates.py --source source/anchors --gis source/gis --itineraries research/tpc-gap-route-itineraries.json --plan research/tpc-gap-candidate-plan.json --out artifacts/candidates
+          python scripts/reconstruct_tpc_gap_candidates.py --source source/anchors --capture source/capture --gis source/gis --itineraries research/tpc-gap-route-itineraries.json --plan research/tpc-gap-candidate-plan.json --out artifacts/candidates
       - uses: actions/upload-artifact@v4
         if: always()
         with:
