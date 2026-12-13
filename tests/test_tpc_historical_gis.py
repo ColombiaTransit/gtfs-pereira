@@ -15,7 +15,7 @@ class HistoricalGISTests(unittest.TestCase):
     def test_gap_routes(self):
         p=Path(__file__).resolve().parents[1]/"research/tpc-gap-route-itineraries.json"
         d=json.loads(p.read_text())["routes"]
-        self.assertEqual([x["ref"] for x in d],["14","26","26A"])
+        self.assertEqual([x["ref"] for x in d],["14"]*5+["26","26A"])
         self.assertTrue(all(x["itinerary"][0]==x["itinerary"][-1] or x["ref"]=="26" for x in d))
-        self.assertTrue(d[1]["origin_conflict"])
-        self.assertEqual(d[2]["departures"],["06:15","07:15","17:15","18:15"])
+        self.assertTrue(next(x for x in d if x["ref"]=="26")["origin_conflict"])
+        self.assertEqual(next(x for x in d if x["ref"]=="26A")["departures"],["06:15","07:15","17:15","18:15"])
