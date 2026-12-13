@@ -16,3 +16,12 @@ class GapCandidateTests(unittest.TestCase):
         a,r=get_source({"type":"unique_target","names":["Guayabal"],"bbox":[-76,4,-75,5]}, {},p,{})
         self.assertIsNone(a)
         self.assertEqual(r["reason"],"ambiguous_target")
+
+    def test_area_road_waypoint(self):
+        roads=RoadIndex([{"id":1,"geometry":[{"lon":-75.700,"lat":4.80},{"lon":-75.69,"lat":4.80}],"tags":{"highway":"tertiary","name":"Rural road"}}])
+        area={"properties":{"FID":99,"nombre":"Guayabal"},"geometry":{"type":"Polygon","coordinates":[[[-75.701,4.799],[-75.695,4.799],[-75.695,4.802],[-75.701,4.802],[-75.701,4.799]]]}}
+        result,source=roads.area_snap({"names":["Guayabal"]},[area],3000)
+        self.assertEqual(source["properties"]["FID"],99)
+        self.assertEqual(result["osm_way"],1)
+        self.assertLessEqual(result["coordinate"][0],-75.695)
+        self.assertAlmostEqual(result["coordinate"][1],4.80)

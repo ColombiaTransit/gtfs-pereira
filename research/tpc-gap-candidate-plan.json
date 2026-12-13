@@ -143,19 +143,14 @@
       ],
       "label": "La Popa",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "La Popa"
-        ],
-        "bbox": [
-          -75.69,
-          4.818,
-          -75.68,
-          4.825
-        ],
-        "kind": "place"
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7734782
       },
-      "snap_max_m": 120
+      "snap_max_m": 180,
+      "road_names": [
+        "Avenida Simón Bolívar"
+      ]
     },
     {
       "refs": [
@@ -163,19 +158,15 @@
       ],
       "label": "Puente Mosquera",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "Puente Mosquera"
-        ],
-        "bbox": [
-          -75.69,
-          4.81,
-          -75.68,
-          4.825
-        ],
-        "kind": "place"
+        "type": "historical_vertex",
+        "object_id": 641,
+        "index": 87
       },
-      "snap_max_m": 100
+      "snap_max_m": 50,
+      "road_names": [
+        "Carrera 21"
+      ],
+      "note": "Decreto 287/2019 Dosquebradas identifies Carrera21 as bridge; historical TC13 corridor."
     },
     {
       "refs": [
@@ -208,7 +199,10 @@
         ],
         "kind": "place"
       },
-      "snap_max_m": 180
+      "snap_max_m": 120,
+      "road_names": [
+        "Vía Los Bohios - La Curva"
+      ]
     },
     {
       "refs": [
@@ -220,7 +214,10 @@
         "osm_type": "relation",
         "id": 7809368
       },
-      "snap_max_m": 180
+      "snap_max_m": 200,
+      "road_names": [
+        "Vía Pereira Armenia"
+      ]
     },
     {
       "refs": [
@@ -232,7 +229,10 @@
         "osm_type": "relation",
         "id": 8181197
       },
-      "snap_max_m": 200
+      "snap_max_m": 200,
+      "road_names": [
+        "Vía Pereira Armenia"
+      ]
     },
     {
       "refs": [
@@ -240,22 +240,15 @@
       ],
       "label": "Guacarí",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "Guacarí",
-          "Guacari",
-          "Condina Guacarí",
-          "Bosques de Guacarí"
-        ],
-        "bbox": [
-          -75.72,
-          4.73,
-          -75.64,
-          4.79
-        ],
-        "kind": "place"
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 11759490
       },
-      "snap_max_m": 200
+      "snap_max_m": 300,
+      "road_names": [
+        "Vía Pereira Armenia"
+      ],
+      "note": "Condina Guacary administrative area and actual primary road."
     },
     {
       "refs": [
@@ -263,12 +256,11 @@
       ],
       "label": "El Jordán",
       "source": {
-        "type": "osm_place",
-        "osm_type": "node",
-        "id": 1398079595
+        "type": "osm_node",
+        "id": 5326453736
       },
-      "snap_max_m": 180,
-      "note": "Vereda El Jordan kindergarten; southern rural locality, not northern homonym"
+      "snap_max_m": 10,
+      "note": "Actual one-way retorno link 551538619, near historical auxiliary Jordan loop OID739 vertex150; replaces wrong carriageway school snap."
     },
     {
       "refs": [
@@ -276,19 +268,11 @@
       ],
       "label": "Laguneta",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "Laguneta"
-        ],
-        "bbox": [
-          -75.66,
-          4.71,
-          -75.62,
-          4.75
-        ],
-        "kind": "place"
+        "type": "osm_place",
+        "osm_type": "node",
+        "id": 703494601
       },
-      "snap_max_m": 200
+      "snap_max_m": 250
     },
     {
       "refs": [
@@ -371,20 +355,15 @@
       ],
       "label": "Punto 30",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "Punto 30",
-          "Punto 30 La Tijera"
-        ],
-        "bbox": [
-          -75.72,
-          4.73,
-          -75.64,
-          4.79
-        ],
-        "kind": "place"
+        "type": "osm_place",
+        "osm_type": "node",
+        "id": 9441046339
       },
-      "snap_max_m": 150
+      "snap_max_m": 400,
+      "road_names": [
+        "Variante Condina"
+      ],
+      "note": "Nearby Guacarí/Condina reference only; exact Punto30 not verified."
     },
     {
       "refs": [
@@ -392,21 +371,14 @@
       ],
       "label": "La Gramínea",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "La Gramínea",
-          "La Graminea",
-          "Vía La Graminea"
-        ],
-        "bbox": [
-          -75.71,
-          4.72,
-          -75.64,
-          4.78
-        ],
-        "kind": "place"
+        "type": "osm_place",
+        "osm_type": "way",
+        "id": 401693298
       },
-      "snap_max_m": 250
+      "snap_max_m": 300,
+      "road_names": [
+        "Vía La Graminea"
+      ]
     },
     {
       "refs": [
@@ -414,21 +386,14 @@
       ],
       "label": "Guayabal",
       "source": {
-        "type": "unique_target",
+        "type": "municipal_area",
         "names": [
-          "Guayabal",
-          "Vereda Guayabal",
-          "Escuela Guayabal"
+          "Guayabal"
         ],
-        "bbox": [
-          -75.73,
-          4.7,
-          -75.64,
-          4.78
-        ],
-        "kind": "place"
+        "rural": true
       },
-      "snap_max_m": 200
+      "snap_max_m": 3000,
+      "note": "Official rural boundary; candidate public-road waypoint inside polygon, not confirmed terminal."
     },
     {
       "refs": [
@@ -436,20 +401,14 @@
       ],
       "label": "Alegrías",
       "source": {
-        "type": "unique_target",
+        "type": "municipal_area",
         "names": [
           "Alegrías",
           "Alegrias"
         ],
-        "bbox": [
-          -75.7,
-          4.74,
-          -75.65,
-          4.77
-        ],
-        "kind": "place"
+        "rural": true
       },
-      "snap_max_m": 220
+      "snap_max_m": 3000
     },
     {
       "refs": [
@@ -457,20 +416,19 @@
       ],
       "label": "Montelargo",
       "source": {
-        "type": "unique_target",
+        "type": "municipal_area",
         "names": [
           "Montelargo",
           "Monte Largo"
         ],
-        "bbox": [
-          -75.74,
-          4.73,
-          -75.7,
-          4.78
-        ],
-        "kind": "place"
+        "rural": true
       },
-      "snap_max_m": 220
+      "snap_max_m": 3000,
+      "road_names": [
+        "Via Altagracia",
+        "Vía Pereira Armenia",
+        "Variante Condina"
+      ]
     },
     {
       "refs": [
@@ -478,20 +436,14 @@
       ],
       "label": "Guayabo",
       "source": {
-        "type": "unique_target",
+        "type": "municipal_area",
         "names": [
           "Guayabo",
           "El Guayabo"
         ],
-        "bbox": [
-          -75.74,
-          4.72,
-          -75.65,
-          4.78
-        ],
-        "kind": "place"
+        "rural": true
       },
-      "snap_max_m": 220
+      "snap_max_m": 3000
     },
     {
       "refs": [
@@ -499,19 +451,13 @@
       ],
       "label": "Guadalajara",
       "source": {
-        "type": "unique_target",
+        "type": "municipal_area",
         "names": [
           "Guadalajara"
         ],
-        "bbox": [
-          -75.74,
-          4.72,
-          -75.65,
-          4.78
-        ],
-        "kind": "place"
+        "rural": true
       },
-      "snap_max_m": 220
+      "snap_max_m": 3000
     },
     {
       "refs": [
@@ -519,20 +465,11 @@
       ],
       "label": "Santa Mónica",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "Santa Mónica",
-          "Santa Monica"
-        ],
-        "bbox": [
-          -75.69,
-          4.82,
-          -75.67,
-          4.835
-        ],
-        "kind": "place"
+        "type": "osm_node",
+        "id": 881257281
       },
-      "snap_max_m": 150
+      "snap_max_m": 10,
+      "note": "Carrera21/Calle21 adjacent corridor; not exact neighborhood centre."
     },
     {
       "refs": [
@@ -890,14 +827,14 @@
       ],
       "label": "El Viajero",
       "source": {
-        "type": "osm_place",
-        "osm_type": "relation",
-        "id": 7436917
+        "type": "osm_node",
+        "id": 4974403061
       },
       "road_names": [
         "Avenida 30 de Agosto"
       ],
-      "snap_max_m": 150
+      "snap_max_m": 10,
+      "note": "Eastbound Av30 at El Viajero, not westbound platform."
     },
     {
       "refs": [
@@ -905,22 +842,11 @@
       ],
       "label": "Intersección Turín",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "Turín",
-          "Turin",
-          "Iglesia de Fátima",
-          "Nuestra Señora de Fátima"
-        ],
-        "bbox": [
-          -75.722,
-          4.811,
-          -75.71,
-          4.821
-        ],
-        "kind": "place"
+        "type": "osm_node",
+        "id": 8505716502
       },
-      "snap_max_m": 180
+      "snap_max_m": 10,
+      "note": "Start of directed Carrera 8 Bis way150679661 at Turin corridor."
     },
     {
       "refs": [
@@ -928,22 +854,15 @@
       ],
       "label": "Intersección de Turín",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "Turín",
-          "Turin",
-          "Iglesia de Fátima",
-          "Nuestra Señora de Fátima"
-        ],
-        "bbox": [
-          -75.722,
-          4.811,
-          -75.71,
-          4.821
-        ],
-        "kind": "place"
+        "type": "osm_place",
+        "osm_type": "relation",
+        "id": 7707091
       },
-      "snap_max_m": 180
+      "snap_max_m": 150,
+      "road_names": [
+        "Avenida 30 de Agosto"
+      ],
+      "note": "Turín transit platform reference; carriageway still subject to route audit."
     },
     {
       "refs": [
@@ -1198,7 +1117,10 @@
         "id": 909873375
       },
       "snap_max_m": 180,
-      "note": "Cable station as geographic anchor, not TPC boarding stop"
+      "note": "Cable station as geographic anchor, not TPC boarding stop",
+      "road_names": [
+        "Avenida Juan B. Gutiérrez"
+      ]
     },
     {
       "refs": [
@@ -1211,7 +1133,13 @@
         "osm_type": "relation",
         "id": 7752528
       },
-      "snap_max_m": 180
+      "snap_max_m": 180,
+      "road_names": [
+        "Calle 11",
+        "Calle 12",
+        "Calle 13",
+        "Carrera 27"
+      ]
     },
     {
       "refs": [
@@ -1232,11 +1160,16 @@
       ],
       "label": "Pimpollo",
       "source": {
-        "type": "osm_place",
-        "osm_type": "relation",
-        "id": 7801669
+        "type": "historical_vertex",
+        "object_id": 714,
+        "index": 16
       },
-      "snap_max_m": 180
+      "snap_max_m": 30,
+      "road_names": [
+        "Carrera 12",
+        "Calle 18"
+      ],
+      "note": "TC42 historical route on public street adjacent Pimpollo, avoids neighborhood dead-end."
     },
     {
       "refs": [
@@ -1244,11 +1177,15 @@
       ],
       "label": "Kennedy",
       "source": {
-        "type": "osm_place",
-        "osm_type": "relation",
-        "id": 7750113
+        "type": "historical_vertex",
+        "object_id": 714,
+        "index": 42
       },
-      "snap_max_m": 180
+      "snap_max_m": 30,
+      "road_names": [
+        "Avenida Santander"
+      ],
+      "note": "Historical TC42 point at Avenida Santander by Kennedy."
     },
     {
       "refs": [
@@ -1256,20 +1193,11 @@
       ],
       "label": "INVICO",
       "source": {
-        "type": "unique_target",
-        "names": [
-          "INVICO",
-          "Invico"
-        ],
-        "bbox": [
-          -75.7,
-          4.8,
-          -75.68,
-          4.815
-        ],
-        "kind": "place"
+        "type": "osm_node",
+        "id": 881166914
       },
-      "snap_max_m": 180
+      "snap_max_m": 10,
+      "note": "Calle14/Carrera13 node next to Edificio Invico OSM way547107825; municipal demarcation notice identifies this intersection."
     },
     {
       "refs": [
@@ -1326,6 +1254,56 @@
         "id": 1812079748
       },
       "snap_max_m": 25
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "patterns": [
+        "alternate"
+      ],
+      "junction": [
+        "Carrera 19",
+        "Avenida Santa Mónica (Calle 18)"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 892255675
+      },
+      "snap_max_m": 10
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "patterns": [
+        "alternate"
+      ],
+      "label": "Calle 17",
+      "occurrence": 1,
+      "source": {
+        "type": "osm_node",
+        "id": 892248681
+      },
+      "snap_max_m": 10,
+      "note": "Dosquebradas Calle17, not Pereira homonym"
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "patterns": [
+        "alternate"
+      ],
+      "junction": [
+        "Calle 12",
+        "Carrera 20"
+      ],
+      "source": {
+        "type": "osm_node",
+        "id": 893181776
+      },
+      "snap_max_m": 10
     }
   ],
   "required": [
@@ -1394,5 +1372,6 @@
       ]
     }
   ],
-  "limitations": "Source coordinates are geographic waypoints, not verified boarding/turnaround positions. Omitted labels and ordered road coverage must be reported. No public release."
+  "limitations": "Source coordinates are geographic waypoints, not verified boarding/turnaround positions. Omitted labels and ordered road coverage must be reported. No public release.",
+  "revision": "v2_pinned_capture_municipal_veredas_and_directed_corrections"
 }
