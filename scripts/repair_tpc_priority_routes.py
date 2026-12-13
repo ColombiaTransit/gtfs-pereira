@@ -76,11 +76,15 @@ def fetch_places(out):
         for el in data["elements"]:places[(el["type"],el["id"])]=el
     return places
 def reconstruct43(record,plan,places,nodes,index):
-    seq=record["itinerary"];specs={s["label"]:s for s in plan["place_specs"]};junc={tuple(x["junction"]):x["id"] for x in plan["junction_nodes"]}
+    seq=record["itinerary"];specs=plan["place_specs"];junc={tuple(x["junction"]):x["id"] for x in plan["junction_nodes"]}
     anchors=[];missing=[];covered=set()
     for i,label in enumerate(seq):
-        if label in specs:
-            s=specs[label];p,prov=get_source({"type":"unique_target","names":s["aliases"],"bbox":s["bbox"]},{},places,{})
+        matches=[s for s in specs if s["label"]==label and (not s.get("occurrence") or seq[:i+1].count(label)==s["occurrence"]) and (not s.get("patterns") or record["pattern"] in s["patterns"])]
+        if matches:
+            if len(matches)!=1:raise ValueError("Ambiguous curated rule: "+label)
+            s=matches[0]
+            spec=s.get("source") or {"type":"unique_target","names":s["aliases"],"bbox":s["bbox"]}
+            p,prov=get_source(spec,nodes,places,{})
             snapped=index.snap(p,s["max_snap"],s.get("road_names")) if p else None
             if snapped:anchors.append({"sequence":i+1,"label":label,"source":prov,**snapped});covered.add(i+1)
             else:missing.append({"sequence":i+1,"label":label,"source":prov})
