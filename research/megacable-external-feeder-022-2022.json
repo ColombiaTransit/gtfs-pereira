@@ -1,0 +1,294 @@
+{
+  "status": "historical_provisional_legal_evidence_not_current_service",
+  "source": {
+    "act": "2022:022",
+    "gazette": 9,
+    "publication": "2022-01-22",
+    "pages": 15,
+    "sha256": "5182d89b8661edc40818b6c61153c6a698de6f2456302cf00321a0ded054ff77",
+    "operative_pages": [
+      9,
+      13
+    ],
+    "effective_rule": "Replaces articles 1 and 2 of 016; effective on publication; other clauses remain"
+  },
+  "source_016_status": "missing; 022 replaces articles 1 and 2, other clauses remain",
+  "route_families": 5,
+  "patterns": [
+    {
+      "ref": "61",
+      "pattern": "Guayabal",
+      "busae_candidate_line_id": 5659,
+      "operators": [
+        "Líneas Pereiranas S.A."
+      ],
+      "general_headway_min": 5,
+      "vehicles": 2,
+      "length_km": 3.92,
+      "pdf_pages": [
+        9,
+        11
+      ],
+      "origin_as_printed": "Guayabal",
+      "itinerary": [
+        "Guayabal (Manzana 101)",
+        "Vía principal El Remanso Las Brisas",
+        "Las Brisas",
+        "Carrera 25",
+        "Calle 13 E",
+        "Carrera 26",
+        "Calle 14 E",
+        "Estación cable aéreo Las Brisas",
+        "Carrera 25",
+        "Vía principal Las Brisas El Remanso",
+        "Guayabal (Manzana 101)"
+      ],
+      "source_act": "2022:022",
+      "legal_status": "provisional_historical",
+      "current_operation": null,
+      "busae_alias_status": "name_candidate_unverified_pattern",
+      "day_types": null
+    },
+    {
+      "ref": "62",
+      "pattern": "Remanso",
+      "busae_candidate_line_id": 7983,
+      "operators": [
+        "Cooperativa Urbanos de Pereira"
+      ],
+      "general_headway_min": 5,
+      "vehicles": 2,
+      "length_km": 3.3,
+      "pdf_pages": [
+        9,
+        11
+      ],
+      "origin_as_printed": "Remanso",
+      "itinerary": [
+        "Remanso",
+        "Vía principal El Remanso Las Brisas",
+        "Las Brisas",
+        "Carrera 25",
+        "Calle 13 E",
+        "Carrera 26",
+        "Calle 14 E",
+        "Estación cable aéreo Las Brisas",
+        "Carrera 25",
+        "Vía principal Las Brisas El Remanso",
+        "El Remanso"
+      ],
+      "source_act": "2022:022",
+      "legal_status": "provisional_historical",
+      "current_operation": null,
+      "busae_alias_status": "name_candidate_unverified_pattern",
+      "day_types": null
+    },
+    {
+      "ref": "63",
+      "pattern": "Tokio",
+      "busae_candidate_line_id": 5660,
+      "operators": [
+        "Superbuses Ltda."
+      ],
+      "general_headway_min": 8,
+      "vehicles": 1,
+      "length_km": 2.54,
+      "pdf_pages": [
+        9,
+        12
+      ],
+      "origin_as_printed": "Tokio",
+      "itinerary": [
+        "Tokio (Glorieta retorno Barrio Tokio)",
+        "Glorieta Barrio Las Brisas",
+        "Carrera 25",
+        "Calle 13 E",
+        "Carrera 26",
+        "Calle 14 E",
+        "Estación cable aéreo Las Brisas",
+        "Carrera 25",
+        "Glorieta Barrio Las Brisas",
+        "Tokio (Glorieta retorno Barrio Tokio)"
+      ],
+      "source_act": "2022:022",
+      "legal_status": "provisional_historical",
+      "current_operation": null,
+      "busae_alias_status": "name_candidate_unverified_pattern",
+      "day_types": null
+    },
+    {
+      "ref": "64",
+      "pattern": "Las Margaritas",
+      "busae_candidate_line_id": 5661,
+      "operators": [
+        "Transportes Servilujo S.A.",
+        "Cooperativa San Fernando"
+      ],
+      "peak_headway_min": 7,
+      "offpeak_headway_min": 8,
+      "vehicles": 4,
+      "length_km": 4.43,
+      "pdf_pages": [
+        9,
+        12
+      ],
+      "origin_as_printed": "Monserrate",
+      "origin_conflict": true,
+      "recital_service_windows": [
+        {
+          "start": "04:47",
+          "end": "08:07"
+        },
+        {
+          "start": "12:05",
+          "end": "14:11"
+        },
+        {
+          "start": "16:39",
+          "end": "20:08"
+        }
+      ],
+      "itinerary": [
+        "Las Margaritas",
+        "El Otoño",
+        "Intermedio",
+        "Iglesia Villasantana",
+        "Las Brisas",
+        "Carrera 24",
+        "Calle 14 Este",
+        "Estación cable aéreo Las Brisas",
+        "Carrera 25",
+        "Calle 13 Este",
+        "Carrera 26",
+        "Calle 14 Este",
+        "Las Brisas",
+        "Carrera 24",
+        "Iglesia Villasantana",
+        "Las Margaritas"
+      ],
+      "source_act": "2022:022",
+      "legal_status": "provisional_historical",
+      "current_operation": null,
+      "busae_alias_status": "name_candidate_unverified_pattern",
+      "day_types": null
+    },
+    {
+      "ref": "65",
+      "pattern": "Monserrate",
+      "busae_candidate_line_id": 5662,
+      "operators": [
+        "Transperla del Otún S.A.",
+        "Transportes Urbanos Cañarte Ltda."
+      ],
+      "general_headway_min": 9,
+      "vehicles": 3,
+      "length_km": 4.59,
+      "pdf_pages": [
+        10,
+        13
+      ],
+      "origin_as_printed": "Canceles",
+      "origin_conflict": true,
+      "recital_service_windows": [
+        {
+          "start": "04:47",
+          "end": "08:07"
+        },
+        {
+          "start": "12:05",
+          "end": "14:11"
+        },
+        {
+          "start": "16:39",
+          "end": "20:08"
+        }
+      ],
+      "itinerary": [
+        "Monserrate",
+        "Iglesia Villasantana",
+        "Puesto de Salud Villasantana",
+        "Danubio",
+        "Las Brisas",
+        "Carrera 25",
+        "Estación cable aéreo Las Brisas",
+        "Carrera 25",
+        "Calle 13 Este",
+        "Carrera 26",
+        "Calle 14 Este",
+        "Las Brisas",
+        "Carrera 24",
+        "Las Brisas",
+        "Danubio",
+        "Iglesia Villasantana",
+        "Monserrate"
+      ],
+      "source_act": "2022:022",
+      "legal_status": "provisional_historical",
+      "current_operation": null,
+      "busae_alias_status": "name_candidate_unverified_pattern",
+      "day_types": null
+    },
+    {
+      "ref": "65",
+      "pattern": "Canceles",
+      "busae_candidate_line_id": 5662,
+      "operators": [
+        "Transperla del Otún S.A.",
+        "Transportes Urbanos Cañarte Ltda."
+      ],
+      "general_headway_min": 7,
+      "vehicles": null,
+      "length_km": 5.64,
+      "pdf_pages": [
+        10,
+        13
+      ],
+      "recital_service_windows": [
+        {
+          "start": "04:47",
+          "end": "08:07"
+        },
+        {
+          "start": "12:05",
+          "end": "14:11"
+        },
+        {
+          "start": "16:39",
+          "end": "20:08"
+        }
+      ],
+      "notes": "Special hours; exact allocation within three windows not specified; itinerary printed ends at Las Brisas station despite circular title.",
+      "itinerary": [
+        "Canceles",
+        "Danubio",
+        "Las Brisas",
+        "Carrera 25",
+        "Estación cable aéreo Las Brisas",
+        "Carrera 25",
+        "Calle 13 Este",
+        "Carrera 26",
+        "Calle 14 Este",
+        "Las Brisas",
+        "Carrera 24",
+        "Las Brisas",
+        "Danubio",
+        "Iglesia Villasantana",
+        "Monserrate Puesto de Salud Villasantana",
+        "Canceles",
+        "Las Brisas",
+        "Estación cable aéreo Las Brisas"
+      ],
+      "source_act": "2022:022",
+      "legal_status": "provisional_historical",
+      "current_operation": null,
+      "busae_alias_status": "name_candidate_unverified_pattern",
+      "day_types": null
+    }
+  ],
+  "limitations": [
+    "No current confirmation or verified Busae journey/stop identity matches. 61–65 are route families, not seven distinct routes. Málaga and Mirador Llano Grande absent from this act.",
+    "Recital windows for 64 and 65: 04:47–08:07,12:05–14:11,16:39–20:08. Precise special Canceles trip times and weekday/holiday coverage unspecified; do not generate fake daily calendar.",
+    "64 and 65 origin fields conflict with titles. Canceles itinerary last point differs from circular title. Retain source text/sequence without inventing closing segment.",
+    "61,62,63 all-day start/end not supplied; 016 unmodified provisions unavailable."
+  ]
+}

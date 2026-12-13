@@ -1,5 +1,5 @@
 {
-  "status": "official_index_leads_not_operative_text",
+  "status": "seven_requested_acts_supplied_visual_review",
   "source_run": 49093519282,
   "source_artifacts": {
     "2022": 16666054990,
@@ -18,7 +18,9 @@
       "index": "https://www.amco.gov.co/documentos/267/1-enero-2022/",
       "scope": "Modifies 016, provisional external Megacable feeder conditions",
       "kind": "cable_feeders",
-      "refs": null
+      "refs": null,
+      "status": "supplied_visual_review",
+      "sha256": "5182d89b8661edc40818b6c61153c6a698de6f2456302cf00321a0ded054ff77"
     },
     {
       "year": 2024,
@@ -30,6 +32,26 @@
       "scope": "Changes TPC route operation and itineraries; scope corroborated by May 2024 resolution 227 listing",
       "kind": "nominal_tpc",
       "refs": [
+        "1",
+        "2",
+        "3",
+        "13",
+        "14",
+        "16",
+        "17",
+        "20",
+        "21",
+        "23",
+        "28",
+        "34",
+        "37",
+        "38",
+        "43",
+        "44"
+      ],
+      "status": "supplied_visual_review",
+      "sha256": "e9b14361087e5bea1dfa3b9e0285d9fd1081cd6be7d162a1d41d88ec9a34a7ad",
+      "operative_refs": [
         "1",
         "2",
         "3",
@@ -70,7 +92,21 @@
         "38",
         "43",
         "44"
-      ]
+      ],
+      "status": "supplied_visual_review",
+      "sha256": "f22e0e312448c52b08ca91713f2aaeec7115f4ff4186be57524246c7dc0bfdc7",
+      "operative_refs": [
+        "1",
+        "14",
+        "17",
+        "21",
+        "23",
+        "28",
+        "37",
+        "38",
+        "44"
+      ],
+      "scope_conflict": "Title lists 12; operative Article 1 lists nine; 16,34,43 not replaced."
     },
     {
       "year": 2024,
@@ -82,6 +118,11 @@
       "scope": "Amends article 1 of 227/2024 specifically itinerary and dispatch location of route 44 Los Molinos–Caimalito",
       "kind": "nominal_tpc",
       "refs": [
+        "44"
+      ],
+      "status": "supplied_visual_review",
+      "sha256": "a4f677957a22ce4508b60b8f33ddbd03658536cb4a09031164c62276708a1902",
+      "operative_refs": [
         "44"
       ]
     },
@@ -100,6 +141,12 @@
       ],
       "variants": [
         "39A"
+      ],
+      "status": "supplied_visual_review",
+      "sha256": "06a6bd1782f3a3e828e7114e9893bc8f425cd9791f7d8c282019418a95d2ceac",
+      "operative_refs": [
+        "9",
+        "39"
       ]
     },
     {
@@ -115,6 +162,13 @@
         "10",
         "35",
         "38"
+      ],
+      "status": "supplied_visual_review",
+      "sha256": "109fe9690a3994c1b78ae323319f16987707b1e940182cedda640b1f6de6b252",
+      "operative_refs": [
+        "10",
+        "35",
+        "38"
       ]
     },
     {
@@ -126,7 +180,9 @@
       "index": "https://www.amco.gov.co/documentos/983/8-agosto/",
       "scope": "Temporary post-earthquake authorization for provisional TPC detours; expiration/implementation unknown",
       "kind": "temporary_tpc",
-      "refs": null
+      "refs": null,
+      "status": "supplied_visual_review",
+      "sha256": "2124dc07e186fd9b145facb832f1dde0555dcd06c3f37ef1704c15abda49cc96"
     },
     {
       "year": 2026,
@@ -192,7 +248,7 @@
   ],
   "route_review_counts": {
     "suspended_reinstatement_unverified": 3,
-    "later_nominal_act_pending": 20,
+    "later_nominal_act_reviewed": 20,
     "no_later_nominal_change_identified": 20
   },
   "route_review": [
@@ -201,7 +257,7 @@
       "operator": "Transportes Urbanos Cañarte Ltda.",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -214,14 +270,15 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:227"
     },
     {
       "ref": "2",
       "operator": "Urbanos Superbuses Ltda.",
       "baseline_source": "2209",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -229,14 +286,15 @@
           "gazette": 30
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:179"
     },
     {
       "ref": "3",
       "operator": "Transportes Urbanos Cañarte Ltda.",
       "baseline_source": "227",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -244,7 +302,8 @@
           "gazette": 30
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:179"
     },
     {
       "ref": "4",
@@ -253,7 +312,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "5",
@@ -262,7 +322,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "6",
@@ -271,7 +332,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "7",
@@ -280,7 +342,8 @@
       "legal_status_2021": "suspended_article_2",
       "review_status": "suspended_reinstatement_unverified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "7A",
@@ -289,7 +352,8 @@
       "legal_status_2021": "suspended_article_2",
       "review_status": "suspended_reinstatement_unverified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "8",
@@ -298,14 +362,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2022:2209"
     },
     {
       "ref": "9",
       "operator": "Cooperativa Urbanos de Pereira",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "451",
@@ -313,14 +378,15 @@
           "gazette": 77
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:451"
     },
     {
       "ref": "10",
       "operator": "Cooperativa San Fernando",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "560",
@@ -328,7 +394,8 @@
           "gazette": 78
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2025:560"
     },
     {
       "ref": "11",
@@ -337,7 +404,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2022:227"
     },
     {
       "ref": "12",
@@ -346,14 +414,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2022:227"
     },
     {
       "ref": "13",
       "operator": "Líneas Pereiranas S.A.",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -361,14 +430,15 @@
           "gazette": 30
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:179"
     },
     {
       "ref": "14",
       "operator": "Transperla del Otún S.A.",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -381,7 +451,8 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:227"
     },
     {
       "ref": "15",
@@ -390,14 +461,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "16",
       "operator": "Líneas Pereiranas S.A.",
       "baseline_source": "227",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -410,14 +482,15 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:179"
     },
     {
       "ref": "17",
       "operator": "Transportes Urbanos Cañarte Ltda.",
       "baseline_source": "227",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -430,7 +503,8 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:227"
     },
     {
       "ref": "18",
@@ -439,7 +513,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "19",
@@ -448,14 +523,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "20",
       "operator": "Cooperativa San Fernando",
       "baseline_source": "227",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -463,14 +539,15 @@
           "gazette": 30
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:179"
     },
     {
       "ref": "21",
       "operator": "Transportes Servilujo S.A.",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -483,7 +560,8 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:227"
     },
     {
       "ref": "22",
@@ -492,14 +570,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "23",
       "operator": "Transportes Servilujo S.A.",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -512,7 +591,8 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:227"
     },
     {
       "ref": "24",
@@ -521,7 +601,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "25",
@@ -530,7 +611,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2022:2209"
     },
     {
       "ref": "26",
@@ -539,7 +621,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2022:227"
     },
     {
       "ref": "27",
@@ -548,14 +631,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2022:227"
     },
     {
       "ref": "28",
       "operator": "Transportes Servilujo S.A.",
       "baseline_source": "227",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -568,7 +652,8 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:227"
     },
     {
       "ref": "29",
@@ -577,7 +662,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "30",
@@ -586,7 +672,8 @@
       "legal_status_2021": "suspended_article_2",
       "review_status": "suspended_reinstatement_unverified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "31",
@@ -595,7 +682,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "32",
@@ -604,7 +692,8 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "33",
@@ -613,14 +702,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "34",
       "operator": "Cooperativa San Fernando",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -633,14 +723,15 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:179"
     },
     {
       "ref": "35",
       "operator": "Cooperativa San Fernando",
       "baseline_source": "2209",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "560",
@@ -648,7 +739,8 @@
           "gazette": 78
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2025:560"
     },
     {
       "ref": "36",
@@ -657,14 +749,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2022:2209"
     },
     {
       "ref": "37",
       "operator": "Transperla del Otún S.A.",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -677,14 +770,15 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:227"
     },
     {
       "ref": "38",
       "operator": "Transperla del Otún S.A.",
       "baseline_source": "227",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -702,14 +796,15 @@
           "gazette": 78
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2025:560"
     },
     {
       "ref": "39",
       "operator": "Transportes Servilujo S.A.",
       "baseline_source": "227",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "451",
@@ -717,7 +812,8 @@
           "gazette": 77
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:451"
     },
     {
       "ref": "42",
@@ -726,14 +822,15 @@
       "legal_status_2021": "not_suspended_by_article_2",
       "review_status": "no_later_nominal_change_identified",
       "pending_nominal_acts": [],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2021:159"
     },
     {
       "ref": "43",
       "operator": "Transportes Urbanos Cañarte Ltda.",
       "baseline_source": "227",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -746,14 +843,15 @@
           "gazette": 38
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:179"
     },
     {
       "ref": "44",
       "operator": "Líneas Pereiranas S.A.",
       "baseline_source": "159",
       "legal_status_2021": "not_suspended_by_article_2",
-      "review_status": "later_nominal_act_pending",
+      "review_status": "later_nominal_act_reviewed",
       "pending_nominal_acts": [
         {
           "resolution": "179",
@@ -771,7 +869,8 @@
           "gazette": 49
         }
       ],
-      "current_operation": null
+      "current_operation": null,
+      "latest_reviewed_source": "2024:266"
     }
   ],
   "limitations": [
@@ -781,5 +880,10 @@
     "2024 resolution 227 is distinct from 2022 resolution 227. Key all acts by year and number.",
     "20 parent route families pending later nominal acts; remaining families are eligible for historical baseline transcription, not assumed current.",
     "Temporary earthquake detours and mixed transport separate from nominal TPC. 016 still unavailable. No geometry reconstruction or GTFS generation."
-  ]
+  ],
+  "route_review_counts_prior": {
+    "suspended_reinstatement_unverified": 3,
+    "later_nominal_act_pending": 20,
+    "no_later_nominal_change_identified": 20
+  }
 }
