@@ -1,0 +1,40 @@
+route_ref,name,source_id,approx_loop_length_m,explicit_osm_member_occurrences,intermediate_network_proximity_candidates_30m,historical_peak_min,geometry_source,current_frequency,publication_status
+C4,Altagracia,39,21280.2,2,0,10,UPIT,unknown,blocked
+C5,Guayacanes-Cardal,37,7124.7,2,0,8,UPIT,unknown,blocked
+C6,Morelia,34,11626.8,2,0,,UPIT,unknown,blocked
+C7,Mercasa,32,9214.1,2,1,,UPIT,unknown,blocked
+C8,Perla del Sur,30,4674.7,2,0,,UPIT,unknown,blocked
+C9,San Joaquín,28,5791.0,2,0,,UPIT,unknown,blocked
+C10,2500 Lotes,27,5800.1,2,0,6,UPIT,unknown,blocked
+C11,Terranova,24,4287.5,2,0,,UPIT,unknown,blocked
+C12,El Dorado,22,7091.3,2,0,,UPIT,unknown,blocked
+C13,Villa Ligia,21,5462.6,2,0,,UPIT,unknown,blocked
+C14,Naranjito,20,6299.1,2,0,,UPIT,unknown,blocked
+C15,Belmonte,18,9871.1,1,0,,UPIT,unknown,blocked
+C16,Estadio,16,6254.5,2,0,,UPIT,unknown,blocked
+C17,Galicia,14,20364.2,1,0,8,UPIT,unknown,blocked
+C18,Cerritos,13,32576.3,1,5,10,UPIT,unknown,blocked
+C19,Montelíbano,12,7655.2,2,0,6,UPIT,unknown,blocked
+C20,Miraflores,11,6635.8,2,0,8,UPIT,unknown,blocked
+C21,San Fernando,10,3460.8,2,0,,UPIT,unknown,blocked
+C22,Altavista,9,5425.7,2,0,,UPIT,unknown,blocked
+C23,Estadio II,8,8894.4,1,0,,UPIT,unknown,blocked
+C24,Puerto Caldas,7,45622.1,1,12,22,UPIT,unknown,blocked
+C25,Aeropuerto,6,7014.1,1,0,,UPIT,unknown,blocked
+C26,Salamanca,5,8637.2,2,1,,UPIT,unknown,blocked
+C27,UTP,4,17314.8,2,25,10,UPIT,unknown,blocked
+C28,La Virginia,9701232,57801.0,2,25,22,OSM,unknown,blocked
+D4,Camilo Torres,38,5541.3,2,0,,UPIT,unknown,blocked
+D5,Pablo Sexto,36,2823.6,2,0,,UPIT,unknown,blocked
+D6,Bombay,35,6572.5,2,0,,UPIT,unknown,blocked
+D7,Calle 52,33,3408.1,2,0,,UPIT,unknown,blocked
+D8,La Mariana,31,6953.7,2,0,9,UPIT,unknown,blocked
+D9,Pinos 1,29,9731.8,2,0,8,UPIT,unknown,blocked
+D10,Bosques 3-4,26,10350.8,2,0,8,UPIT,unknown,blocked
+D11,San Diego,25,5768.8,2,0,,UPIT,unknown,blocked
+D12,Boquerón,23,13981.8,2,0,30,UPIT,unknown,blocked
+D13,Primavera Asul,9768298,3832.8,2,0,,OSM,unknown,blocked
+D14,Playa Rica,19,6692.3,2,0,,UPIT,unknown,blocked
+D15,Pueblo Sol,17,4956.6,2,0,,UPIT,unknown,blocked
+D16,Milán,15,3176.5,1,0,,UPIT,unknown,blocked
+D17,Molivento,9833169,3318.2,1,0,,OSM,unknown,blocked
