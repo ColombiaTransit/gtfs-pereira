@@ -1,0 +1,216 @@
+{
+  "status": "manual_ordered_street_transcription_not_geocoded",
+  "routes": [
+    {
+      "ref": "14",
+      "source_act": "2024:227",
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "pattern": "main",
+      "operator": "Transperla del Otún S.A.",
+      "title": "Los Pinos - El Jordán - Los Pinos",
+      "origin_as_printed": "Los Pinos",
+      "peak_headway_min": 8,
+      "offpeak_headway_min": 10,
+      "itinerary": [
+        "Los Pinos",
+        "Bosques de la Acuarela",
+        "Tejares de la Loma",
+        "Avenida del Ferrocarril",
+        "El Mandarino",
+        "Avenida del Ferrocarril",
+        "Agua Azul",
+        "Avenida Simón Bolívar",
+        "Calle 43",
+        "Avenida Los Molinos",
+        "La Pradera",
+        "Avenida Las Torres",
+        "Avenida La Pradera",
+        "Carrera 19",
+        "Calle 15",
+        "Carrera 16 Bis",
+        "La Popa",
+        "Intersección Viaducto",
+        "Puente Mosquera",
+        "Glorieta Avenida del Río",
+        "Vía antiguo Bavaria",
+        "Carrera 6",
+        "Calle 10",
+        "Carrera 8",
+        "Calle 8",
+        "Carrera 12 Bis",
+        "Calle 13",
+        "Carrera 10",
+        "Avenida del Ferrocarril",
+        "Carrera 12",
+        "Calle 18",
+        "Carrera 15",
+        "Calle 17",
+        "Vía al Barrio San Luis",
+        "La Curva",
+        "Caracol",
+        "Huertas",
+        "Guacarí",
+        "El Jordán",
+        "Guacarí",
+        "Huertas",
+        "Caracol",
+        "La Curva",
+        "Vía al Barrio San Luis",
+        "Calle 17",
+        "Terminal de Transportes",
+        "Calle 17",
+        "Carrera 10",
+        "Calle 9",
+        "Carrera 7",
+        "Avenida Ferrocarril",
+        "Carrera 6",
+        "Vía antiguo Bavaria",
+        "Puente Mosquera",
+        "La Popa",
+        "Avenida Valher",
+        "Santa Mónica",
+        "Carrera 21",
+        "La Pradera",
+        "Calle 21",
+        "Avenida Las Torres",
+        "Carrera 21",
+        "Avenida Los Molinos",
+        "El Progreso",
+        "Los Molinos",
+        "Calle 43",
+        "Avenida Simón Bolívar",
+        "Intersección Avenida del Ferrocarril",
+        "Avenida del Ferrocarril",
+        "Tejares de la Loma",
+        "Bosques de la Acuarela",
+        "Los Pinos"
+      ],
+      "other_patterns_pending": [
+        {
+          "pattern": "alternate",
+          "pdf_pages": [
+            10,
+            10
+          ]
+        },
+        {
+          "pattern": "El Manzano",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        },
+        {
+          "pattern": "Guayabal y Alegrías",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        },
+        {
+          "pattern": "Montelargo",
+          "pdf_pages": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "26",
+      "source_act": "2022:227",
+      "pdf_pages": [
+        18,
+        18
+      ],
+      "pattern": "main",
+      "operator": "Transportes Servilujo S.A.",
+      "title": "Matecaña - UTP - Matecaña",
+      "origin_as_printed": "Pimpollo",
+      "origin_conflict": true,
+      "general_headway_min": 30,
+      "minimum_fleet": 7,
+      "itinerary": [
+        "Barrio Matecaña",
+        "Gilberto Peláez Ángel",
+        "La Libertad",
+        "Aeropuerto",
+        "Avenida 30 de Agosto",
+        "El Viajero",
+        "Avenida 30 de Agosto",
+        "Intersección Turín",
+        "Carrera 8 Bis",
+        "Calle 44",
+        "Carrera 9 Bis",
+        "Calle 41",
+        "Carrera 9",
+        "Calle 37",
+        "Carrera 10",
+        "Calle 26",
+        "Carrera 14",
+        "Calle 15",
+        "Carrera 11",
+        "Calle 17",
+        "Colegio Comercial La 14",
+        "Terminal de Transportes",
+        "UTP",
+        "Álamos",
+        "Calle 17",
+        "Terminal de Transporte",
+        "Calle 17",
+        "Carrera 12",
+        "Intersección de Turín",
+        "Avenida 30 de Agosto",
+        "Nacederos",
+        "Aeropuerto",
+        "La Libertad",
+        "Gilberto Peláez Ángel",
+        "Matecaña"
+      ]
+    },
+    {
+      "ref": "26A",
+      "parent_ref": "26",
+      "source_act": "2022:227",
+      "pdf_pages": [
+        18,
+        18
+      ],
+      "pattern": "timed",
+      "title": "Puente Gaitán - UTP - Puente Gaitán",
+      "origin_as_printed": "Puente Gaitán",
+      "departures": [
+        "06:15",
+        "07:15",
+        "17:15",
+        "18:15"
+      ],
+      "itinerary": [
+        "Puente Gaitán",
+        "Pimpollo",
+        "Kennedy",
+        "Avenida Santander",
+        "Carrera 9",
+        "Calle 14",
+        "UTP",
+        "Álamos",
+        "Calle 17",
+        "Terminal de Transporte",
+        "Calle 17",
+        "INVICO",
+        "Calle 13",
+        "Carrera 10",
+        "Avenida Santander",
+        "Kennedy",
+        "Pimpollo",
+        "Puente Gaitán"
+      ]
+    }
+  ],
+  "limitations": [
+    "Street spelling and abbreviated forms normalized for later geocoding; ambiguous roads/intersections must be matched to local map, not interpreted as coordinates. Route 14 rural/alternate details not yet transcribed. No geometry generated; current operation unverified. Route 26 origin field conflicts with title and itinerary, retain both. No day types inferred."
+  ]
+}
