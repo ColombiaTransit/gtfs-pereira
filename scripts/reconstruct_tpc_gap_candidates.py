@@ -7,7 +7,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from collections import defaultdict
 from shapely.geometry import LineString,Point,shape
-from shapely.ops import transform,nearest_points
+from shapely.ops import nearest_points
+from shapely.affinity import scale
 from shapely.strtree import STRtree
 from private_overpass import query_overpass
 from resolve_tpc_gap_anchors import fold,bus_way,names
@@ -105,7 +106,7 @@ class RoadIndex:
         if geom.is_empty or not geom.is_valid:return None,{"reason":"invalid_municipal_polygon","properties":f["properties"]}
         # Geographic area is not a stop. Select a real public road section
         # inside it, preferably explicitly named, near representative point.
-        poly=transform(lambda x,y,z=None:(x*110806,y*111195),geom)
+        poly=scale(geom,xfact=110806,yfact=111195,origin=(0,0))
         p=poly.representative_point();want={fold(n) for n in road_names or []}
         ranked=[]
         for i in self.tree.query(poly):

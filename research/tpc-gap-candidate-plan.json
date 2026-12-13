@@ -260,7 +260,11 @@
         "id": 5326453736
       },
       "snap_max_m": 10,
-      "note": "Actual one-way retorno link 551538619, near historical auxiliary Jordan loop OID739 vertex150; replaces wrong carriageway school snap."
+      "note": "Actual one-way retorno link 551538619, near historical auxiliary Jordan loop OID739 vertex150; replaces wrong carriageway school snap.",
+      "patterns": [
+        "main",
+        "alternate"
+      ]
     },
     {
       "refs": [
@@ -348,22 +352,6 @@
         "kind": "place"
       },
       "snap_max_m": 150
-    },
-    {
-      "refs": [
-        "14"
-      ],
-      "label": "Punto 30",
-      "source": {
-        "type": "osm_place",
-        "osm_type": "node",
-        "id": 9441046339
-      },
-      "snap_max_m": 400,
-      "road_names": [
-        "Variante Condina"
-      ],
-      "note": "Nearby Guacarí/Condina reference only; exact Punto30 not verified."
     },
     {
       "refs": [
@@ -1304,6 +1292,38 @@
         "id": 893181776
       },
       "snap_max_m": 10
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "patterns": [
+        "el-manzano"
+      ],
+      "label": "El Jordán",
+      "occurrence": 1,
+      "source": {
+        "type": "osm_node",
+        "id": 5326453924
+      },
+      "snap_max_m": 10,
+      "note": "Eastbound continuation toward Laguneta; no premature return."
+    },
+    {
+      "refs": [
+        "14"
+      ],
+      "patterns": [
+        "el-manzano"
+      ],
+      "label": "El Jordán",
+      "occurrence": 2,
+      "source": {
+        "type": "osm_node",
+        "id": 5326453278
+      },
+      "snap_max_m": 10,
+      "note": "Westbound continuation from Laguneta."
     }
   ],
   "required": [
