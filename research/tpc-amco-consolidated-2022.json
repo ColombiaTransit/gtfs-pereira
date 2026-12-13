@@ -1,0 +1,1378 @@
+{
+  "source": {
+    "title": "Gaceta Metropolitana Extraordinaria No. 33",
+    "publication_date": "2021-04-09",
+    "resolution": "159",
+    "resolution_date": "2021-04-08",
+    "pdf_pages": 71,
+    "resolution_pages": 67,
+    "sha256": "eb7e02ed04c8417c514fa6787c2d49d53c90f8d259fab21fcadd7d42dd725bd0",
+    "provenance": "User supplied original official gazette; visual review of embedded scanned resolution pages 4–70; no OCR guesses."
+  },
+  "status": "historical_consolidated_through_supplied_2022_acts_not_current_operation",
+  "route_count": 43,
+  "suspended_refs": [
+    "7",
+    "7A",
+    "30"
+  ],
+  "operator_counts": {
+    "Transportes Urbanos Cañarte Ltda.": {
+      "described": 4,
+      "not_suspended": 4
+    },
+    "Urbanos Superbuses Ltda.": {
+      "described": 4,
+      "not_suspended": 4
+    },
+    "Cooperativa Urbanos de Pereira": {
+      "described": 5,
+      "not_suspended": 5
+    },
+    "Transperla del Otún S.A.": {
+      "described": 7,
+      "not_suspended": 6
+    },
+    "Líneas Pereiranas S.A.": {
+      "described": 7,
+      "not_suspended": 5
+    },
+    "Cooperativa San Fernando": {
+      "described": 8,
+      "not_suspended": 8
+    },
+    "Transportes Servilujo S.A.": {
+      "described": 8,
+      "not_suspended": 8
+    }
+  },
+  "notes": [
+    "Article 2 PDF p69 suspends 7,7A,30 until SITP-AMCO implementation; current status unverified.",
+    "Article 3 supersedes contrary administrative acts.",
+    "Refs 40 and 41 absent from article 1; do not manufacture routes.",
+    "No uniform general service windows inferred; variant windows and departures require separate exact transcription.",
+    "Operator conflicts with ATRANSEC older page must be reviewed against later official acts; legal 2021 operator retained.",
+    "Page spans indicate route block boundaries, which may share pages with preceding/following routes; route titles abbreviated, not verbatim itinerary.",
+    "2022 supplied amendments replace complete affected route blocks; unspecified older variants not carried forward. Named variants tracked separately, no extra parent route count.",
+    "17 existing route families amended; 43 baseline refs including 7A and 3 suspended, 40 not suspended by 159. Not a current count. 3A and other variants separate from parent register.",
+    "Full route descriptions, all exact timetables, later acts and geometry pending."
+  ],
+  "routes": [
+    {
+      "ref": "1",
+      "legal_title_abbreviated": "Frailes - Montelíbano - Frailes",
+      "operator": "Transportes Urbanos Cañarte Ltda.",
+      "operator_code": "C",
+      "peak_headway_min": 15,
+      "offpeak_headway_min": 20,
+      "general_headway_min": null,
+      "pdf_pages": [
+        10,
+        11
+      ],
+      "printed_resolution_pages": [
+        7,
+        8
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "2",
+      "legal_title_abbreviated": "Remanso - Playa Rica - Remanso",
+      "operator": "Urbanos Superbuses Ltda.",
+      "operator_code": "U",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 20,
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "printed_resolution_pages": [
+        12,
+        13
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternate Monserrate - Playa Rica - Monserrate, also stated 20 min general; alternation semantics not resolved.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Remanso - Playa Rica - Remanso",
+        "peak_headway_min": null,
+        "offpeak_headway_min": null,
+        "general_headway_min": 10,
+        "pdf_pages": [
+          11,
+          12
+        ],
+        "variant_notes_preliminary": ""
+      },
+      "resolution": "2209",
+      "source_resolution": "2209",
+      "variant_refs_2022": [
+        "2:alternate:2209"
+      ]
+    },
+    {
+      "ref": "3",
+      "legal_title_abbreviated": "Variante La Romelia El Pollo - El Campín (Belmonte)",
+      "operator": "Transportes Urbanos Cañarte Ltda.",
+      "operator_code": "C",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 20,
+      "pdf_pages": [
+        11,
+        13
+      ],
+      "printed_resolution_pages": [
+        8,
+        10
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternating 3A; minimum 6 buses in main route block; allocation between patterns not inferred.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Variante La Romelia El Pollo - El Campín (Belmonte)",
+        "peak_headway_min": 10,
+        "offpeak_headway_min": 12,
+        "general_headway_min": null,
+        "pdf_pages": [
+          12,
+          13
+        ],
+        "variant_notes_preliminary": "Despachos alternos"
+      },
+      "resolution": "227",
+      "minimum_fleet": 6,
+      "source_resolution": "227",
+      "variant_refs_2022": [
+        "3A"
+      ]
+    },
+    {
+      "ref": "4",
+      "legal_title_abbreviated": "Samaria I - La Graciela - Samaria I",
+      "operator": "Cooperativa Urbanos de Pereira",
+      "operator_code": "P",
+      "peak_headway_min": 6,
+      "offpeak_headway_min": 7,
+      "general_headway_min": null,
+      "pdf_pages": [
+        13,
+        15
+      ],
+      "printed_resolution_pages": [
+        10,
+        12
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Despachos alternos; Samaria I - Centro at timed intervals",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "5",
+      "legal_title_abbreviated": "Franciscanas - UTP - La Graciela - UTP - Franciscanas",
+      "operator": "Cooperativa Urbanos de Pereira",
+      "operator_code": "P",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 10,
+      "pdf_pages": [
+        15,
+        15
+      ],
+      "printed_resolution_pages": [
+        12,
+        12
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "6",
+      "legal_title_abbreviated": "Sector E (Comuna del Café) - Franciscanas - Sector E",
+      "operator": "Transperla del Otún S.A.",
+      "operator_code": "T",
+      "peak_headway_min": 4,
+      "offpeak_headway_min": 6,
+      "general_headway_min": null,
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "printed_resolution_pages": [
+        13,
+        14
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternating Mirador Altos de Llano Grande; scheduled Málaga/La Julita trips",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "7",
+      "legal_title_abbreviated": "Franciscanas - Belmonte - El Campín - Franciscanas",
+      "operator": "Líneas Pereiranas S.A.",
+      "operator_code": "L",
+      "peak_headway_min": 15,
+      "offpeak_headway_min": 20,
+      "general_headway_min": null,
+      "pdf_pages": [
+        17,
+        18
+      ],
+      "printed_resolution_pages": [
+        14,
+        15
+      ],
+      "legal_status_2021": "suspended_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Scheduled school variant; suspended by Article 2",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "7A",
+      "legal_title_abbreviated": "Samaria - UTP - Samaria",
+      "operator": "Líneas Pereiranas S.A.",
+      "operator_code": "L",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": null,
+      "pdf_pages": [
+        19,
+        19
+      ],
+      "printed_resolution_pages": [
+        16,
+        16
+      ],
+      "legal_status_2021": "suspended_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Timed 15-minute windows; suspended by Article 2",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "8",
+      "legal_title_abbreviated": "Remanso - Jardín II - Remanso",
+      "operator": "Líneas Pereiranas S.A.",
+      "operator_code": "L",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "pdf_pages": [
+        16,
+        18
+      ],
+      "printed_resolution_pages": [
+        13,
+        15
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternate Monserrate - Jardín II - Monserrate, also 30 min general.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Remanso - Jardín II - Remanso",
+        "peak_headway_min": 7,
+        "offpeak_headway_min": 8,
+        "general_headway_min": null,
+        "pdf_pages": [
+          19,
+          20
+        ],
+        "variant_notes_preliminary": ""
+      },
+      "resolution": "2209",
+      "source_resolution": "2209",
+      "variant_refs_2022": [
+        "8:alternate:2209"
+      ]
+    },
+    {
+      "ref": "9",
+      "legal_title_abbreviated": "Samaria I - El Estanquillo (Dosquebradas) - Samaria I",
+      "operator": "Cooperativa Urbanos de Pereira",
+      "operator_code": "P",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 25,
+      "pdf_pages": [
+        20,
+        20
+      ],
+      "printed_resolution_pages": [
+        17,
+        17
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "10",
+      "legal_title_abbreviated": "Gaitán Bajo - El Triunfo - Gaitán Bajo",
+      "operator": "Cooperativa San Fernando",
+      "operator_code": "S",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 10,
+      "pdf_pages": [
+        21,
+        21
+      ],
+      "printed_resolution_pages": [
+        18,
+        18
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "11",
+      "legal_title_abbreviated": "La Unidad - Ciudadela Gonzalo Vallejo - La Unidad",
+      "operator": "Cooperativa San Fernando",
+      "operator_code": "S",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "printed_resolution_pages": [
+        10,
+        11
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Replaces Ormaza itinerary.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "La Unidad - Ormaza - La Unidad",
+        "peak_headway_min": 12,
+        "offpeak_headway_min": 15,
+        "general_headway_min": null,
+        "pdf_pages": [
+          21,
+          22
+        ],
+        "variant_notes_preliminary": ""
+      },
+      "resolution": "227",
+      "minimum_fleet": 6,
+      "source_resolution": "227",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "12",
+      "legal_title_abbreviated": "Ciudad Jardín - Bombay III - Ciudad Jardín",
+      "operator": "Cooperativa Urbanos de Pereira",
+      "operator_code": "P",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": null,
+      "pdf_pages": [
+        14,
+        14
+      ],
+      "printed_resolution_pages": [
+        11,
+        11
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "20-min windows morning/evening; 22:00 departure from UTP. Earlier midday block not repeated; do not retain automatically.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Ciudad Jardín - Bombay III - Ciudad Jardín",
+        "peak_headway_min": null,
+        "offpeak_headway_min": null,
+        "general_headway_min": null,
+        "pdf_pages": [
+          22,
+          23
+        ],
+        "variant_notes_preliminary": "Timed 20-minute base service; separate 30-minute variant; exact late departures"
+      },
+      "resolution": "227",
+      "minimum_fleet": 4,
+      "explicit_windows": [
+        {
+          "start": "05:20",
+          "end": "07:20",
+          "headway_min": 20
+        },
+        {
+          "start": "17:30",
+          "end": "19:00",
+          "headway_min": 20
+        }
+      ],
+      "explicit_departures": [
+        {
+          "origin": "UTP",
+          "times": [
+            "22:00"
+          ]
+        }
+      ],
+      "source_resolution": "227",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "13",
+      "legal_title_abbreviated": "Variante La Romelia El Pollo - El Estanquillo - Campestre C - La Libertad",
+      "operator": "Líneas Pereiranas S.A.",
+      "operator_code": "L",
+      "peak_headway_min": 10,
+      "offpeak_headway_min": 12,
+      "general_headway_min": null,
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "printed_resolution_pages": [
+        20,
+        21
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternating airport/Gilberto Peláez; timed Hospital Mental variant",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "14",
+      "legal_title_abbreviated": "Los Pinos - El Jordán - Los Pinos",
+      "operator": "Transperla del Otún S.A.",
+      "operator_code": "T",
+      "peak_headway_min": 8,
+      "offpeak_headway_min": 10,
+      "general_headway_min": null,
+      "pdf_pages": [
+        25,
+        27
+      ],
+      "printed_resolution_pages": [
+        22,
+        24
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Timed rural extensions to El Manzano, Guayabal/Alegrías, Montelargo",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "15",
+      "legal_title_abbreviated": "Gaitán Bajo - Málaga - Gaitán Bajo",
+      "operator": "Cooperativa San Fernando",
+      "operator_code": "S",
+      "peak_headway_min": 6,
+      "offpeak_headway_min": 10,
+      "general_headway_min": null,
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "printed_resolution_pages": [
+        24,
+        25
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternating Mirador Altos de Llano Grande",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "16",
+      "legal_title_abbreviated": "Los Pinos - Frailes - Montebonito - Los Pinos",
+      "operator": "Líneas Pereiranas S.A.",
+      "operator_code": "L",
+      "peak_headway_min": 15,
+      "offpeak_headway_min": 20,
+      "general_headway_min": null,
+      "pdf_pages": [
+        14,
+        15
+      ],
+      "printed_resolution_pages": [
+        11,
+        12
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Updated main alignment; timed 16A.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Los Pinos - Frailes - Montebonito - Los Pinos",
+        "peak_headway_min": 15,
+        "offpeak_headway_min": 20,
+        "general_headway_min": null,
+        "pdf_pages": [
+          28,
+          29
+        ],
+        "variant_notes_preliminary": "Timed variant"
+      },
+      "resolution": "227",
+      "minimum_fleet": 7,
+      "source_resolution": "227",
+      "variant_refs_2022": [
+        "16A"
+      ]
+    },
+    {
+      "ref": "17",
+      "legal_title_abbreviated": "Frailes - San Nicolás - Samaria II - Villa Verde - Frailes",
+      "operator": "Transportes Urbanos Cañarte Ltda.",
+      "operator_code": "C",
+      "peak_headway_min": 8,
+      "offpeak_headway_min": 12,
+      "general_headway_min": null,
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "printed_resolution_pages": [
+        13,
+        14
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternating 17A via UTP.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Los Lagos - San Nicolás - UTP - Los Lagos",
+        "peak_headway_min": 8,
+        "offpeak_headway_min": 12,
+        "general_headway_min": null,
+        "pdf_pages": [
+          29,
+          31
+        ],
+        "variant_notes_preliminary": "Alternating Frailes - San Nicolás - Samaria II - Villa Verde; timed Parque La Libertad"
+      },
+      "resolution": "227",
+      "minimum_fleet": 22,
+      "source_resolution": "227",
+      "variant_refs_2022": [
+        "17A"
+      ]
+    },
+    {
+      "ref": "18",
+      "legal_title_abbreviated": "Camilo Torres - Montelíbano - Camilo Torres",
+      "operator": "Urbanos Superbuses Ltda.",
+      "operator_code": "U",
+      "peak_headway_min": 10,
+      "offpeak_headway_min": 12,
+      "general_headway_min": null,
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "printed_resolution_pages": [
+        28,
+        29
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Conditional alternate alignment after new road connection",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "19",
+      "legal_title_abbreviated": "Playa Rica - Unidad - Playa Rica",
+      "operator": "Transperla del Otún S.A.",
+      "operator_code": "T",
+      "peak_headway_min": 6,
+      "offpeak_headway_min": 8,
+      "general_headway_min": null,
+      "pdf_pages": [
+        32,
+        33
+      ],
+      "printed_resolution_pages": [
+        29,
+        30
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "20",
+      "legal_title_abbreviated": "Frailes - Universidad Católica - La Divisa - Frailes",
+      "operator": "Cooperativa San Fernando",
+      "operator_code": "S",
+      "peak_headway_min": 7,
+      "offpeak_headway_min": 10,
+      "general_headway_min": null,
+      "pdf_pages": [
+        17,
+        18
+      ],
+      "printed_resolution_pages": [
+        14,
+        15
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "20A conditional on street connection; preserve condition.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Frailes - Universidad Católica - La Divisa - Frailes",
+        "peak_headway_min": 7,
+        "offpeak_headway_min": 10,
+        "general_headway_min": null,
+        "pdf_pages": [
+          33,
+          34
+        ],
+        "variant_notes_preliminary": "Timed variant through Fabio Vásquez Botero/San Rafael"
+      },
+      "resolution": "227",
+      "minimum_fleet": 16,
+      "source_resolution": "227",
+      "variant_refs_2022": [
+        "20A"
+      ]
+    },
+    {
+      "ref": "21",
+      "legal_title_abbreviated": "El Remanso - Castilla - El Remanso",
+      "operator": "Transportes Servilujo S.A.",
+      "operator_code": "V",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 15,
+      "pdf_pages": [
+        34,
+        35
+      ],
+      "printed_resolution_pages": [
+        31,
+        32
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "22",
+      "legal_title_abbreviated": "Gaitán Bajo - Jardín II - Gaitán Bajo",
+      "operator": "Transportes Servilujo S.A.",
+      "operator_code": "V",
+      "peak_headway_min": 10,
+      "offpeak_headway_min": 15,
+      "general_headway_min": null,
+      "pdf_pages": [
+        35,
+        35
+      ],
+      "printed_resolution_pages": [
+        32,
+        32
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "23",
+      "legal_title_abbreviated": "Samaria I - Molinos - Samaria I",
+      "operator": "Transportes Servilujo S.A.",
+      "operator_code": "V",
+      "peak_headway_min": 6,
+      "offpeak_headway_min": 9,
+      "general_headway_min": null,
+      "pdf_pages": [
+        36,
+        37
+      ],
+      "printed_resolution_pages": [
+        33,
+        34
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Timed Samaria I - Centro variant",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "24",
+      "legal_title_abbreviated": "Los Pinos - Mirador Altos de Llano Grande - Los Pinos",
+      "operator": "Transperla del Otún S.A.",
+      "operator_code": "T",
+      "peak_headway_min": 5,
+      "offpeak_headway_min": 8,
+      "general_headway_min": null,
+      "pdf_pages": [
+        37,
+        38
+      ],
+      "printed_resolution_pages": [
+        34,
+        35
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Crucero de Combia extension; weekday timed/weekend alternating",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "25",
+      "legal_title_abbreviated": "El Remanso - Montelíbano - El Remanso",
+      "operator": "Cooperativa San Fernando",
+      "operator_code": "S",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "pdf_pages": [
+        18,
+        19
+      ],
+      "printed_resolution_pages": [
+        15,
+        16
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternate Monserrate - Montelíbano - Monserrate, also 30 min general. Recitals mention 25A but operative heading 25; do not introduce independent 25A without corroboration.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Remanso - Montelíbano - Remanso",
+        "peak_headway_min": 8,
+        "offpeak_headway_min": 10,
+        "general_headway_min": null,
+        "pdf_pages": [
+          38,
+          39
+        ],
+        "variant_notes_preliminary": "Alternating UTP - Villa Verde - Portal de las Mercedes"
+      },
+      "resolution": "2209",
+      "source_resolution": "2209",
+      "variant_refs_2022": [
+        "25:alternate:2209"
+      ]
+    },
+    {
+      "ref": "26",
+      "legal_title_abbreviated": "Matecaña - UTP - Matecaña",
+      "operator": "Transportes Servilujo S.A.",
+      "operator_code": "V",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "pdf_pages": [
+        18,
+        18
+      ],
+      "printed_resolution_pages": [
+        15,
+        15
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "26A Puente Gaitán - UTP timed.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Pimpollo - UTP - Gilberto Peláez Ángel - UTP - Pimpollo",
+        "peak_headway_min": 10,
+        "offpeak_headway_min": 15,
+        "general_headway_min": null,
+        "pdf_pages": [
+          39,
+          40
+        ],
+        "variant_notes_preliminary": "Timed alternate alignment"
+      },
+      "resolution": "227",
+      "minimum_fleet": 7,
+      "source_resolution": "227",
+      "variant_refs_2022": [
+        "26A"
+      ]
+    },
+    {
+      "ref": "27",
+      "legal_title_abbreviated": "Pereira (UTP) - La Virginia - Pereira (UTP)",
+      "operator": "Líneas Pereiranas S.A.",
+      "operator_code": "L",
+      "peak_headway_min": 7,
+      "offpeak_headway_min": 10,
+      "general_headway_min": null,
+      "pdf_pages": [
+        19,
+        20
+      ],
+      "printed_resolution_pages": [
+        16,
+        17
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "El Cairo timed, four school circuits in La Virginia, Azufral/Caimalito every 30 minutes 05:30–21:00; detailed variants retained for transcription.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Pereira (UTP) - La Virginia - Pereira (UTP)",
+        "peak_headway_min": 7,
+        "offpeak_headway_min": 10,
+        "general_headway_min": null,
+        "pdf_pages": [
+          40,
+          43
+        ],
+        "variant_notes_preliminary": "Timed El Cairo; four school circuits in La Virginia; 30-min Azufral/Caimalito service 05:30–21:00"
+      },
+      "resolution": "227",
+      "minimum_fleet": 36,
+      "source_resolution": "227",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "28",
+      "legal_title_abbreviated": "La Romelia - UTP - La Romelia",
+      "operator": "Transportes Servilujo S.A.",
+      "operator_code": "V",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": null,
+      "pdf_pages": [
+        21,
+        21
+      ],
+      "printed_resolution_pages": [
+        18,
+        18
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "15-minute windows; alternative Gaitán Bajo at 06:00,07:00,16:30,17:30; weekend/holiday San José destination.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "La Romelia - Gaitán Bajo - La Romelia",
+        "peak_headway_min": null,
+        "offpeak_headway_min": null,
+        "general_headway_min": 10,
+        "pdf_pages": [
+          43,
+          44
+        ],
+        "variant_notes_preliminary": "Alternating alignment"
+      },
+      "resolution": "227",
+      "minimum_fleet": 10,
+      "explicit_windows": [
+        {
+          "start": "06:00",
+          "end": "08:30",
+          "headway_min": 15
+        },
+        {
+          "start": "16:00",
+          "end": "19:00",
+          "headway_min": 15
+        }
+      ],
+      "source_resolution": "227",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "29",
+      "legal_title_abbreviated": "Mercasa - Málaga - Mercasa",
+      "operator": "Transportes Servilujo S.A.",
+      "operator_code": "V",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 13,
+      "pdf_pages": [
+        44,
+        45
+      ],
+      "printed_resolution_pages": [
+        41,
+        42
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternating Mirador Altos de Llano Grande",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "30",
+      "legal_title_abbreviated": "UTP - Altagracia - UTP",
+      "operator": "Transperla del Otún S.A.",
+      "operator_code": "T",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": null,
+      "pdf_pages": [
+        45,
+        46
+      ],
+      "printed_resolution_pages": [
+        42,
+        43
+      ],
+      "legal_status_2021": "suspended_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Fixed departure list; suspended by Article 2",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "31",
+      "legal_title_abbreviated": "Samaria I - Parque Consotá - Samaria I",
+      "operator": "Cooperativa San Fernando",
+      "operator_code": "S",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 9,
+      "pdf_pages": [
+        46,
+        47
+      ],
+      "printed_resolution_pages": [
+        43,
+        44
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Timed Esperanza Galicia; Jordán-Parque Consotá variant with weekend schedules",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "32",
+      "legal_title_abbreviated": "Limonar - Campestre C - Crucero de Combia - Campestre C - Limonar",
+      "operator": "Cooperativa Urbanos de Pereira",
+      "operator_code": "P",
+      "peak_headway_min": 6,
+      "offpeak_headway_min": 10,
+      "general_headway_min": null,
+      "pdf_pages": [
+        47,
+        50
+      ],
+      "printed_resolution_pages": [
+        44,
+        47
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternating Campestre D - Mirador; timed San Marino, La Bodega, La Suecia",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "33",
+      "legal_title_abbreviated": "La Romelia - Montelíbano - La Romelia",
+      "operator": "Transportes Servilujo S.A.",
+      "operator_code": "V",
+      "peak_headway_min": 10,
+      "offpeak_headway_min": 12,
+      "general_headway_min": null,
+      "pdf_pages": [
+        50,
+        52
+      ],
+      "printed_resolution_pages": [
+        47,
+        49
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Timed Guacarí variant",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "34",
+      "legal_title_abbreviated": "Sector E - Comuna del Café - Mirador de Santa Mónica - Sector E",
+      "operator": "Cooperativa San Fernando",
+      "operator_code": "S",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 14,
+      "pdf_pages": [
+        52,
+        52
+      ],
+      "printed_resolution_pages": [
+        49,
+        49
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "35",
+      "legal_title_abbreviated": "El Remanso - Glorieta Corales - El Remanso",
+      "operator": "Cooperativa San Fernando",
+      "operator_code": "S",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "pdf_pages": [
+        19,
+        23
+      ],
+      "printed_resolution_pages": [
+        16,
+        20
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Timed rural El Retiro, La Bamba, El Guino, Tres Puertas, Río Barbas, La Palmilla; alternate Monserrate - Glorieta Corales 30 min. Earlier Parque La Libertad not repeated.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "El Remanso - Glorieta Corales - El Remanso",
+        "peak_headway_min": 10,
+        "offpeak_headway_min": 12,
+        "general_headway_min": null,
+        "pdf_pages": [
+          52,
+          57
+        ],
+        "variant_notes_preliminary": "Timed Parque La Libertad; El Retiro, El Guino, Tres Puertas, Río Barbas, La Palmilla; La Bamba departures"
+      },
+      "resolution": "2209",
+      "source_resolution": "2209",
+      "variant_refs_2022": [
+        "35:alternate:2209"
+      ]
+    },
+    {
+      "ref": "36",
+      "legal_title_abbreviated": "Sector E (Comuna del Café) - Canceles - Sector E",
+      "operator": "Urbanos Superbuses Ltda.",
+      "operator_code": "U",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 24,
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "printed_resolution_pages": [
+        20,
+        21
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternate Sector E - Remanso - Sector E also 24 min general; former timed variant superseded.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Sector E (Comuna del Café) - Canceles - Sector E",
+        "peak_headway_min": 8,
+        "offpeak_headway_min": 10,
+        "general_headway_min": null,
+        "pdf_pages": [
+          57,
+          58
+        ],
+        "variant_notes_preliminary": "Timed Remanso variant"
+      },
+      "resolution": "2209",
+      "operator_legal_spelling": "Urbanos Superbuses S.A.S.",
+      "source_resolution": "2209",
+      "variant_refs_2022": [
+        "36:alternate:2209"
+      ]
+    },
+    {
+      "ref": "37",
+      "legal_title_abbreviated": "Playa Rica - Comfamiliar - Playa Rica",
+      "operator": "Transperla del Otún S.A.",
+      "operator_code": "T",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 10,
+      "pdf_pages": [
+        58,
+        60
+      ],
+      "printed_resolution_pages": [
+        55,
+        57
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Esperanza/Galicia/Estación Villegas timed variant",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "38",
+      "legal_title_abbreviated": "Los Pinos - Concentración Escolar La Julita - Los Pinos",
+      "operator": "Transperla del Otún S.A.",
+      "operator_code": "T",
+      "peak_headway_min": 6,
+      "offpeak_headway_min": 8,
+      "general_headway_min": null,
+      "pdf_pages": [
+        22,
+        22
+      ],
+      "printed_resolution_pages": [
+        19,
+        19
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "38A timed Bocacanoa alignment.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Los Pinos - Concentración Escolar La Julita - Los Pinos",
+        "peak_headway_min": 6,
+        "offpeak_headway_min": 8,
+        "general_headway_min": null,
+        "pdf_pages": [
+          60,
+          61
+        ],
+        "variant_notes_preliminary": "Timed alternate alignment"
+      },
+      "resolution": "227",
+      "minimum_fleet": 19,
+      "source_resolution": "227",
+      "variant_refs_2022": [
+        "38A"
+      ]
+    },
+    {
+      "ref": "39",
+      "legal_title_abbreviated": "Concentración Escolar La Julita - Montelíbano - Concentración Escolar La Julita",
+      "operator": "Transportes Servilujo S.A.",
+      "operator_code": "V",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 10,
+      "pdf_pages": [
+        23,
+        25
+      ],
+      "printed_resolution_pages": [
+        20,
+        22
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "39A alternating, 39B Batará timed, 39C Montelargo timed; no automatic continuation of older Perla del Sur or San José variants.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "Concentración Escolar La Julita - Montelíbano - Concentración Escolar La Julita",
+        "peak_headway_min": null,
+        "offpeak_headway_min": null,
+        "general_headway_min": 10,
+        "pdf_pages": [
+          61,
+          64
+        ],
+        "variant_notes_preliminary": "Alternating alignment; Perla del Sur, Montelargo, San José de las Villas timed variants"
+      },
+      "resolution": "227",
+      "minimum_fleet": 15,
+      "source_resolution": "227",
+      "variant_refs_2022": [
+        "39A",
+        "39B",
+        "39C"
+      ]
+    },
+    {
+      "ref": "42",
+      "legal_title_abbreviated": "Gaitán Bajo - Montelíbano - Gaitán Bajo",
+      "operator": "Urbanos Superbuses Ltda.",
+      "operator_code": "U",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 10,
+      "pdf_pages": [
+        64,
+        65
+      ],
+      "printed_resolution_pages": [
+        61,
+        62
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Alternating alignment",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    },
+    {
+      "ref": "43",
+      "legal_title_abbreviated": "Frailes - Villanova - Frailes",
+      "operator": "Transportes Urbanos Cañarte Ltda.",
+      "operator_code": "C",
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "pdf_pages": [
+        25,
+        26
+      ],
+      "printed_resolution_pages": [
+        22,
+        23
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "43A El Congolo timed; early departure continuity as legal note.",
+      "full_itinerary_transcribed": false,
+      "baseline_2021": {
+        "legal_title_abbreviated": "La Sultana - Ormaza - La Sultana",
+        "peak_headway_min": 10,
+        "offpeak_headway_min": 15,
+        "general_headway_min": null,
+        "pdf_pages": [
+          66,
+          67
+        ],
+        "variant_notes_preliminary": "Timed El Congo and San Rafael variants"
+      },
+      "resolution": "227",
+      "minimum_fleet": 6,
+      "source_resolution": "227",
+      "variant_refs_2022": [
+        "43A"
+      ]
+    },
+    {
+      "ref": "44",
+      "legal_title_abbreviated": "Molinos - Expofuturo - Molinos",
+      "operator": "Líneas Pereiranas S.A.",
+      "operator_code": "L",
+      "peak_headway_min": 10,
+      "offpeak_headway_min": 12,
+      "general_headway_min": null,
+      "pdf_pages": [
+        67,
+        69
+      ],
+      "printed_resolution_pages": [
+        64,
+        66
+      ],
+      "legal_status_2021": "not_suspended_by_article_2",
+      "current_operation": null,
+      "geometry": null,
+      "variant_notes_preliminary": "Timed Cerritos/Caimalito lead (verify exact name); San José de las Villas variant",
+      "full_itinerary_transcribed": false,
+      "source_resolution": "159",
+      "variant_refs_2022": []
+    }
+  ],
+  "source_chain": [
+    "159",
+    "227",
+    "2209",
+    "2664"
+  ],
+  "source_amendments_file": "research/tpc-amco-amendments-2022.json"
+}

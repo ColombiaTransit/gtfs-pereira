@@ -1,0 +1,557 @@
+{
+  "status": "manual_visual_transcription_historical_legal_updates_not_verified_2026",
+  "sources": [
+    {
+      "resolution": "227",
+      "gazette": 44,
+      "date": "2022-05-09",
+      "publication_date": "2022-05-23",
+      "pdf_pages": 27,
+      "sha256": "51df877114f032bf83bbe3e17dd8ad1cba253f4cd33720fb5515d1b1fcb32289",
+      "operative_pages": [
+        11,
+        26
+      ],
+      "effective_rule": "10 days after publication (article 2); header dates 9 May, final signature wording 11 May; retain both source dates, no operational commencement inferred"
+    },
+    {
+      "resolution": "2209",
+      "gazette": 94,
+      "date": "2022-11-03",
+      "publication_date": "2022-11-08",
+      "pdf_pages": 27,
+      "sha256": "9bda848f43bde799da614917183f266f9d2ea76346dbaa112d452e658892a53d",
+      "operative_pages": [
+        15,
+        25
+      ],
+      "effective_rule": "Article 3 as amended by 2664; actual implementation not confirmed"
+    },
+    {
+      "resolution": "2664",
+      "gazette": 100,
+      "date": "2022-11-24",
+      "publication_date": "2022-11-24",
+      "pdf_pages": 9,
+      "sha256": "800c9bf4fa8310a19e3f1726111969742991d4bfb913688f816428f1ae1f303e",
+      "operative_pages": [
+        7,
+        7
+      ],
+      "effective_rule": "Amends 2209 article 3; 20 calendar days community communication after publication; no route change"
+    }
+  ],
+  "changes": [
+    {
+      "ref": "3",
+      "resolution": "227",
+      "legal_title_abbreviated": "Variante La Romelia El Pollo - El Campín (Belmonte)",
+      "pdf_pages": [
+        11,
+        13
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 20,
+      "variant_notes_preliminary": "Alternating 3A; minimum 6 buses in main route block; allocation between patterns not inferred.",
+      "minimum_fleet": 6
+    },
+    {
+      "ref": "11",
+      "resolution": "227",
+      "legal_title_abbreviated": "La Unidad - Ciudadela Gonzalo Vallejo - La Unidad",
+      "pdf_pages": [
+        13,
+        14
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "variant_notes_preliminary": "Replaces Ormaza itinerary.",
+      "minimum_fleet": 6
+    },
+    {
+      "ref": "12",
+      "resolution": "227",
+      "legal_title_abbreviated": "Ciudad Jardín - Bombay III - Ciudad Jardín",
+      "pdf_pages": [
+        14,
+        14
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": null,
+      "variant_notes_preliminary": "20-min windows morning/evening; 22:00 departure from UTP. Earlier midday block not repeated; do not retain automatically.",
+      "minimum_fleet": 4,
+      "explicit_windows": [
+        {
+          "start": "05:20",
+          "end": "07:20",
+          "headway_min": 20
+        },
+        {
+          "start": "17:30",
+          "end": "19:00",
+          "headway_min": 20
+        }
+      ],
+      "explicit_departures": [
+        {
+          "origin": "UTP",
+          "times": [
+            "22:00"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "16",
+      "resolution": "227",
+      "legal_title_abbreviated": "Los Pinos - Frailes - Montebonito - Los Pinos",
+      "pdf_pages": [
+        14,
+        15
+      ],
+      "peak_headway_min": 15,
+      "offpeak_headway_min": 20,
+      "general_headway_min": null,
+      "variant_notes_preliminary": "Updated main alignment; timed 16A.",
+      "minimum_fleet": 7
+    },
+    {
+      "ref": "17",
+      "resolution": "227",
+      "legal_title_abbreviated": "Frailes - San Nicolás - Samaria II - Villa Verde - Frailes",
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "peak_headway_min": 8,
+      "offpeak_headway_min": 12,
+      "general_headway_min": null,
+      "variant_notes_preliminary": "Alternating 17A via UTP.",
+      "minimum_fleet": 22
+    },
+    {
+      "ref": "20",
+      "resolution": "227",
+      "legal_title_abbreviated": "Frailes - Universidad Católica - La Divisa - Frailes",
+      "pdf_pages": [
+        17,
+        18
+      ],
+      "peak_headway_min": 7,
+      "offpeak_headway_min": 10,
+      "general_headway_min": null,
+      "variant_notes_preliminary": "20A conditional on street connection; preserve condition.",
+      "minimum_fleet": 16
+    },
+    {
+      "ref": "26",
+      "resolution": "227",
+      "legal_title_abbreviated": "Matecaña - UTP - Matecaña",
+      "pdf_pages": [
+        18,
+        18
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "variant_notes_preliminary": "26A Puente Gaitán - UTP timed.",
+      "minimum_fleet": 7
+    },
+    {
+      "ref": "27",
+      "resolution": "227",
+      "legal_title_abbreviated": "Pereira (UTP) - La Virginia - Pereira (UTP)",
+      "pdf_pages": [
+        19,
+        20
+      ],
+      "peak_headway_min": 7,
+      "offpeak_headway_min": 10,
+      "general_headway_min": null,
+      "variant_notes_preliminary": "El Cairo timed, four school circuits in La Virginia, Azufral/Caimalito every 30 minutes 05:30–21:00; detailed variants retained for transcription.",
+      "minimum_fleet": 36
+    },
+    {
+      "ref": "28",
+      "resolution": "227",
+      "legal_title_abbreviated": "La Romelia - UTP - La Romelia",
+      "pdf_pages": [
+        21,
+        21
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": null,
+      "variant_notes_preliminary": "15-minute windows; alternative Gaitán Bajo at 06:00,07:00,16:30,17:30; weekend/holiday San José destination.",
+      "minimum_fleet": 10,
+      "explicit_windows": [
+        {
+          "start": "06:00",
+          "end": "08:30",
+          "headway_min": 15
+        },
+        {
+          "start": "16:00",
+          "end": "19:00",
+          "headway_min": 15
+        }
+      ]
+    },
+    {
+      "ref": "38",
+      "resolution": "227",
+      "legal_title_abbreviated": "Los Pinos - Concentración Escolar La Julita - Los Pinos",
+      "pdf_pages": [
+        22,
+        22
+      ],
+      "peak_headway_min": 6,
+      "offpeak_headway_min": 8,
+      "general_headway_min": null,
+      "variant_notes_preliminary": "38A timed Bocacanoa alignment.",
+      "minimum_fleet": 19
+    },
+    {
+      "ref": "39",
+      "resolution": "227",
+      "legal_title_abbreviated": "Concentración Escolar La Julita - Montelíbano - Concentración Escolar La Julita",
+      "pdf_pages": [
+        23,
+        25
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 10,
+      "variant_notes_preliminary": "39A alternating, 39B Batará timed, 39C Montelargo timed; no automatic continuation of older Perla del Sur or San José variants.",
+      "minimum_fleet": 15
+    },
+    {
+      "ref": "43",
+      "resolution": "227",
+      "legal_title_abbreviated": "Frailes - Villanova - Frailes",
+      "pdf_pages": [
+        25,
+        26
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "variant_notes_preliminary": "43A El Congolo timed; early departure continuity as legal note.",
+      "minimum_fleet": 6
+    },
+    {
+      "ref": "2",
+      "resolution": "2209",
+      "legal_title_abbreviated": "Remanso - Playa Rica - Remanso",
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 20,
+      "variant_notes_preliminary": "Alternate Monserrate - Playa Rica - Monserrate, also stated 20 min general; alternation semantics not resolved."
+    },
+    {
+      "ref": "8",
+      "resolution": "2209",
+      "legal_title_abbreviated": "Remanso - Jardín II - Remanso",
+      "pdf_pages": [
+        16,
+        18
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "variant_notes_preliminary": "Alternate Monserrate - Jardín II - Monserrate, also 30 min general."
+    },
+    {
+      "ref": "25",
+      "resolution": "2209",
+      "legal_title_abbreviated": "El Remanso - Montelíbano - El Remanso",
+      "pdf_pages": [
+        18,
+        19
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "variant_notes_preliminary": "Alternate Monserrate - Montelíbano - Monserrate, also 30 min general. Recitals mention 25A but operative heading 25; do not introduce independent 25A without corroboration."
+    },
+    {
+      "ref": "35",
+      "resolution": "2209",
+      "legal_title_abbreviated": "El Remanso - Glorieta Corales - El Remanso",
+      "pdf_pages": [
+        19,
+        23
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 30,
+      "variant_notes_preliminary": "Timed rural El Retiro, La Bamba, El Guino, Tres Puertas, Río Barbas, La Palmilla; alternate Monserrate - Glorieta Corales 30 min. Earlier Parque La Libertad not repeated."
+    },
+    {
+      "ref": "36",
+      "resolution": "2209",
+      "legal_title_abbreviated": "Sector E (Comuna del Café) - Canceles - Sector E",
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "peak_headway_min": null,
+      "offpeak_headway_min": null,
+      "general_headway_min": 24,
+      "variant_notes_preliminary": "Alternate Sector E - Remanso - Sector E also 24 min general; former timed variant superseded.",
+      "operator_legal_spelling": "Urbanos Superbuses S.A.S."
+    }
+  ],
+  "variants": [
+    {
+      "ref": "3A",
+      "parent_ref": "3",
+      "resolution": "227",
+      "pdf_pages": [
+        12,
+        13
+      ],
+      "legal_title_abbreviated": "Variante La Romelia El Pollo - Ciudadela Gonzalo Vallejo",
+      "service_mode": "alternating",
+      "general_headway_min": 40
+    },
+    {
+      "ref": "16A",
+      "parent_ref": "16",
+      "resolution": "227",
+      "pdf_pages": [
+        15,
+        15
+      ],
+      "legal_title_abbreviated": "Los Pinos - Frailes - Montebonito - Los Pinos",
+      "service_mode": "timed",
+      "departures": [
+        {
+          "origin": "Los Pinos",
+          "times": [
+            "06:00",
+            "11:30",
+            "16:00",
+            "19:00"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "17A",
+      "parent_ref": "17",
+      "resolution": "227",
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "legal_title_abbreviated": "Calle 35B con Av. Los Molinos - San Nicolás - UTP",
+      "service_mode": "alternating",
+      "peak_headway_min": 16,
+      "offpeak_headway_min": 24
+    },
+    {
+      "ref": "20A",
+      "parent_ref": "20",
+      "resolution": "227",
+      "pdf_pages": [
+        17,
+        18
+      ],
+      "legal_title_abbreviated": "Frailes - San Rafael via Colegio Fabio Vásquez Botero",
+      "service_mode": "conditional_timed",
+      "condition": "Once road connection between Colegio Fabio Vásquez Botero and Barrio San Rafael is available"
+    },
+    {
+      "ref": "26A",
+      "parent_ref": "26",
+      "resolution": "227",
+      "pdf_pages": [
+        18,
+        18
+      ],
+      "legal_title_abbreviated": "Puente Gaitán - UTP - Puente Gaitán",
+      "service_mode": "timed",
+      "departures": [
+        {
+          "origin": "Puente Gaitán",
+          "times": [
+            "06:15",
+            "07:15",
+            "17:15",
+            "18:15"
+          ]
+        }
+      ]
+    },
+    {
+      "ref": "38A",
+      "parent_ref": "38",
+      "resolution": "227",
+      "pdf_pages": [
+        22,
+        22
+      ],
+      "legal_title_abbreviated": "Los Pinos - Bocacanoa - Los Pinos",
+      "service_mode": "timed",
+      "windows": [
+        {
+          "start": "06:00",
+          "end": "08:30",
+          "headway_min": 15
+        },
+        {
+          "start": "16:00",
+          "end": "19:00",
+          "headway_min": 15
+        }
+      ]
+    },
+    {
+      "ref": "39A",
+      "parent_ref": "39",
+      "resolution": "227",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "legal_title_abbreviated": "La Julita - Montelíbano - La Julita (alternate)",
+      "service_mode": "alternating"
+    },
+    {
+      "ref": "39B",
+      "parent_ref": "39",
+      "resolution": "227",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "legal_title_abbreviated": "La Julita - Batará - La Julita",
+      "service_mode": "timed",
+      "windows": [
+        {
+          "start": "06:30",
+          "end": "08:00",
+          "headway_min": 10
+        },
+        {
+          "start": "11:30",
+          "end": "14:00",
+          "headway_min": 10
+        },
+        {
+          "start": "16:30",
+          "end": "18:30",
+          "headway_min": 10
+        }
+      ]
+    },
+    {
+      "ref": "39C",
+      "parent_ref": "39",
+      "resolution": "227",
+      "pdf_pages": [
+        24,
+        25
+      ],
+      "legal_title_abbreviated": "La Julita - Montelargo - La Julita",
+      "service_mode": "timed",
+      "day_specific_departures_pending": true
+    },
+    {
+      "ref": "43A",
+      "parent_ref": "43",
+      "resolution": "227",
+      "pdf_pages": [
+        25,
+        26
+      ],
+      "legal_title_abbreviated": "Frailes - Villanova via El Congolo",
+      "service_mode": "timed"
+    },
+    {
+      "ref": null,
+      "parent_ref": "2",
+      "resolution": "2209",
+      "pdf_pages": [
+        16,
+        16
+      ],
+      "legal_title_abbreviated": "Monserrate - Playa Rica - Monserrate",
+      "service_mode": "alternating",
+      "general_headway_min": 20,
+      "internal_variant_id": "2:alternate:2209"
+    },
+    {
+      "ref": null,
+      "parent_ref": "8",
+      "resolution": "2209",
+      "pdf_pages": [
+        17,
+        18
+      ],
+      "legal_title_abbreviated": "Monserrate - Jardín II - Monserrate",
+      "service_mode": "alternating",
+      "general_headway_min": 30,
+      "internal_variant_id": "8:alternate:2209"
+    },
+    {
+      "ref": null,
+      "parent_ref": "25",
+      "resolution": "2209",
+      "pdf_pages": [
+        18,
+        19
+      ],
+      "legal_title_abbreviated": "Monserrate - Montelíbano - Monserrate",
+      "service_mode": "alternating",
+      "general_headway_min": 30,
+      "internal_variant_id": "25:alternate:2209"
+    },
+    {
+      "ref": null,
+      "parent_ref": "35",
+      "resolution": "2209",
+      "pdf_pages": [
+        23,
+        23
+      ],
+      "legal_title_abbreviated": "Monserrate - Glorieta Corales - Monserrate",
+      "service_mode": "alternating",
+      "general_headway_min": 30,
+      "internal_variant_id": "35:alternate:2209"
+    },
+    {
+      "ref": null,
+      "parent_ref": "36",
+      "resolution": "2209",
+      "pdf_pages": [
+        24,
+        24
+      ],
+      "legal_title_abbreviated": "Sector E - Remanso - Sector E",
+      "service_mode": "alternating",
+      "general_headway_min": 24,
+      "internal_variant_id": "36:alternate:2209"
+    }
+  ],
+  "missing_source": {
+    "gazette": 8,
+    "resolution": "016",
+    "status": "user_reports_not_on_server",
+    "note": "2209 PDF p9 references 016 external feeders (Guayabal, Remanso, Tokio, Monserrate, Canceles) and a subsequent resolution 22 of January 2022; obtain exact act and schedule evidence separately."
+  },
+  "limitations": [
+    "Source PDFs scanned; reviewed operative page images; full street itineraries and all timed departure lists still pending.",
+    "Frequency values are as printed per main/alternate pattern; do not sum or divide alternating headways without interpretation.",
+    "No actual present operation confirmed. No new route IDs for named variants at this stage.",
+    "Existing 2021 suspended refs 7,7A,30 not explicitly reinstated in supplied acts. 2664 modifies communication only."
+  ]
+}
