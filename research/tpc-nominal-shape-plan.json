@@ -1,0 +1,153 @@
+{
+  "status": "nominal_geometry_working_set_not_current_legal_approval",
+  "historical_main_object_ids": {
+    "1": 624,
+    "2": 625,
+    "3": 626,
+    "4": 627,
+    "5": 629,
+    "6": 630,
+    "8": 633,
+    "9": 634,
+    "10": 635,
+    "11": 639,
+    "12": 640,
+    "13": 641,
+    "15": 653,
+    "16": 654,
+    "17": 655,
+    "18": 692,
+    "19": 693,
+    "20": 677,
+    "21": 678,
+    "22": 679,
+    "23": 669,
+    "24": 696,
+    "25": 664,
+    "27": 673,
+    "28": 698,
+    "29": 699,
+    "31": 681,
+    "32": 676,
+    "33": 702,
+    "34": 663,
+    "35": 682,
+    "36": 706,
+    "37": 685,
+    "38": 707,
+    "39": 687,
+    "42": 750,
+    "43": 665,
+    "44": 689
+  },
+  "explicit_source_title_conflicts": {
+    "2": "2016 Playa Rica–Tokio vs current Remanso; terminal/extension review",
+    "6": "2016 Franciscanas–Málaga vs Sector E–Franciscanas; verify branch coverage",
+    "8": "2016 Las Brisas vs Remanso/Monserrate; verify terminal",
+    "10": "2016 Puente Gaitán vs 2025 Gaitán Bajo/El Remanso conflict",
+    "11": "2022 explicitly replaces Ormaza itinerary; historical geometry not equivalent",
+    "12": "2022 Ciudad Jardín–Bombay III, historical UTP/La Julita; verify full route",
+    "13": "2024 variant via La Romelia/El Pollo and Campestre C, verify extensions",
+    "15": "Puente Gaitán vs Gaitán Bajo; dispatch area unconfirmed",
+    "16": "2024 Montebonito extension; verify",
+    "17": "2016 Los Lagos–San Nicolás–UTP vs Frailes–Samaria II–Villa Verde",
+    "21": "2016 Remanso–Molinos vs 2024 Remanso–Castilla",
+    "25": "2016 Montelíbano–Las Brisas vs 2022 El Remanso",
+    "28": "2016 La Romelia–Puente Gaitán vs 2024 La Romelia–UTP",
+    "29": "2016 Altos de Llano Grande–Mercasa vs Málaga",
+    "31": "2016 Samaria–Comfamiliar vs Parque Consotá; destination proximity not equivalence",
+    "32": "2016 Limonar–Altos de Llano Grande vs Crucero de Combia",
+    "35": "2016 Tokio–U Católica vs 2025 El Remanso–Glorieta Corales",
+    "36": "2016 Canceles–Altos de Llano Grande vs 2022 Sector E–Canceles",
+    "38": "2025 explicit Álamos–Pinares connection; 2016 shape predates change",
+    "39": "2016 Montelíbano–La Julita vs 2024 El Bosque–Montelíbano",
+    "42": "2016 Puente Gaitán vs Gaitán Bajo; terminal unconfirmed",
+    "43": "2016 Ormaza–Mirador Santa Mónica vs 2024 Frailes–Villanova; major new itinerary"
+  },
+  "source_reconstructed_families": [
+    "14",
+    "26"
+  ],
+  "direction_review_refs": [
+    "8",
+    "23",
+    "37"
+  ],
+  "variant_archive_ids": [
+    631,
+    688,
+    697,
+    680,
+    700,
+    675,
+    686,
+    690,
+    691,
+    684,
+    704,
+    705
+  ],
+  "special_cases": {
+    "9": {
+      "object_id": 634,
+      "sequence": [
+        3,
+        1
+      ],
+      "loops": [
+        {
+          "path": 0,
+          "insert_into": 3,
+          "vertex": 373
+        },
+        {
+          "path": 2,
+          "insert_into": 3,
+          "vertex": 177
+        }
+      ],
+      "note": "Reverse entire historical source traversal because Calle17 seam on directed way458346200 favors path3->path1, not path1->path3. Preserve exact loop attachments. 2024 legal alignment still to verify.",
+      "reverse_each": true
+    },
+    "20": {
+      "sequence": [
+        677,
+        657
+      ],
+      "reverse_each": true,
+      "exclude_duplicate_objects": [
+        656,
+        667,
+        668
+      ],
+      "note": "Both substantive paths show much stronger reverse direction compatibility."
+    },
+    "27": {
+      "object_id": 673,
+      "note": "Full historical loop; expanded western and northern road capture."
+    },
+    "42": {
+      "sequence": [
+        714,
+        750
+      ],
+      "note": "Exact shared middle point; preserve source direction; end gap ~8m."
+    },
+    "43": {
+      "object_id": 665,
+      "main_path": 3,
+      "attached_loop": 0,
+      "attached_vertex": 165,
+      "unattached_paths": [
+        1,
+        2
+      ],
+      "note": "Historical loop plus exact attached loop only; retain other fragments separately. Latest legal title differs; not verified complete current route."
+    }
+  },
+  "limitations": [
+    "All selected historical primary candidates are 2016 source, not approved present-day alignments; route 14/26 are reconstructed research. No inferred current legal variant mapping.",
+    "Historical archive variants kept separate from primary selection; no trips, frequencies, stop_times or service assumed.",
+    "Short internal gaps use private GraphHopper only. Near-closed source end gaps are preserved; not forced into invented closure. Source shape may be rotated/reversed only when explicitly logged."
+  ]
+}
