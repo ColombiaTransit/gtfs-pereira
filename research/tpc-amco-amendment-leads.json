@@ -1,5 +1,5 @@
 {
-  "status": "official_index_metadata_only_full_acts_pending",
+  "status": "three_supplied_acts_reviewed_one_missing",
   "source_run": 49091496608,
   "source_artifacts": {
     "2021": 16666309012,
@@ -15,7 +15,8 @@
       "priority": "high",
       "index": "https://www.amco.gov.co/documentos/267/1-enero-2022/",
       "viewer": "https://www.amco.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=uTh22VlfXkqJfSwK9GS6Sjo0ejlBM0E9PQ&pdf=1",
-      "affected_routes": null
+      "affected_routes": null,
+      "status": "user_reports_missing_on_server"
     },
     {
       "gazette": 44,
@@ -26,7 +27,34 @@
       "priority": "high",
       "index": "https://www.amco.gov.co/documentos/271/5-mayo-2022/",
       "viewer": "https://www.amco.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=1KDqIRaZ_4Dpq0lQPtn0sTpZcjN6Z1E9PQ&pdf=1",
-      "affected_routes": null
+      "affected_routes": [
+        "3",
+        "11",
+        "12",
+        "16",
+        "17",
+        "20",
+        "26",
+        "27",
+        "28",
+        "38",
+        "39",
+        "43"
+      ],
+      "status": "supplied_visual_review",
+      "sha256": "51df877114f032bf83bbe3e17dd8ad1cba253f4cd33720fb5515d1b1fcb32289",
+      "named_variants": [
+        "3A",
+        "16A",
+        "17A",
+        "20A",
+        "26A",
+        "38A",
+        "39A",
+        "39B",
+        "39C",
+        "43A"
+      ]
     },
     {
       "gazette": 94,
@@ -37,18 +65,28 @@
       "priority": "high",
       "index": "https://www.amco.gov.co/documentos/277/11-noviembre-2022/",
       "viewer": "https://www.amco.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=8N1DguXlilr0ZKTmjzRhqTpHODlQeXc9PQ&pdf=1",
-      "affected_routes": null
+      "affected_routes": [
+        "2",
+        "8",
+        "25",
+        "35",
+        "36"
+      ],
+      "status": "supplied_visual_review",
+      "sha256": "9bda848f43bde799da614917183f266f9d2ea76346dbaa112d452e658892a53d"
     },
     {
       "gazette": 100,
       "publication_date": "2022-11-24",
       "resolution": "2664",
-      "resolution_date": null,
+      "resolution_date": "2022-11-24",
       "scope": "Amends Article 3 of Resolution 2209 of 3 November 2022",
       "priority": "high",
       "index": "https://www.amco.gov.co/documentos/277/11-noviembre-2022/",
       "viewer": "https://www.amco.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=EAw7D6kSbNCtvpCBio_WiTpMeWZpMkE9PQ&pdf=1",
-      "affected_routes": null
+      "affected_routes": [],
+      "status": "supplied_visual_review",
+      "sha256": "800c9bf4fa8310a19e3f1726111969742991d4bfb913688f816428f1ae1f303e"
     },
     {
       "gazette": 101,
@@ -61,5 +99,5 @@
       "affected_routes": null
     }
   ],
-  "limitations": "Official listing descriptions establish document identities and general scopes, not operative articles or affected routes. All targeted PDF requests returned HTTP 403. No route changes adopted. Viewer hashes may expire; prefer monthly index."
+  "limitations": "Three acts received and operative articles visually reviewed. 016 still unavailable. Source amendments and consolidated baseline in separate JSON; no 2026 operations inferred."
 }

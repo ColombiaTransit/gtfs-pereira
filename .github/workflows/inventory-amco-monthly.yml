@@ -5,6 +5,9 @@ on:
     paths:
       - 'scripts/inventory_amco_monthly.py'
       - 'tests/test_inventory_amco_monthly.py'
+      - 'tests/test_amco_2022_amendments.py'
+      - 'research/tpc-amco-amendments-2022.json'
+      - 'research/tpc-amco-consolidated-2022.json'
       - '.github/workflows/inventory-amco-monthly.yml'
 permissions:
   contents: read
@@ -26,6 +29,7 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install pymupdf beautifulsoup4
       - run: python -m unittest discover -s tests -p test_inventory_amco_monthly.py -v
+      - run: python -m unittest discover -s tests -p test_amco_2022_amendments.py -v
       - run: python scripts/inventory_amco_monthly.py --year ${{ matrix.year }} --out artifacts/amco
       - uses: actions/upload-artifact@v4
         if: always()
