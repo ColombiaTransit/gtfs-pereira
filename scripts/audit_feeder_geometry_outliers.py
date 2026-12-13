@@ -2,14 +2,14 @@
 import argparse,csv,io,json,math,zipfile
 from collections import Counter,defaultdict
 from pathlib import Path
-from shapely.geometry import LineString
 from review_busae_directions import ordered
 from collect_busae_feeders import xy
 
-def length(p):return LineString([xy(q) for q in p]).length
+def length(p):return sum(math.dist(xy(a),xy(b)) for a,b in zip(p,p[1:]))
 def stop_point(s):return float(s["stop_lon"]),float(s["stop_lat"])
 
 def exact_loop_review(path,stops,jid):
+    from shapely.geometry import LineString
     tol=100 if jid==9307 else 50
     old,failed=ordered(path,stops,tol)
     if old is None:raise ValueError(f"Input stop order not projectable: {jid}/{failed}")
