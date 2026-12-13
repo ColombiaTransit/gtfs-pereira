@@ -17,17 +17,47 @@ MONTHS={"ENERO":1,"FEBRERO":2,"MARZO":3,"ABRIL":4,"MAYO":5,"JUNIO":6,"JULIO":7,"
 MAX_PAGES_PER_YEAR=180
 MAX_PDF_DOWNLOADS=20
 
-def month_links(soup,base,year):
+def category_links(soup,base):
     result={}
     for a in soup.select("a[href]"):
         target=urljoin(base,a["href"])
         if not official_url(target) or not re.match(r"^/documentos/\d+(?:/|$)",urlparse(target).path):continue
         label=fold(normalized(a.get_text(" ",strip=True)+" "+a.get("title","")))
-        if not re.search(r"\b"+str(year)+r"\b",label):continue
-        hits=[number for month,number in MONTHS.items() if re.search(r"\b"+month+r"\b",label)]
-        if len(set(hits))!=1:continue
-        result[target]={"url":target,"month":hits[0],"label":label}
+        if target.rstrip("/")==base.split("?")[0].rstrip("/"):continue
+        result[target]={"url":target,"label":label}
     return list(result.values())
+
+def month_links(soup,base,year):
+    result=[]
+    for child in category_links(soup,base):
+        label=child["label"]
+        slug=fold(urlparse(child["url"]).path.replace("-"," "))
+        evidence=label+" "+slug
+        explicit_years={int(x) for x in re.findall(r"\b20\d{2}\b",evidence)}
+        if explicit_years and explicit_years!={year}:continue
+        hits={number for month,number in MONTHS.items() if re.search(r"\b"+month+r"\b",evidence)}
+        if len(hits)!=1:continue
+        # A month-only link is accepted within the current annual category.
+        # Explicit mismatching years are rejected; retain provenance for review.
+        result.append({**child,"month":next(iter(hits)),"year_evidence":"explicit" if explicit_years else "parent_annual_category"})
+    return result
+
+def deduplicate_documents(records):
+    by_name=defaultdict(list)
+    for row in records:by_name[fold(row["name"])].append(row)
+    result=[]
+    for group in by_name.values():
+        complete=[r for r in group if r["metadata_complete"]]
+        incomplete=[r for r in group if not r["metadata_complete"]]
+        if len(complete)==1:
+            row=dict(complete[0])
+            for key in ("urls","months","index_urls"):
+                row[key]=list(dict.fromkeys(v for r in group for v in r.get(key,[])))
+            result.append(row)
+        else:
+            # Distinct descriptions with an identical filename remain separate.
+            result.extend(complete+incomplete)
+    return result
 
 def extract_records(soup,base):
     # The portal uses separate viewer and download anchors in a document card.
@@ -96,12 +126,12 @@ def crawl_year(year):
             # Even an empty listing may expose a different monthly category.
             for next_url in nav:
                 if next_url not in seen and not any(x[0]==next_url for x in queue):queue.append((next_url,category,month))
-            pages.append({"url":url,"month":month,"documents":len(page_docs),"month_links":len(children),"pagination_links":nav,"sha256":meta["sha256"]})
+            pages.append({"url":url,"month":month,"documents":len(page_docs),"month_links":len(children),"pagination_links":nav,"category_link_evidence":category_links(soup,meta["url"]),"sha256":meta["sha256"]})
         except Exception as exc:
             errors.append({"url":url,"month":month,"error":str(exc)[:300]})
         time.sleep(.4)
     present={c["month"] for c in categories.values()}
-    return {"year":year,"root":root,"categories":list(categories.values()),"months_found":sorted(present),"months_missing":sorted(set(range(1,13))-present),"pages":pages,"errors":errors,"documents":list(docs.values()),"unvisited_pages":[x[0] for x in queue],"limitations":"Only actual monthly category and pagination links followed; vague descriptions and incomplete metadata retained, not negative evidence."}
+    return {"year":year,"root":root,"categories":list(categories.values()),"months_found":sorted(present),"months_missing":sorted(set(range(1,13))-present),"pages":pages,"errors":errors,"documents":deduplicate_documents(list(docs.values())),"unvisited_pages":[x[0] for x in queue],"limitations":"Only actual monthly category and pagination links followed; vague descriptions and incomplete metadata retained, not negative evidence."}
 
 def choose_url(record):
     # Exact URLs emitted by the portal only; prefer direct download.

@@ -1,0 +1,65 @@
+{
+  "status": "official_index_metadata_only_full_acts_pending",
+  "source_run": 49091496608,
+  "source_artifacts": {
+    "2021": 16666309012,
+    "2022": 16666054990
+  },
+  "documents": [
+    {
+      "gazette": 8,
+      "publication_date": "2022-01-19",
+      "resolution": "016",
+      "resolution_date": "2022-01-19",
+      "scope": "Provisional circular routes and conditions for external Megacable feeder services",
+      "priority": "high",
+      "index": "https://www.amco.gov.co/documentos/267/1-enero-2022/",
+      "viewer": "https://www.amco.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=uTh22VlfXkqJfSwK9GS6Sjo0ejlBM0E9PQ&pdf=1",
+      "affected_routes": null
+    },
+    {
+      "gazette": 44,
+      "publication_date": "2022-05-23",
+      "resolution": "227",
+      "resolution_date": "2022-05-09",
+      "scope": "Amends Resolution 159 of 8 April 2021",
+      "priority": "high",
+      "index": "https://www.amco.gov.co/documentos/271/5-mayo-2022/",
+      "viewer": "https://www.amco.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=1KDqIRaZ_4Dpq0lQPtn0sTpZcjN6Z1E9PQ&pdf=1",
+      "affected_routes": null
+    },
+    {
+      "gazette": 94,
+      "publication_date": "2022-11-08",
+      "resolution": "2209",
+      "resolution_date": "2022-11-03",
+      "scope": "Amends Resolution 159 of 8 April 2021",
+      "priority": "high",
+      "index": "https://www.amco.gov.co/documentos/277/11-noviembre-2022/",
+      "viewer": "https://www.amco.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=8N1DguXlilr0ZKTmjzRhqTpHODlQeXc9PQ&pdf=1",
+      "affected_routes": null
+    },
+    {
+      "gazette": 100,
+      "publication_date": "2022-11-24",
+      "resolution": "2664",
+      "resolution_date": null,
+      "scope": "Amends Article 3 of Resolution 2209 of 3 November 2022",
+      "priority": "high",
+      "index": "https://www.amco.gov.co/documentos/277/11-noviembre-2022/",
+      "viewer": "https://www.amco.gov.co/loader.php?lServicio=Tools2&lTipo=descargas&lFuncion=visorpdf&id=EAw7D6kSbNCtvpCBio_WiTpMeWZpMkE9PQ&pdf=1",
+      "affected_routes": null
+    },
+    {
+      "gazette": 101,
+      "publication_date": "2021-10-14",
+      "resolution": "540",
+      "resolution_date": "2021-10-14",
+      "scope": "Temporary TPC permission October 15–17 2021 only",
+      "priority": "historical_only",
+      "index": "https://www.amco.gov.co/documentos/226/10-octubre-2021/?genPagDocs=2",
+      "affected_routes": null
+    }
+  ],
+  "limitations": "Official listing descriptions establish document identities and general scopes, not operative articles or affected routes. All targeted PDF requests returned HTTP 403. No route changes adopted. Viewer hashes may expire; prefer monthly index."
+}
