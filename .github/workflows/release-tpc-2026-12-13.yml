@@ -1,0 +1,88 @@
+name: Publish TPC 2026-12-13 release
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/release-tpc-2026-12-13.yml'
+      - 'research/tpc-release-2026-12-13.md'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/release-tpc-2026-12-13.yml'
+      - 'research/tpc-release-2026-12-13.md'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: release-tpc-2026-12-13
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirm exact validated source run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/runs/49137201663 --jq '.conclusion' | grep -x success
+          gh api repos/${{ github.repository }}/actions/artifacts/16685572907 --jq '.digest' | grep -x 'sha256:6c4209a9598808bbc8304fabba4a9ecec88f51010b0addbcd1dab683116d1669'
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-tpc-gtfs-research
+          run-id: 49137201663
+          github-token: ${{ github.token }}
+          path: source
+      - name: Verify release payload
+        run: |
+          python - <<'PY'
+          import csv,io,json,pathlib,zipfile
+          root=pathlib.Path('source')
+          summary=json.loads((root/'draft/summary.json').read_text())
+          notices=json.loads((root/'validator/tpc/notice-summary.json').read_text())
+          assert not notices['counts'] and not notices['notices']
+          assert summary['routes']==41 and summary['stops']==203 and summary['scheduled_shapes']==42
+          with zipfile.ZipFile(root/'draft/pereira-tpc-research.zip') as z:
+              assert z.testzip() is None
+              assert len(list(csv.DictReader(io.TextIOWrapper(z.open('routes.txt'),encoding='utf-8'))))==41
+              assert len(list(csv.DictReader(io.TextIOWrapper(z.open('stops.txt'),encoding='utf-8'))))==203
+          print('TPC_RELEASE_VERIFIED',json.dumps({'routes':41,'stops':203,'validation':notices}))
+          PY
+          mkdir -p release
+          cp source/draft/pereira-tpc-research.zip release/gtfs-pereira-tpc.zip
+          cp source/draft/summary.json release/tpc-summary.json
+          cp source/validator/tpc/notice-summary.json release/tpc-validation.json
+          cp research/tpc-release-2026-12-13.md release/SOURCES.md
+          (cd release && sha256sum gtfs-pereira-tpc.zip > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tpc-release-payload
+          path: release/
+          retention-days: 7
+  publish:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: tpc-release-payload
+          path: release
+      - name: Publish stable GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          (cd release && sha256sum -c SHA256SUMS)
+          tag=tpc-2026-12-13
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to replace published assets."
+            exit 1
+          fi
+          gh release create "$tag" release/gtfs-pereira-tpc.zip release/tpc-summary.json release/tpc-validation.json release/SOURCES.md release/SHA256SUMS --target "${{ github.sha }}" --title "Pereira TPC GTFS - 2026-12-13" --notes-file release/SOURCES.md --latest
+          gh release view "$tag" --json url,isDraft,isPrerelease,assets
