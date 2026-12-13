@@ -1,0 +1,59 @@
+name: Compare Busae feeder lengths with original source loops
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/compare_feeder_lengths.py'
+      - '.github/workflows/compare-feeder-lengths.yml'
+      - 'research/feeder-service-evidence-2026.md'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-feeder-patterns
+          run-id: 49022747447
+          github-token: ${{ github.token }}
+          path: source/busae
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-upit-layer-73
+          run-id: 48995360489
+          github-token: ${{ github.token }}
+          path: source/upit
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-original-relation-patterns
+          run-id: 49000311372
+          github-token: ${{ github.token }}
+          path: source/osm
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-direction-review
+          run-id: 49029144786
+          github-token: ${{ github.token }}
+          path: source/directions
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-refinement
+          run-id: 49030618768
+          github-token: ${{ github.token }}
+          path: source/refinement
+      - run: python scripts/compare_feeder_lengths.py --busae source/busae --upit source/upit/wgs84_attributes.json --osm source/osm --directions source/directions --refinement source/refinement --out artifacts/length-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-feeder-length-review
+          path: artifacts/length-review/
+          retention-days: 30
