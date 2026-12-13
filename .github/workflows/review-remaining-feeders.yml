@@ -1,0 +1,66 @@
+name: Review nine remaining feeder length anomalies
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/review_remaining_feeders.py'
+      - 'tests/test_review_remaining_feeders.py'
+      - '.github/workflows/review-remaining-feeders.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests shapely
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-feeder-patterns
+          run-id: 49022747447
+          github-token: ${{ github.token }}
+          path: source/busae
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-selected-feeder-candidates
+          run-id: 49079862132
+          github-token: ${{ github.token }}
+          path: source/selection
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-upit-layer-73
+          run-id: 48995360489
+          github-token: ${{ github.token }}
+          path: source/upit
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-osm-routes
+          run-id: 48999901970
+          github-token: ${{ github.token }}
+          path: source/pinned
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-route-detail-research
+          run-id: 48995360489
+          github-token: ${{ github.token }}
+          path: source/detail
+      - name: Review original source geometry via private Overpass
+        env:
+          API_OVERPASS: ${{ vars.API_OVERPASS }}
+        run: |
+          if [ -n "$API_OVERPASS" ]; then echo "::add-mask::$API_OVERPASS"; fi
+          python scripts/review_remaining_feeders.py --busae source/busae --selection source/selection --upit source/upit/wgs84_attributes.json --pinned source/pinned/routes/raw.json --detail source/detail/route-detail.json --out artifacts/remaining
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-remaining-feeder-review
+          path: artifacts/remaining/
+          retention-days: 30
