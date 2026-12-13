@@ -1,0 +1,45 @@
+name: Validate TPC 2021 variant schedules
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'research/tpc-2021-variant-schedules.json'
+      - '.github/workflows/validate-tpc-variant-schedules.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source and schedule records
+        run: |
+          python - <<'PY'
+          import json, datetime, pathlib
+          p=pathlib.Path('research')
+          d=json.loads((p/'tpc-2021-variant-schedules.json').read_text())
+          routes={r['ref']:r for r in json.loads((p/'tpc-amco-consolidated-2025.json').read_text())['routes']}
+          assert d['source']['act']=='2021:159'
+          groups=0
+          departures=0
+          windows=0
+          for v in d['patterns']:
+              assert routes[v['ref']]['source_act']==d['source']['act']
+              assert v['variant'] and all(4<=n<=70 for n in v['pdf_pages'])
+              assert v['day_types'] is None or all(x in ('monday','tuesday','wednesday','thursday','friday','saturday','sunday','holiday') for x in v['day_types'])
+              for w in v.get('windows',[]):
+                  assert datetime.time.fromisoformat(w['start'])<datetime.time.fromisoformat(w['end'])
+                  assert w['headway_min']>0
+                  windows+=1
+              for g in v.get('departures',[]):
+                  times=[datetime.time.fromisoformat(t) for t in g['times']]
+                  assert times==sorted(set(times))
+                  groups+=1
+                  departures+=len(times)
+          print('TPC_VARIANT_SCHEDULES',json.dumps({'families':len({v['ref'] for v in d['patterns']}),'records':len(d['patterns']),'windows':windows,'departure_groups':groups,'departure_times':departures}))
+          PY
