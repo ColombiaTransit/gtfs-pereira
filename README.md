@@ -17,6 +17,6 @@ The official Megabús catalogue lists 43 entries including three trunk services 
 - UPIT transport GIS: https://gis.upit.gov.co/wa_server/rest/services/Transporte/Masivo/MapServer (Pereira layers 72 stations, 73 routes).
 - Conventional services: AMCO route authorizations and operator information.
 
-Timezone America/Bogota. No GTFS generated yet. Retain source provenance and applicable reuse conditions. No guessed frequencies or stop sequences.
+Timezone America/Bogota. A validated 39-feeder research draft is available as CI artifact. The new nominal full-system workflow adds three troncales and Megacable (43 routes total); current operational service and source redistribution permission remain unverified. Estimated schedules and source geometry are documented, not a public passenger timetable.
 
 Research started 2026-12-12.
