@@ -52,7 +52,7 @@ def connect(a,b,router,max_gap=150,max_route=450):
 def orient(path,road_screen,min_gain=15):
     before=road_screen.check([path]);after=road_screen.check([path[::-1]])
     gain=(after["direction_plausible_pct_of_inside"] or 0)-(before["direction_plausible_pct_of_inside"] or 0)
-    reverse=gain>=min_gain and (after["direction_plausible_pct_of_inside"] or 0)>=85
+    reverse=bool(gain>=min_gain and (after["direction_plausible_pct_of_inside"] or 0)>=85)
     return (path[::-1] if reverse else path),{"forward_direction_pct":before["direction_plausible_pct_of_inside"],"reverse_direction_pct":after["direction_plausible_pct_of_inside"],"reversed":reverse,"reason":"Direction screen candidate only; not a legal direction confirmation"}
 def extend_roads(original,out):
     ways={w["id"]:w for w in original if w["type"]=="way"}
