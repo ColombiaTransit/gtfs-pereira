@@ -74,8 +74,12 @@ def special(ref,byid,road_screen):
         raw=byid[634]["geometry"]["paths"]
         main=raw[3]
         for j,i in [(373,0),(177,2)]:main=insert_loop(main,raw[i],j)
-        first=clean(raw[1]);second=clean(main)
+        # The two seam endpoints are on OSM Calle17 way458346200,
+        # which is directed from the start of path3 toward the end of path1.
+        # Test reversed full source order, retaining every original loop.
+        first=clean(main)[::-1];second=clean(raw[1])[::-1]
         joined,op=connect(first,second,request_route)
+        report["operations"].append({"method":"reverse_entire_source_sequence","road_way_id":458346200,"road_name":"Calle 17","source_path_order":[3,1],"reason":"Original seam would route 755.5m for 103.7m gap; current one-way topology favors opposite source direction. Historical alignment only."})
         report["operations"].append(op)
         report["operations"].append({"method":"insert_source_loops_at_exact_vertices","loops":[0,2],"main_path":3})
         return joined,[634],report
@@ -116,8 +120,7 @@ def build(args):
                 metrics=rs.check([line]);row={"shape_id":sid,"parent_ref":ref,"ref":p["ref"],"pattern":p["pattern"],"source_act":law["source_act"],"source":"reconstruction_2026","source_artifact":16674257675,"length_km":round(length(line)/1000,3),"end_gap_m":round(d(line[0],line[-1]),2),"current_alignment_verified":False,"status":"reconstructed_research_candidate","road_metrics":metrics,"remaining":"Current operation and exact local/rural waypoints unverified"}
                 shapes.append(feature(sid,p["ref"],p["pattern"],line,{"parent_ref":ref,"status":row["status"],"source_act":law["source_act"]}));rows.append(row)
             continue
-        oid=plan["historical_main_object_ids"][ref];used.add(oid)
-        ops={}
+        oid=plan["historical_main_object_ids"][ref];ops={}
         try:
             if ref in {"9","20","42","43"}:
                 line,oids,ops=special(ref,byid,rs);used.update(oids)
@@ -128,6 +131,7 @@ def build(args):
                 if ref in plan["direction_review_refs"]:
                     line,ops=orient(line,rs)
             if len(line)<2:raise ValueError("Empty primary shape")
+            used.update(oids)
             metrics=rs.check([line]);gap=round(d(line[0],line[-1]),2)
             conflict=plan["explicit_source_title_conflicts"].get(ref)
             status="historical_nominal_candidate"

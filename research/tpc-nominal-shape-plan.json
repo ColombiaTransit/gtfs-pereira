@@ -91,8 +91,8 @@
     "9": {
       "object_id": 634,
       "sequence": [
-        1,
-        3
+        3,
+        1
       ],
       "loops": [
         {
@@ -106,7 +106,8 @@
           "vertex": 177
         }
       ],
-      "note": "Historical source path order only; unresolved legal variant allocation; short connectors checked, no inferred actual dispatch."
+      "note": "Reverse entire historical source traversal because Calle17 seam on directed way458346200 favors path3->path1, not path1->path3. Preserve exact loop attachments. 2024 legal alignment still to verify.",
+      "reverse_each": true
     },
     "20": {
       "sequence": [
