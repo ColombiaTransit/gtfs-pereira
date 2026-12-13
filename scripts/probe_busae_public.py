@@ -11,6 +11,9 @@ from urllib.request import Request, build_opener, HTTPRedirectHandler
 
 BASE="https://pereira.busae.com/service_v5/"
 FIELDS={
+    "user/get-company-data":{"company_id"},
+    "line/synoptic-service":{"line_id","journey_id"},
+    "stops/next-bus":{"journey_id","stop_id","date_time","lang"},
     "user/get-company-data-offline-v2":{"company_id"},
     "stops/nearer-stops":{"latitude","longitude","lang"},
     "line/get-lines-info":{"stop_id","lang"},
@@ -42,8 +45,8 @@ def public_fields(x):
     if isinstance(x,list):return [public_fields(v) for v in x]
     return x
 class Probe:
-    def __init__(self,out):
-        self.out=out;out.mkdir(parents=True,exist_ok=True);self.reports=[]
+    def __init__(self,out,response_filter=public_fields):
+        self.out=out;out.mkdir(parents=True,exist_ok=True);self.reports=[];self.response_filter=response_filter
     def call(self,label,endpoint,fields):
         if endpoint not in FIELDS or set(fields)!=FIELDS[endpoint]:raise ValueError("Non-whitelisted request")
         if self.reports:time.sleep(2)
@@ -63,7 +66,7 @@ class Probe:
                 if data.get("success") in (0,False,"0","false"):
                     report["result"]="application_rejected"
                     return None
-            filtered=public_fields(data)
+            filtered=self.response_filter(data)
             save(self.out/(label+".json"),filtered)
             report["result"]="json"
             return filtered

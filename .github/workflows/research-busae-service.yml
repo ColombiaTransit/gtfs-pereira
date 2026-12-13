@@ -1,0 +1,35 @@
+name: Probe Busae public realtime service during nominal hours
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: busae-public-service-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_probe_busae_service.py -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-feeder-patterns
+          run-id: 49022747447
+          github-token: ${{ github.token }}
+          path: source/busae
+      - run: python scripts/probe_busae_service.py --source source/busae --out artifacts/service
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-busae-service-probe
+          path: artifacts/service/
+          retention-days: 30
