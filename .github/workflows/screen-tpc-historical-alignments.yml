@@ -1,0 +1,51 @@
+name: Screen all TPC historical alignments and prioritize reconstruction
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/screen_tpc_historical_alignments.py'
+      - 'tests/test_tpc_historical_screen.py'
+      - 'research/tpc-first-historical-itineraries.json'
+      - 'research/tpc-route14-topology-conflicts.json'
+      - '.github/workflows/screen-tpc-historical-alignments.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests shapely numpy
+      - run: python -m unittest discover -s tests -p test_tpc_historical_screen.py -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-tpc-gis-layers
+          run-id: 49098562041
+          github-token: ${{ github.token }}
+          path: source/gis
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-tpc-gap-route-candidates
+          run-id: 49106623027
+          github-token: ${{ github.token }}
+          path: source/capture
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-tpc-selected-gap-candidates
+          run-id: 49109528282
+          github-token: ${{ github.token }}
+          path: source/selected
+      - run: python scripts/screen_tpc_historical_alignments.py --gis source/gis --capture source/capture --selected source/selected --legal research/tpc-amco-consolidated-2025.json --itineraries research/tpc-first-historical-itineraries.json --conflicts research/tpc-route14-topology-conflicts.json --out artifacts/screen
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-tpc-historical-screen
+          path: artifacts/screen/
+          retention-days: 30
