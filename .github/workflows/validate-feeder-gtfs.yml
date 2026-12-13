@@ -1,0 +1,97 @@
+name: Validate original and refined feeder GTFS with MobilityData
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/build_feeder_gtfs.py'
+      - 'scripts/repair_feeder_geometry.py'
+      - 'scripts/check_feeder_integrity.py'
+      - 'scripts/summarize_mobilitydata.py'
+      - 'tests/test_geometry_repair.py'
+      - '.github/workflows/validate-feeder-gtfs.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - run: python -m pip install holidays shapely
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-feeder-gtfs-research
+          run-id: 49085760158
+          github-token: ${{ github.token }}
+          path: source/baseline
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-feeder-patterns
+          run-id: 49022747447
+          github-token: ${{ github.token }}
+          path: source/busae
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-feeder-service-evidence
+          run-id: 49082455842
+          github-token: ${{ github.token }}
+          path: source/evidence
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-estimated-feeder-plan
+          run-id: 49085389196
+          github-token: ${{ github.token }}
+          path: source/plan
+      - uses: actions/download-artifact@v4
+        with:
+          name: pereira-busae-refinement
+          run-id: 49030618768
+          github-token: ${{ github.token }}
+          path: source/refinement
+      - name: Fetch pinned official MobilityData CLI
+        run: |
+          curl --fail --location --retry 2 -o validator.jar https://github.com/MobilityData/gtfs-validator/releases/download/v8.0.1/gtfs-validator-8.0.1-cli.jar
+          echo '19293ddd9b6f954f216d4f12054bd8a3232921751c4484339e339764a91000e2  validator.jar' | sha256sum --check
+      - name: Validate exact original artifact
+        run: |
+          mkdir -p artifacts/validator/baseline
+          set +e
+          java -jar validator.jar -i source/baseline/pereira-feeders-research.zip -o artifacts/validator/baseline -c co
+          status=$?
+          echo "Validator baseline exit: $status"
+          test -f artifacts/validator/baseline/report.json
+      - run: python scripts/repair_feeder_geometry.py --busae source/busae --evidence source/evidence --local-roads source/refinement/d14/original-local-ways.json --out artifacts/refined-evidence
+      - run: python scripts/build_feeder_gtfs.py --busae source/busae --evidence artifacts/refined-evidence --plan source/plan --out artifacts/draft --start 2026-12-13 --end 2027-12-31 --version research-20261213-v2 --scenario nominal_estimate
+      - run: python scripts/check_feeder_integrity.py --draft artifacts/draft --baseline source/baseline --out artifacts/integrity
+      - name: Validate refined draft
+        run: |
+          mkdir -p artifacts/validator/refined
+          set +e
+          java -jar validator.jar -i artifacts/draft/pereira-feeders-research.zip -o artifacts/validator/refined -c co
+          status=$?
+          echo "Validator refined exit: $status"
+          test -f artifacts/validator/refined/report.json
+      - name: Summarize actual validator notices
+        run: python scripts/summarize_mobilitydata.py artifacts/validator/baseline artifacts/validator/refined
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pereira-feeder-validation
+          path: |
+            artifacts/validator/
+            artifacts/integrity/
+            artifacts/refined-evidence/geometry-repairs.json
+            artifacts/draft/*.zip
+            artifacts/draft/*.json
+          retention-days: 30

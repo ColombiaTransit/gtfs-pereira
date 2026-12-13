@@ -50,7 +50,7 @@ def parse_time(value):
     if h<0 or not 0<=m<60 or not 0<=s<60:raise ValueError("Bad GTFS time")
     return h*3600+m*60+s
 
-def stop_offsets(path,stops,jid):
+def stop_projection(path,stops,jid):
     tolerance=100 if jid==9307 else 50
     hits,failed=ordered(path,stops,tolerance)
     if hits is None:raise ValueError(f"Stop projection failed for {jid}, sequence {failed}")
@@ -58,7 +58,15 @@ def stop_offsets(path,stops,jid):
     for hit in hits:
         sec=round(max(0,hit[1]-hits[0][1])*3.6/SPEED_KMH)
         times.append(max(sec,times[-1]+1) if times else 0)
-    return times,round(max(h[0] for h in hits),2)
+    chainages=[round(h[1],3) for h in hits]
+    # Distances must increase along a trip. If tied, omit this optional field
+    # rather than inventing different stop positions.
+    if any(b<=a for a,b in zip(chainages,chainages[1:])):chainages=[None]*len(hits)
+    return times,round(max(h[0] for h in hits),2),chainages
+
+def stop_offsets(path,stops,jid):
+    times,offset,_=stop_projection(path,stops,jid)
+    return times,offset
 
 def occurrence_map(original,order):
     if len(set(order))!=len(order) or not set(order)<=set(range(1,len(original)+1)):
@@ -122,10 +130,13 @@ def build(busae,evidence,plan,out,start,end,version,scenario):
             # Drop exact consecutive duplicate shape vertices only.
             path=[p for i,p in enumerate(path) if i==0 or p!=path[i-1]]
             if len(path)<2:raise ValueError("Degenerate shape")
-            times,max_offset=stop_offsets(path,chosen,jid)
+            times,max_offset,chainages=stop_projection(path,chosen,jid)
             sid_shape=shape_id(jid)
-            for i,(lon,lat) in enumerate(path,1):
-                shape_rows.append({"shape_id":sid_shape,"shape_pt_lat":lat,"shape_pt_lon":lon,"shape_pt_sequence":i})
+            segs,total=source_segments(path)
+            if len(segs)!=len(path)-1:raise ValueError("Unexpected zero-length segment")
+            distances=[0.]+[round(seg[4]+seg[3],3) for seg in segs]
+            for i,((lon,lat),dist) in enumerate(zip(path,distances),1):
+                shape_rows.append({"shape_id":sid_shape,"shape_pt_lat":lat,"shape_pt_lon":lon,"shape_pt_sequence":i,"shape_dist_traveled":dist})
             for s in chosen:
                 sid=stop_id(s["stop_id"])
                 item={"stop_id":sid,"stop_code":s.get("stop_code",""),"stop_name":s["stop_name"],"stop_lat":float(s["latitude"]),"stop_lon":float(s["longitude"]),"location_type":0}
@@ -134,12 +145,12 @@ def build(busae,evidence,plan,out,start,end,version,scenario):
             entry={"source_company_id":4257,"source_line_id":lid,"source_journey_id":jid,"route_id":rid,"shape_id":sid_shape,"direction_id":direction,"trips_by_day_type":{},"stop_occurrences":seqmap}
             mapping.append(entry)
             re=route_evidence[lid]
-            diagnostics.append({"route_id":rid,"source_journey_id":jid,"geometry_status":f["properties"]["status"],"geometry_source":f["properties"]["source"],"max_projected_offset_m":max_offset,"estimated_duration_seconds":times[-1],"source_timing_evidence":pat["timing_evidence"],"length_review":re["length_review"],"d14_geometry_exception":re["d14_geometry_exception"],"stop_order_candidate_pending":re["stop_order_candidate_pending"],"time_estimate_basis":"18 km/h along monotone projected shape chainage, not observed"})
+            diagnostics.append({"route_id":rid,"source_journey_id":jid,"geometry_status":f["properties"]["status"],"geometry_source":f["properties"]["source"],"max_projected_offset_m":max_offset,"shape_dist_traveled_available":chainages[0] is not None,"estimated_duration_seconds":times[-1],"source_timing_evidence":pat["timing_evidence"],"length_review":re["length_review"],"d14_geometry_exception":re["d14_geometry_exception"],"stop_order_candidate_pending":re["stop_order_candidate_pending"],"time_estimate_basis":"18 km/h along monotone projected shape chainage, not observed"})
             for day in DAYS:
                 tid=trip_id(jid,day);entry["trips_by_day_type"][day]=tid
                 trips.append({"route_id":rid,"service_id":service_id(day),"trip_id":tid,"trip_headsign":line["name"] if direction==0 else chosen[-1]["stop_name"],"direction_id":direction,"shape_id":sid_shape})
-                for n,(s,t) in enumerate(zip(chosen,times),1):
-                    stop_times.append({"trip_id":tid,"arrival_time":clock(t),"departure_time":clock(t),"stop_id":stop_id(s["stop_id"]),"stop_sequence":n,"timepoint":0})
+                for n,(s,t,dist) in enumerate(zip(chosen,times,chainages),1):
+                    stop_times.append({"trip_id":tid,"arrival_time":clock(t),"departure_time":clock(t),"stop_id":stop_id(s["stop_id"]),"stop_sequence":n,"timepoint":0,"shape_dist_traveled":dist if dist is not None else ""})
                 previous_end=-1
                 for block in sorted(service_blocks[(lid,day)],key=lambda b:parse_time(b["start_time"])):
                     a,b=parse_time(block["start_time"]),parse_time(block["end_time"])
