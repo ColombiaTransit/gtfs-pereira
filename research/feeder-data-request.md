@@ -1,5 +1,0 @@
-# Solicitud de datos abiertos — rutas alimentadoras de Megabús
-
-Para ColombiaTransit estamos preparando datos GTFS del transporte público de Pereira y Dosquebradas. Solicitamos, si existe una versión pública y reutilizable, la información de las 39 rutas alimentadoras: geometría oficial por recorrido, lista ordenada de paraderos con identificador y coordenadas, sentido de circulación y restricciones de ascenso/descenso, horarios vigentes de lunes a viernes, sábados, domingos y festivos, frecuencias por franja horaria, y tiempos de recorrido. También nos interesa conocer la operación vigente después del sismo de agosto de 2026 y si se permite abordar o descender fuera de paraderos señalizados. ¿Existe una exportación GTFS, KML/KMZ, Excel o una API pública de Busae? Agradecemos confirmar la licencia y condiciones de reutilización y publicación. No solicitamos datos personales, credenciales ni información confidencial.
-
-Destinatarios sugeridos: Megabús y soporte de Busae. Borrador, no enviado.

@@ -1,0 +1,92 @@
+route_id,agency_id,short_name,name,type,color,kind,source
+tpc-1,canarte,1,Frailes - Montelíbano,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-2,superbuses,2,El Remanso - Playa Rica,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-3,canarte,3,El Estanquillo - Belmonte,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-4,urbanos-pereira,4,Samaria I - La Graciela,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-5,urbanos-pereira,5,Franciscanas - UTP - La Graciela,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-6,transperla,6,Comuna del Café - UTP - Franciscanas,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-8,pereiranas,8,El Remanso - Jardín II,3,,tpc,"AMCO, Resolución 2209 de 2022"
+tpc-9,urbanos-pereira,9,Samaria I - El Estanquillo,3,,tpc,"AMCO, Resolución 451 de 2024"
+tpc-10,san-fernando,10,Gaitán Bajo - El Triunfo,3,,tpc,"AMCO, Resolución 560 de 2025"
+tpc-11,san-fernando,11,La Unidad - Ciudadela Gonzalo Vallejo,3,,tpc,"AMCO, Resolución 227 de 2022"
+tpc-12,urbanos-pereira,12,Ciudad Jardín - Bombay III,3,,tpc,"AMCO, Resolución 227 de 2022"
+tpc-13,pereiranas,13,El Estanquillo - Barrio La Libertad,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-14,transperla,14,Los Pinos - El Jordán,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-15,san-fernando,15,Gaitán Bajo - Málaga,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-16,pereiranas,16,Los Pinos - Frailes - Montebonito,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-17,canarte,17,Frailes - San Nicolás - Villa Verde,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-18,superbuses,18,Camilo Torres - Montelíbano,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-19,transperla,19,Playa Rica - La Unidad,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-20,san-fernando,20,Frailes - Universidad Católica - La Divisa,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-21,servilujo,21,El Remanso - Castilla,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-22,servilujo,22,Gaitán Bajo - Jardín II,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-23,servilujo,23,Samaria I - Los Molinos,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-24,transperla,24,Los Pinos - Altos de Llano Grande,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-25,san-fernando,25,El Remanso - Montelíbano,3,,tpc,"AMCO, Resolución 2209 de 2022"
+tpc-26,servilujo,26,Matecaña - UTP,3,,tpc,"AMCO, Resolución 227 de 2022"
+tpc-26A,servilujo,26A,Puente Gaitán - UTP,3,,tpc,"AMCO, Resolución 227 de 2022"
+tpc-27,pereiranas,27,Pereira (UTP) - La Virginia,3,,tpc,"AMCO, Resolución 227 de 2022"
+tpc-28,servilujo,28,La Romelia - UTP,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-29,servilujo,29,Mercasa - Málaga,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-31,san-fernando,31,Samaria I - Parque Consotá,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-32,urbanos-pereira,32,El Limonar - Comuna del Café,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-33,servilujo,33,La Romelia - Montelíbano,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-34,san-fernando,34,Comuna del Café - Mirador de Santa Mónica,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-35,san-fernando,35,El Remanso - Glorieta Corales,3,,tpc,"AMCO, Resolución 560 de 2025"
+tpc-36,superbuses,36,Comuna del Café - Canceles,3,,tpc,"AMCO, Resolución 2209 de 2022"
+tpc-37,transperla,37,Playa Rica - Parque Consotá,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-38,transperla,38,Los Pinos - La Julita,3,,tpc,"AMCO, Resolución 560 de 2025"
+tpc-39,servilujo,39,El Bosque - Montelíbano,3,,tpc,"AMCO, Resolución 451 de 2024"
+tpc-42,superbuses,42,Gaitán Bajo - Montelíbano,3,,tpc,"AMCO, Resolución 159 de 2021"
+tpc-43,canarte,43,Frailes - Villanova,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-44,pereiranas,44,Los Molinos - Expofuturo,3,,tpc,"AMCO, Resolución 227 de 2024"
+mb-r1,megabus,R1,Ruta 1: Cuba - Dosquebradas,3,D7262B,trunk,Busae
+mb-r3,megabus,R3,Ruta 3: Cuba - Parque Olaya,3,F39200,trunk,Busae
+mb-centro,megabus,RC,Ruta Centro: Parque Olaya - Centro,3,6A3D9A,trunk,Busae
+mb-llano-grande,megabus,,Mirador de Llano Grande - Estación El Viajero,3,1B8A3A,feeder,Busae
+mb-30,megabus,30,Málaga - Estación Maraya,3,1B8A3A,feeder,Busae
+mb-31,megabus,31,El Remanso - Estación Brisas,3,1B8A3A,feeder,Busae
+mb-32,megabus,32,Guayabal - Estación Brisas,3,1B8A3A,feeder,Busae
+mb-33,megabus,33,Tokio - Estación Brisas,3,1B8A3A,feeder,Busae
+mb-34,megabus,34,Las Margaritas - El Otoño - Estación Brisas,3,1B8A3A,feeder,Busae
+mb-35,megabus,35,Monserrate - Canceles - Estación Brisas,3,1B8A3A,feeder,Busae
+mb-c4,megabus,C4,Altagracia - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c5,megabus,C5,Guayacanes - El Cardal - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c6,megabus,C6,Morelia - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c7,megabus,C7,Mercasa - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c8,megabus,C8,Perla del Sur - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c9,megabus,C9,San Joaquín - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c10,megabus,C10,2500 Lotes - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c11,megabus,C11,Terranova - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c12,megabus,C12,El Dorado - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c13,megabus,C13,Villa Ligia - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c14,megabus,C14,Naranjito - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c15,megabus,C15,Belmonte - Estación El Viajero,3,1B8A3A,feeder,Busae
+mb-c16,megabus,C16,Estadio - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c17,megabus,C17,Galicia - Estación El Viajero,3,1B8A3A,feeder,Busae
+mb-c18,megabus,C18,Cerritos - Estación El Viajero,3,1B8A3A,feeder,Busae
+mb-c19,megabus,C19,Montelíbano - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c20,megabus,C20,Miraflores - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c21,megabus,C21,San Fernando - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c22,megabus,C22,Altavista - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c23,megabus,C23,Estadio II - Estación El Viajero,3,1B8A3A,feeder,Busae
+mb-c24,megabus,C24,Puerto Caldas - Estación El Viajero,3,1B8A3A,feeder,Busae
+mb-c25,megabus,C25,Aeropuerto - Estación El Viajero,3,1B8A3A,feeder,Busae
+mb-c26,megabus,C26,Salamanca - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c27,megabus,C27,UTP - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-c28,megabus,C28,La Virginia - Intercambiador Cuba,3,1B8A3A,feeder,Busae
+mb-d4,megabus,D4,Camilo Torres - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d5,megabus,D5,Pablo Sexto - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d6,megabus,D6,Bombay - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d7,megabus,D7,Calle 52 - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d8,megabus,D8,La Mariana - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d9,megabus,D9,Los Pinos - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d10,megabus,D10,Bosques de la Acuarela - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d11,megabus,D11,San Diego - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d12,megabus,D12,Boquerón - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d13,megabus,D13,Primavera Azul - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d14,megabus,D14,Playa Rica - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d15,megabus,D15,Pueblo Sol - Intercambiador Dosquebradas,3,1B8A3A,feeder,Busae
+mb-d16,megabus,D16,Milán - Centro Comercial Único,3,1B8A3A,feeder,Busae
+mb-d17,megabus,D17,Molivento - Comfamiliar,3,1B8A3A,feeder,Busae
+megacable,megabus,Megacable,Megacable: Parque Olaya - Las Brisas,6,0093D0,cable,Busae
