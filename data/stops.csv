@@ -1,0 +1,1812 @@
+stop_id,stop_name,lat,lon,source
+a10,Avenida del Río con Carrera 4,4.815868,-75.684457,amco
+a100,Avenida del Ferrocarril con Calle 19E,4.829097,-75.682576,amco
+a108,Transversal 10 con Calle 70,4.854917,-75.662877,amco
+a11,Calle 14 con Carrera 11,4.811070,-75.690407,amco
+a112,Calle 70 con Autopista del Café,4.851957,-75.661481,amco
+a114,Carrera 21 con Calle 37,4.833038,-75.669504,amco
+a115,Vía Pereira Armenia con Vía Los Bohios - La Curva,4.756796,-75.677774,amco
+a116,Vía Pereira Armenia - Mirador del Guacary,4.748891,-75.665178,amco
+a117,Vía Pereira Armenia - Alegrias,4.752407,-75.672978,amco
+a120,Vía Pereira Armenia - La Ye,4.758305,-75.680407,amco
+a121,Vía Pereira Armenia - Tribunas,4.760440,-75.683446,amco
+a122,Calle 17 con Carrera 12,4.810866,-75.692806,amco
+a124,Carrera 20 con Calle 12,4.822453,-75.679477,amco
+a125,Carrera 30 con Vía UTP Mundo Nuevo - La Bella,4.788767,-75.687858,amco
+a128,Avenida Juan B. Gutiérrez con Carrera 16 Bis,4.804373,-75.683878,amco
+a130,Calle 8 - Olímpica,4.809408,-75.665686,amco
+a131,Calle 8 con Carrera 30,4.814566,-75.675678,amco
+a132,Calle 8 con Carrera 22A,4.817491,-75.680032,amco
+a135,Calle 21 con Carrera 23,4.800533,-75.697793,amco
+a136,Calle 21 Bis con Calle 24,4.802362,-75.699175,amco
+a137,Calle 25 con Carrera 21,4.802887,-75.699655,amco
+a148,Avenida 30 de Agosto cerca de Vía Pereira - Marsella,4.815626,-75.729527,amco
+a15,Carrera 9 con Calle 8,4.811967,-75.684832,amco
+a158,Vía Cerritos la Virginia,4.879149,-75.870586,amco
+a162,Calle 8 con Carrera 9,4.895546,-75.881704,amco
+a175,Avenida de las Américas con Calle 68,4.806820,-75.736777,amco
+a178,Avenida Santander con Carrera 12,4.807951,-75.674755,amco
+a181,Carrera 9 con Calle 2C,4.811420,-75.680593,amco
+a182,Calle 20 Este con Carrera 19C,4.798504,-75.666049,amco
+a183,Diagonal 28 con Transversal 7,4.836461,-75.680432,amco
+a188,Carrera 21 con Calle 70B,4.807228,-75.739961,amco
+a194,Calle 14 con Carrera 24,4.819072,-75.676375,amco
+a195,Calle 12 con Calle 10A,4.818704,-75.677639,amco
+a196,Avenida Santander con Calle 11E,4.807642,-75.669727,amco
+a197,Calle 13 Este cerca de Calle 12A Este,4.804833,-75.665953,amco
+a198,San Gregorio,4.804321,-75.664880,amco
+a199,Carrera 12 cerca de Calle 15E,4.803473,-75.663604,amco
+a20,Avenida de las Américas con Carrera 18 Bis,4.807369,-75.711621,amco
+a201,Vía a Canceles con Calle 17B Este,4.797100,-75.669516,amco
+a204,Vía Pereira Armenia - Terpel,4.778637,-75.695238,amco
+a214,Vía Pereira Cerritos con Vía Cerritos Pereira,4.814175,-75.790793,amco
+a22,Carrera 17B cerca de Avenida 10 Juegos,4.811724,-75.715579,amco
+a23,Carrera 5 con Calle 19,4.816380,-75.694352,amco
+a24,Avenida Santander con Carrera 12,4.808075,-75.674691,amco
+a26,Avenida Santander con Calle 8E,4.807728,-75.672307,amco
+a29,Avenida del Río cerca de Carrera 2,4.821340,-75.709645,amco
+a38,Avenida del Río con Calle 36,4.821440,-75.708150,amco
+a39,Avenida del Río con Calle 34,4.821921,-75.706602,amco
+a40,Carrera 30 - La Parcela,4.792647,-75.690651,amco
+a44,Calle 14 con Calle 13B,4.796538,-75.692112,amco
+a45,Calle 32 con Calle 32 Bis,4.796355,-75.708401,amco
+a46,Carrera 24 con Calle 32,4.801747,-75.705595,amco
+a47,Carrera 24 cerca de Carrera 22B,4.802338,-75.703762,amco
+a48,Boston,4.804341,-75.701213,amco
+a49,Calle 9 con Carrera 10 Oeste,4.824994,-75.709962,amco
+a5,Carrera 31 con Calle 32,4.799056,-75.706596,amco
+a50,Carrera 15 con Avenida Belalcázar,4.808495,-75.699570,amco
+a53,Avenida de las Américas cerca de Carrera 18 Bis,4.805887,-75.714940,amco
+a65,Calle 82 con Carrera 17,4.806817,-75.744451,amco
+a66,Calle 73 con Carrera 21B,4.806572,-75.742677,amco
+a69,Avenida de las Américas cerca de Calle 50,4.807179,-75.722230,amco
+a70,Avenida de las Américas cerca de Avenida Paralela Norte,4.805376,-75.715726,amco
+a71,Avenida de las Américas cerca de Carrera 16,4.806848,-75.705790,amco
+a72,Avenida de las Américas con Calle 28B,4.806135,-75.703522,amco
+a76,Diagonal 25 - Los Rosales,4.819975,-75.661837,amco
+a77,Avenida del Río con Calle 31,4.821596,-75.703412,amco
+a78,Avenida del Río con Calle 34,4.821928,-75.706974,amco
+a79,Carrera 17B cerca de Calle 46,4.811858,-75.716267,amco
+a8,Carrera 4 con Avenida del Río,4.816035,-75.685010,amco
+a88,Calle 70 con Carrera 35A,4.804026,-75.731796,amco
+a9,Avenida del Río con Carrera 21,4.814858,-75.683703,amco
+a98,Avenida de las Américas con Carrera 18 Bis,4.806163,-75.713853,amco
+anode/6486966116,Avenida de las Américas con Avenida de la Independencia,4.807205,-75.731477,amco
+anode/6486975464,Avenida de las Américas con Vía de ingreso Universidad Católica,4.807700,-75.726302,amco
+anode/6486989599,Avenida de las Américas con Carrera 17B,4.808072,-75.710444,amco
+anode/6487016485,Carrera 18 cerca de Calle 24A,4.805326,-75.701444,amco
+anode/6487016486,Carrera 18 con Calle 25,4.806633,-75.700322,amco
+anode/6487019573,Carrera 18 con Calle 21 Bis,4.805011,-75.697322,amco
+anode/6487019574,Carrera 18 con Calle 22,4.804945,-75.697629,amco
+anode/881252215,Calle 17 cerca de Vía Pereira Armenia,4.801600,-75.694705,amco
+b16873,Centro Comercial Unicentro,4.809424,-75.741783,busae
+b18258,Estación Brisas,4.792759,-75.671421,busae
+b18263,Estación San Fernando,4.808642,-75.735678,busae
+b18265,Estación Aeropuerto,4.815511,-75.726743,busae
+b18266,Estación Batallón,4.815762,-75.724363,busae
+b18267,Estación Maraya,4.816014,-75.720759,busae
+b18268,Estación Turín,4.816218,-75.714847,busae
+b18274,Estación Otún,4.812332,-75.695584,busae
+b18275,Estación Victoria,4.811926,-75.692294,busae
+b18276,Estación Del Café,4.811667,-75.689777,busae
+b18277,Estación Libertad,4.813624,-75.689252,busae
+b18279,Estación Viaducto,4.814979,-75.689690,busae
+b18286,Estación Villavicencio,4.812767,-75.687605,busae
+b18287,Estación La Popa,4.823050,-75.683632,busae
+b18288,Estación Santa Mónica,4.826505,-75.681684,busae
+b18289,Estación Milán,4.829366,-75.679532,busae
+b18290,Estación Fundadores,4.831156,-75.676773,busae
+b18292,Intercambiador Dosquebradas,4.835556,-75.668286,busae
+b18294,Estación El Cafetero,4.812273,-75.707873,busae
+b18295,Estación Francisco Pereira,4.811393,-75.704179,busae
+b18296,Estación Centenario,4.810542,-75.701809,busae
+b18297,Estación Condina,4.808656,-75.695738,busae
+b18298,Estación Ferrocarril,4.810798,-75.688719,busae
+b18299,Estación Olaya,4.809597,-75.695647,busae
+b18300,Estación Jardín,4.814763,-75.715681,busae
+b18314,Estación Consota,4.812830,-75.710191,busae
+b18343,Calle 46 entre Carrera 12 y 13 Barrio Los Naranjos,4.840166,-75.670270,busae
+b18344,Calle 46 Carrera 12 Barrio Los Naranjos,4.840460,-75.670533,busae
+b18345,Carrera 12 Calle 48 Barrio Los Naranjos,4.841100,-75.669779,busae
+b18346,Carrera 12 Calle 50 Barrio Los Naranjos,4.841757,-75.669022,busae
+b18347,Calle 57 Carrera 14 Barrio Santa Teresita,4.842369,-75.666928,busae
+b18348,Calle 59 Carrera 15 Barrio Santa Teresita,4.842692,-75.665446,busae
+b18349,Carrera 15 Calle 61 Barrio Santa Teresita,4.843389,-75.664787,busae
+b18350,Parque Barrio Santa Teresita,4.842874,-75.663682,busae
+b18352,Avenida Simón Bolívar Calle 48,4.838362,-75.667477,busae
+b18356,Patio Integra,4.839341,-75.666148,busae
+b18357,Parque La Capilla,4.843927,-75.661451,busae
+b18362,Parqueadero Camilo Torres,4.843428,-75.658306,busae
+b18363,Control Camilo Torres,4.843884,-75.657039,busae
+b18364,Entrada Pueblo Sol,4.844417,-75.656254,busae
+b18366,Manzana Z - Salida Camilo Torres,4.844821,-75.656716,busae
+b18367,La Y Camilo Torres,4.844893,-75.658409,busae
+b18368,Semáforo Camilo Torres,4.845150,-75.659615,busae
+b18371,Hospital Santa Teresita,4.843017,-75.662965,busae
+b18372,Restaurante Templo del Arroz,4.840084,-75.665531,busae
+b18376,Casa de la Cultura,4.838878,-75.666669,busae
+b18377,Apostar Avenida Simón Bolívar Calle 64,4.843537,-75.662524,busae
+b18379,Barrio La Romelia Apostar Calle 75 Carrera 16d,4.851314,-75.656392,busae
+b18381,Carrera 21 Diagonal 72 Barrio César A. López,4.850533,-75.653526,busae
+b18382,Barrio La Capilla Carrera 19 Calle 72a,4.848644,-75.655092,busae
+b18383,Escuela Jorge E. Gaitán,4.848295,-75.655579,busae
+b18384,Urbanización El Nogal de los Alpes,4.847695,-75.656791,busae
+b18385,Barrio La Mariana Calle 70c Carrera 19,4.846813,-75.657930,busae
+b18386,Conjunto Residencial Emaus Calle 70,4.847430,-75.658525,busae
+b18387,Apostar Barrio La Mariana Calle 72,4.849395,-75.657330,busae
+b18388,Puerto Nuevo al frente de Paneska,4.849532,-75.659311,busae
+b18389,Oro Pan Avenida Simón Bolívar,4.847969,-75.659978,busae
+b18397,Tienda Los Molinos,4.834712,-75.666015,busae
+b18398,Salchipapa Q Nota,4.834192,-75.665245,busae
+b18399,Gimnasio Body Blast,4.833696,-75.664153,busae
+b18400,Entrada Barrio Girasol,4.833600,-75.663392,busae
+b18401,Cementerio Colinas de paz,4.832833,-75.662654,busae
+b18403,Gimnasio Body Blast,4.833055,-75.664446,busae
+b18404,Manzana 26 Barrio Los Molinos,4.833618,-75.665556,busae
+b18405,Manzana 27 Barrio Los Molinos,4.833138,-75.666459,busae
+b18406,Minimercado Potato,4.832133,-75.667256,busae
+b18408,Apostar El progreso,4.831641,-75.668351,busae
+b18416,Calle 64 Carrera 19 Barrio La Soledad,4.843027,-75.661026,busae
+b18417,Antes de Puente Pueblo Sol,4.842448,-75.659866,busae
+b18418,Después del Puente Pueblo Sol,4.841865,-75.658633,busae
+b18420,Barrio La Soledad,4.842075,-75.654774,busae
+b18421,Reversadero Barrio La Soledad,4.841972,-75.654298,busae
+b18422,Barrio Solidaridad por Colombia,4.842253,-75.655202,busae
+b18423,Barrio Solidaridad por Colombia,4.842629,-75.655675,busae
+b18424,Antes del puente Pueblo Sol,4.842326,-75.657486,busae
+b18425,Calle 64 cerca de Carrera 20,4.841900,-75.658554,busae
+b18432,Barrio Los Cisnes Avenida de las Américas,4.801827,-75.741569,busae
+b18434,Calle 86 con Vía Pereira Alcalá,4.792695,-75.737162,busae
+b18435,Calle 86 - Perla del Otún,4.788983,-75.732021,busae
+b18436,Calle 86 - Guadacanal,4.788029,-75.729868,busae
+b18437,Calle 86 - Villa del Carmen,4.787748,-75.729061,busae
+b18438,Calle 86 con Carrera 49,4.785271,-75.726212,busae
+b18439,Calle 86 con Carrera 49,4.785153,-75.725883,busae
+b18440,Calle 86 cerca de Carrera 49,4.784859,-75.724997,busae
+b18441,Cañaveral,4.779108,-75.719833,busae
+b18442,Cañaveral,4.775056,-75.720310,busae
+b18443,Cañaveral,4.773876,-75.717987,busae
+b18444,El Acuario,4.768517,-75.718958,busae
+b18445,El Acuario,4.760219,-75.717738,busae
+b18446,Filo Bonito,4.755965,-75.715923,busae
+b18447,La Una,4.750865,-75.713723,busae
+b18448,La Una,4.749463,-75.714872,busae
+b18449,La Una,4.747837,-75.716140,busae
+b18450,Vía Principal Altagracia - Altagracia,4.742654,-75.714766,busae
+b18451,Vía Principal Altagracia - Altagracia,4.741468,-75.714179,busae
+b18452,Vía Principal Altagracia - Altagracia,4.740674,-75.713664,busae
+b18453,Vía Principal Altagracia - Altagracia,4.739699,-75.712750,busae
+b18454,Vía Principal Altagracia - Alma Clara Café,4.736656,-75.713435,busae
+b18455,Vía Principal Altagracia - Café Mirador Altagracia,4.735132,-75.713886,busae
+b18456,Vía Principal Altagracia - Café Mirador Altagracia,4.734424,-75.714331,busae
+b18457,Vía Principal Altagracia - Alma Clara Café,4.736569,-75.713455,busae
+b18458,Vía Principal Altagracia - Parroquia Nuestra Señora del Carmen,4.738180,-75.712455,busae
+b18459,Vía Principal Altagracia - Altagracia,4.739258,-75.712527,busae
+b18460,Vía Principal Altagracia - Altagracia,4.739851,-75.712712,busae
+b18461,Vía Principal Altagracia - Altagracia,4.741388,-75.714046,busae
+b18462,Vía Principal Altagracia - Altagracia,4.742644,-75.714689,busae
+b18463,La Una,4.744273,-75.715655,busae
+b18464,La Una,4.750799,-75.713664,busae
+b18465,El Acuario,4.761098,-75.717871,busae
+b18466,Cañaveral,4.777502,-75.719381,busae
+b18467,Calle 86 cerca de Carrera 49,4.784908,-75.724946,busae
+b18468,Calle 86 - Guadalcanal,4.786757,-75.727723,busae
+b18469,Calle 86 - Perla del Otún,4.789175,-75.732134,busae
+b18470,Calle 86 cerca de Vía Pereira Alcalá,4.791735,-75.736709,busae
+b18471,Calle 85 con Vía Pereira Alcalá,4.793003,-75.737392,busae
+b18472,Calle 85 cerca de Calle 76,4.798508,-75.741481,busae
+b18473,Avenida de las Américas con Calle 75B,4.801164,-75.741866,busae
+b18477,Carrera 25 cerca de Carrera 27,4.800730,-75.743960,busae
+b18478,Carrera 25 con Carrera 26,4.800780,-75.745430,busae
+b18479,Carrera 25 con Calle 82B,4.801610,-75.747430,busae
+b18480,Carrera 25 con Calle 84,4.802220,-75.748610,busae
+b18481,Avenida de las Américas con Calle 86,4.800930,-75.750790,busae
+b18482,Avenida de las Américas con Calle 89,4.800250,-75.754710,busae
+b18483,Avenida de las Américas cerca de Glorieta Condina,4.801630,-75.759020,busae
+b18484,Avenida de las Américas - Comuna Olímpica,4.802730,-75.759560,busae
+b18485,Avenida de las Américas - Universidad Libre,4.805360,-75.760930,busae
+b18486,Avenida de las Américas con Calle 100B,4.807150,-75.763970,busae
+b18487,Barrio San José de las Villas I,4.807800,-75.765710,busae
+b18488,Barrio San José de las Villas I,4.807900,-75.767780,busae
+b18489,Central Mayorista de Alimentos Mercasa,4.806180,-75.766220,busae
+b18490,Avenida de las Américas con Calle 100B,4.806970,-75.763400,busae
+b18491,Avenida de las Américas,4.805630,-75.761580,busae
+b18492,Avenida de las Américas - Comuna Olímpica,4.803500,-75.760080,busae
+b18493,San José de las Villas I,4.799950,-75.759470,busae
+b18494,Avenida de las Américas con Calle 89,4.800040,-75.755420,busae
+b18495,Avenida de las Américas con Calle 89,4.800060,-75.754650,busae
+b18496,Avenida de las Américas con Calle 86,4.800510,-75.751060,busae
+b18497,Avenida de las Américas con Calle 84,4.800850,-75.749680,busae
+b18498,Barrio Corales,4.799410,-75.744230,busae
+b18519,Carrera 29 con Carrera 32A,4.788609,-75.687662,busae
+b18520,Carrera 30 - Agua decorativa,4.791096,-75.689685,busae
+b18521,Cafeteria Biblioteca,4.792666,-75.689618,busae
+b18522,Universidad Tecnológica de Pereira,4.794707,-75.688954,busae
+b18523,Curacavi,4.796001,-75.688714,busae
+b18524,Carrera 27 con Calle 13,4.796817,-75.691307,busae
+b18525,Calle 17 con Carrera 27,4.797311,-75.693704,busae
+b18526,Calle 17 con Carrera 25,4.798321,-75.693405,busae
+b18527,Terminal de transportes de Pereira,4.801803,-75.692977,busae
+b18528,Calle 17 con Calle 16,4.803166,-75.693802,busae
+b18529,Avenida de las Américas con Calle 28B,4.806553,-75.703112,busae
+b18530,Carrera 18 Bis - Balcones Condominio,4.806765,-75.713312,busae
+b18531,Avenida de las Américas - Farmatodo,4.805976,-75.714762,busae
+b18532,Avenida de las Américas cerca de Avenida Paralela Norte,4.806296,-75.717463,busae
+b18533,Avenida de las Américas - Envía,4.807363,-75.721452,busae
+b18534,Avenida de las Américas con Vía de ingreso Universidad Católica,4.807873,-75.726110,busae
+b18535,Avenida de las Américas con Avenida de la Independencia,4.807436,-75.731484,busae
+b18539,Calle 77B con Calle 76,4.798951,-75.742337,busae
+b18541,Calle 85 cerca de Carrera 27,4.797276,-75.740901,busae
+b18542,Calle 85 cerca de Vía Pereira Alcalá,4.793765,-75.738361,busae
+b18543,Vía Pereira Alcalá cerca de Calle 88,4.792199,-75.738509,busae
+b18544,Calle 88 con Vía Pereira Alcalá,4.791714,-75.739322,busae
+b18545,Nuevo Sol,4.792541,-75.741387,busae
+b18546,El Recreo,4.792578,-75.742234,busae
+b18547,El Recreo,4.792417,-75.743311,busae
+b18548,Nuevo Sol,4.792487,-75.741350,busae
+b18549,Calle 88 con Vía Pereira Alcalá,4.791777,-75.739503,busae
+b18550,Calle 88 cerca de Carrera 38,4.790857,-75.738115,busae
+b18551,Tinajas,4.790584,-75.736875,busae
+b18552,Perla del Otún,4.791099,-75.736105,busae
+b18553,Calle 86 con Vía Pereira Alcalá,4.792319,-75.736908,busae
+b18554,Calle 85 con Vía Pereira Alcalá,4.792919,-75.737284,busae
+b18555,Calle 85 cerca de Calle 84,4.795853,-75.739765,busae
+b18556,Calle 85 cerca de Carrera 27,4.797555,-75.740950,busae
+b18557,Calle 85 con Calle 76,4.798621,-75.741706,busae
+b18562,Calle 70 con Carrera 35,4.803951,-75.732546,busae
+b18564,Calle 70 - Altos de Panorama,4.802001,-75.729598,busae
+b18566,Calle 70 cerca de Carrera 38,4.800279,-75.726680,busae
+b18567,Calle 70 - Naranjito,4.798522,-75.724194,busae
+b18568,Calle 70 - La Idalia,4.797180,-75.722597,busae
+b18569,Calle 70 con Carrera 49,4.795883,-75.721168,busae
+b18570,Calle 70 - Mirador de Bella Sardi,4.793550,-75.716676,busae
+b18571,Carrera 37B con Calle 70,4.793242,-75.715100,busae
+b18572,Carrera 37 con Calle 35,4.793118,-75.713495,busae
+b18573,Carrera 37 con Calle 35,4.792779,-75.712870,busae
+b18574,Carrera 37 con Calle 33,4.792122,-75.711609,busae
+b18575,Calle 33 con Carrera 37B,4.791533,-75.711607,busae
+b18576,Carrera 37 con Calle 33,4.792158,-75.711617,busae
+b18577,Miraflores,4.795042,-75.717086,busae
+b18578,Miraflores,4.794275,-75.716910,busae
+b18579,Barrio Mirador de Bella Sardi,4.793847,-75.716792,busae
+b18580,Calle 70 - Pueblito Paisa,4.798059,-75.723464,busae
+b18581,Calle 70 cerca de Carrera 38,4.800609,-75.726925,busae
+b18588,Calle 77B con Glorieta Corales,4.799320,-75.742686,busae
+b18589,Calle 85 cerca de Avenida de la Independencia,4.798409,-75.741464,busae
+b18590,Calle 85 cerca de Calle 84,4.795859,-75.739839,busae
+b18591,Calle 85 cerca de Vía Pereira Alcalá,4.793559,-75.738100,busae
+b18592,Vía Pereira Alcalá cerca de Calle 88,4.792071,-75.738606,busae
+b18593,Vía Pereira Alcalá cerca de Calle 88,4.790573,-75.739508,busae
+b18594,Vía Pereira Alcalá - Nuevo Sol,4.789077,-75.740933,busae
+b18595,Vía Pereira Alcalá - Nuevo Sol,4.785585,-75.745467,busae
+b18596,Vía Pereira Alcalá - Nuevo Sol,4.784212,-75.748445,busae
+b18597,Vía Pereira Alcalá - Nueva Siria,4.781778,-75.751815,busae
+b18598,Vía Pereira Alcalá - Nueva Siria,4.777063,-75.754929,busae
+b18599,Vía Pereira Alcalá - Morelia,4.775261,-75.756692,busae
+b18600,Vía Pereira Alcalá - Morelia,4.774436,-75.757761,busae
+b18601,Vía Pereira Alcalá - Morelia Subestacion,4.773331,-75.758537,busae
+b18602,Vía Pereira Alcalá - Fonda la gran esquina,4.773257,-75.759289,busae
+b18603,Vía Pereira Alcalá - Nueva Siria,4.781252,-75.752278,busae
+b18604,Vía Pereira Alcalá con Variante Condina,4.787976,-75.743180,busae
+b18605,Vía Pereira Alcalá cerca de Calle 88,4.790486,-75.739477,busae
+b18607,Calle 85 cerca de Calle 84,4.795687,-75.739605,busae
+b18612,Carrera 26 con Calle 66 Bis,4.805838,-75.736604,busae
+b18613,Calle 66 Bis con Carrera 26,4.806864,-75.735261,busae
+b18614,Calle 66 Bis cerca de Carrera 26,4.806528,-75.734947,busae
+b18615,Transversal 66 con Carrera 33,4.804721,-75.733224,busae
+b18616,Calle 67 con Carrera 35A,4.804315,-75.732043,busae
+b18617,Calle 70 cerca de Calle 67,4.803277,-75.730907,busae
+b18618,Calle 70 - Portal de Las Mercedes,4.802734,-75.730488,busae
+b18619,Calle 70 - Altos de Panorama,4.801947,-75.729475,busae
+b18620,Calle 70 con Carrera 38,4.801248,-75.728300,busae
+b18621,Carrera 38 cerca de Calle 70,4.801960,-75.727273,busae
+b18622,Consota,4.800942,-75.725093,busae
+b18623,Consota,4.800335,-75.723511,busae
+b18624,Consota,4.798720,-75.721440,busae
+b18626,Calle 70 con Carrera 49,4.795993,-75.721246,busae
+b18627,Calle 70 - La Idalia,4.797203,-75.722515,busae
+b18629,Calle 70 - Naranjito,4.798523,-75.724080,busae
+b18630,Calle 70 - Quintas de Panorama II,4.799700,-75.725683,busae
+b18631,Calle 70 cerca de Carrera 38,4.800702,-75.727082,busae
+b18632,Calle 70 con Carrera 38,4.801232,-75.728156,busae
+b18633,Calle 70 cerca de Carrera 38,4.801804,-75.728996,busae
+b18634,Calle 70 - Portal de Las Mercedes,4.802846,-75.730484,busae
+b18635,Calle 70 con Calle 67,4.803686,-75.731122,busae
+b18636,Calle 67 con Carrera 35,4.804483,-75.732349,busae
+b18637,Calle 67 con Carrera 34,4.804688,-75.733005,busae
+b18638,Calle 66 Bis con Carrera 26,4.806784,-75.735117,busae
+b18639,Carrera 26 con Calle 68,4.806208,-75.736293,busae
+b18640,Carrera 26 con Calle 69,4.805643,-75.736868,busae
+b18644,Avenida de la Independencia con Carrera 26,4.799105,-75.740999,busae
+b18645,Calle 82 con Avenida de la Independencia,4.798492,-75.739077,busae
+b18646,Calle 82 con Carrera 28D,4.798065,-75.738372,busae
+b18647,Calle 82 cerca de Carrera 33 Bis,4.796894,-75.737157,busae
+b18648,Carrera 34 con Calle 82,4.795692,-75.736850,busae
+b18649,Ciudadela Comfamiliar II,4.794535,-75.736819,busae
+b18650,Calle 82 con Carrera 36,4.794327,-75.736069,busae
+b18651,Calle 82 con Carrera 37,4.793435,-75.735581,busae
+b18652,Calle 82 cerca de Carrera 39,4.792790,-75.733862,busae
+b18653,El Cardal,4.791837,-75.733468,busae
+b18654,Perla del Otún,4.790068,-75.732382,busae
+b18656,Urbanizacion Fortal de Arborea,4.787720,-75.731905,busae
+b18657,Urbanizacion Santa Clara,4.786750,-75.731080,busae
+b18662,Calle 86 - Cedro Negro,4.789961,-75.732781,busae
+b18663,Carrera 39 con Calle 86,4.790602,-75.734571,busae
+b18664,Carrera 39 cerca de Calle 82,4.791792,-75.733727,busae
+b18665,Calle 82 con Carrera 36,4.794255,-75.735977,busae
+b18666,Calle 82 con Carrera 35B,4.794905,-75.736213,busae
+b18667,Calle 82 con Carrera 34B,4.795602,-75.736542,busae
+b18668,Calle 82 cerca de Carrera 33 Bis,4.796795,-75.736952,busae
+b18669,Calle 82 con Carrera 28D,4.798508,-75.738800,busae
+b18670,Avenida de la Independencia con Calle 75B,4.799987,-75.738257,busae
+b18674,Calle 77B con Calle 76,4.799187,-75.742504,busae
+b18675,Calle 85 cerca de Calle 77 Bis,4.797952,-75.741156,busae
+b18676,Ara,4.795630,-75.739825,busae
+b18677,Altavista apartamentos,4.795115,-75.740476,busae
+b18678,Calle 80 - Manzana 6,4.795234,-75.741489,busae
+b18679,Altavista,4.795759,-75.742028,busae
+b18680,Barrio Corales,4.795751,-75.743339,busae
+b18681,Carrera 32 cerca de Calle 82B,4.794928,-75.743557,busae
+b18682,Palo de Agua,4.794098,-75.747273,busae
+b18683,Batará,4.793866,-75.746326,busae
+b18684,Nuevo Sol,4.794256,-75.745103,busae
+b18685,Restaurante Anyeluna,4.793880,-75.743542,busae
+b18686,Homeros Comidas Rápidas,4.794409,-75.742936,busae
+b18687,Barrio Corales,4.794959,-75.741479,busae
+b18688,Altavista apartamentos,4.794948,-75.740521,busae
+b18689,Ara,4.795586,-75.739704,busae
+b18690,Calle 85 cerca de Carrera 27,4.797185,-75.740769,busae
+b18691,Calle 85 con Calle 77 Bis,4.798008,-75.741110,busae
+b18695,Avenida de la Independencia con Calle 73,4.801943,-75.737490,busae
+b18698,Avenida de la Independencia con Calle 66 Bis,4.805146,-75.736160,busae
+b18699,Calle 66a con Carrera 36,4.805518,-75.731141,busae
+b18700,Calle 66 cerca de Carrera 36,4.805701,-75.729773,busae
+b18701,Calle 66 - Consota,4.805315,-75.728437,busae
+b18702,La Divisa,4.804492,-75.727479,busae
+b18703,Consota,4.803328,-75.726146,busae
+b18704,Villa Consota,4.802425,-75.725167,busae
+b18705,Carrera 28B - Consota,4.801823,-75.723849,busae
+b18706,Carrera 28B - Iglesia Sinaí,4.801618,-75.721406,busae
+b18707,Carrera 28B - Cancha Dorado,4.801787,-75.720283,busae
+b18708,Carrera 28B cerca de Avenida Paralela Norte,4.801344,-75.718332,busae
+b18709,Carrera 28B - Consota,4.801146,-75.716503,busae
+b18710,Carrera 28B - Consota,4.801051,-75.716113,busae
+b18711,Carrera 28B cerca de Avenida Paralela Norte,4.801421,-75.718360,busae
+b18712,Carrera 28B cerca de Avenida Paralela Norte,4.801698,-75.719602,busae
+b18713,Carrera 28B - Cancha Dorado,4.801859,-75.720298,busae
+b18714,Las Pirámides,4.802635,-75.721964,busae
+b18715,Sede SENA,4.802882,-75.723362,busae
+b18716,Villa Andrea,4.801883,-75.722337,busae
+b18718,Normandia,4.802280,-75.724873,busae
+b18719,Consota,4.803362,-75.726095,busae
+b18720,La Divisa,4.804524,-75.727413,busae
+b18723,Calle 66 cerca de Carrera 36,4.805764,-75.729796,busae
+b18724,Calle 66 con Calle 66a,4.805471,-75.730775,busae
+b18725,Avenida de la Independencia con Calle 67 Bis,4.805646,-75.735306,busae
+b18728,Calle 79 con Calle 78,4.799003,-75.737408,busae
+b18729,Calle 79 con Calle 78B,4.798709,-75.736885,busae
+b18730,Calle 80 con Carrera 34,4.797266,-75.735613,busae
+b18731,Calle 80 con Carrera 36,4.796792,-75.734952,busae
+b18733,Calle 80 cerca de Carrera 39,4.794480,-75.733280,busae
+b18734,Calle 80 con Carrera 39A,4.793698,-75.732141,busae
+b18735,Villa Del Sur,4.793004,-75.731430,busae
+b18736,Villa Del Sur,4.792492,-75.731414,busae
+b18737,Calle 80 con Carrera 39B,4.793665,-75.731970,busae
+b18738,Calle 80 cerca de Carrera 39,4.794344,-75.732955,busae
+b18739,Calle 80 cerca de Carrera 37,4.795787,-75.733972,busae
+b18740,Calle 80 con Carrera 36,4.796662,-75.734722,busae
+b18741,Calle 80 con Carrera 35A,4.797192,-75.735375,busae
+b18742,Calle 79 con Carrera 32A,4.798583,-75.736558,busae
+b18743,Carrera 27D con Calle 74B,4.800064,-75.738672,busae
+b18744,Calle 73B con Carrera 27,4.800949,-75.738893,busae
+b18745,Carrera 26A con Calle 73C,4.801690,-75.740120,busae
+b18746,Carrera 26A con Calle 75A,4.800880,-75.740881,busae
+b18747,Carrera 25C con Calle 76A,4.799732,-75.741444,busae
+b18748,Avenida de las Américas con Calle 75B,4.801083,-75.741948,busae
+b18762,Colores de la Villa,4.802979,-75.754190,busae
+b18763,Alegrias de la Villa,4.803089,-75.752298,busae
+b18764,Panadería Don Buñuelo - Estadio,4.805439,-75.750865,busae
+b18765,Carrera 17 cerca de Calle 83A,4.806144,-75.749028,busae
+b18766,Droguería Mediplus Carrera 17 Calle 38a,4.806348,-75.748553,busae
+b18767,Carrera 19 cerca de Calle 83,4.804205,-75.747439,busae
+b18768,Carrera 25 con Calle 83,4.801527,-75.747474,busae
+b18769,Carrera 25 con Carrera 26,4.800718,-75.745063,busae
+b18774,Calle 70 con Carrera 31,4.803217,-75.735208,busae
+b18775,Sauces V,4.803051,-75.733440,busae
+b18776,Sauces II,4.802025,-75.733359,busae
+b18777,Guadalupe,4.801195,-75.732295,busae
+b18778,Villa Elisa,4.800201,-75.731103,busae
+b18779,La Acuarela,4.799405,-75.729287,busae
+b18780,Perla del Otún,4.798157,-75.727865,busae
+b18781,Perla del Otún,4.797392,-75.726645,busae
+b18782,Terranova,4.798657,-75.727504,busae
+b18783,Perla del Otún,4.799156,-75.727927,busae
+b18784,Villa Del Bosque,4.799558,-75.729823,busae
+b18785,Villa Elisa,4.800324,-75.731125,busae
+b18786,Guadalupe,4.801093,-75.732028,busae
+b18787,Sauces II,4.801987,-75.733220,busae
+b18788,Sauces V,4.803047,-75.733369,busae
+b18789,Calle 70 cerca de Carrera 31,4.803390,-75.735111,busae
+b18790,Calle 70 con Carrera 31,4.803126,-75.736102,busae
+b18797,CAI Barrio El Acuario,4.800402,-75.735514,busae
+b18800,Institución Educativa Byron Gaviria,4.796811,-75.732702,busae
+b18801,Iglesia 2500 Lotes,4.795315,-75.730574,busae
+b18802,Manzana 10 Barrio 2500 Lotes,4.793888,-75.728910,busae
+b18803,Entreverde Conjunto Residencial,4.791020,-75.726366,busae
+b18804,Manzana 60 Barrio Hacienda Cuba,4.790312,-75.724343,busae
+b18805,Entrada Villa del Carmen,4.789930,-75.723836,busae
+b18807,Paradero Barrio Villa del Carmen,4.786817,-75.722617,busae
+b18810,Entrada Barrio Villa del Carmen,4.789930,-75.723754,busae
+b18811,Manzana 60 Barrio Hacienda Cuba,4.790349,-75.724204,busae
+b18812,Barrio Bosques de Cuba 1,4.791406,-75.726488,busae
+b18813,Apostar Barrio Villa María,4.793782,-75.728410,busae
+b18814,Barrio Carlos Benavides,4.794758,-75.727870,busae
+b18816,Iglesia 2500 Lotes,4.795370,-75.730234,busae
+b18817,Apostar 2500 Lotes,4.796233,-75.731772,busae
+b18818,Avenida los 2500 con Carrera 36F,4.797355,-75.733124,busae
+b18820,Apostar Barrio El Acuario,4.799718,-75.734670,busae
+b18822,Kiosko Las Garzas,4.803106,-75.736258,busae
+b18825,Avenida de las Américas con Calle 75B,4.801427,-75.741872,busae
+b18826,Avenida de las Américas cerca de Glorieta Corales,4.799567,-75.743670,busae
+b18827,Avenida de las Américas cerca de Calle 83,4.800229,-75.747314,busae
+b18828,Avenida de las Américas con Calle 84,4.801049,-75.749395,busae
+b18829,Avenida de las Américas con Calle 86,4.800745,-75.750897,busae
+b18830,Avenida de las Américas con Calle 89,4.800196,-75.754888,busae
+b18831,Variante Condina con Glorieta Condina,4.799836,-75.758336,busae
+b18832,Variante Condina cerca de Calle 89,4.796421,-75.753570,busae
+b18833,El Retiro,4.793648,-75.748616,busae
+b18834,Nuevo Sol,4.792821,-75.750526,busae
+b18835,Entre Ríos,4.792801,-75.752487,busae
+b18836,Nuevo Sol,4.792828,-75.754441,busae
+b18837,Torres de Alejandría,4.792633,-75.751085,busae
+b18838,El Retiro,4.793098,-75.749392,busae
+b18839,Variante Condina - Nuevo Sol,4.791402,-75.746035,busae
+b18840,Colegio Salamanca,4.791043,-75.746668,busae
+b18841,Ciudadela Salamanca,4.791178,-75.747418,busae
+b18842,Vía Pereira Alcalá con Variante Condina,4.788131,-75.742859,busae
+b18843,Vía Pereira Alcalá - Nuevo Sol,4.789126,-75.740769,busae
+b18844,Vía Pereira Alcalá cerca de Calle 88,4.790733,-75.739362,busae
+b18846,Calle 85 cerca de Calle 84,4.795011,-75.739021,busae
+b18853,D1,4.799213,-75.742682,busae
+b18854,Carrera 29 con Calle 76,4.798382,-75.743395,busae
+b18855,Calle 76 cerca de Carrera 32,4.796961,-75.743710,busae
+b18856,Calle 76 con Carrera 33,4.795888,-75.744473,busae
+b18857,Carrera 33 con Calle 80,4.795180,-75.745579,busae
+b18858,Calle 82 con Carrera 33,4.795483,-75.747014,busae
+b18859,Barrio Corales,4.796396,-75.746753,busae
+b18860,Carrera 32 con Calle 82,4.796690,-75.747498,busae
+b18861,Barrio Corales,4.797653,-75.748207,busae
+b18862,Barrio Corales,4.797594,-75.748995,busae
+b18863,Carrera 32 cerca de Carrera 33,4.796948,-75.748689,busae
+b18864,Carrera 32 con Calle 82,4.796682,-75.747616,busae
+b18865,Calle 82 con Carrera 33,4.795598,-75.747300,busae
+b18866,Carrera 33 con Calle 81,4.795242,-75.746310,busae
+b18867,Calle 76 cerca de Carrera 32,4.796935,-75.743661,busae
+b18868,Calle 76 con Carrera 29,4.797807,-75.743070,busae
+b18870,Avenida de la Independencia con Calle 75,4.800550,-75.738046,busae
+b18873,Carrera 24B con Calle 73,4.803391,-75.741169,busae
+b18874,Carrera 24 con Calle 73,4.803963,-75.741609,busae
+b18875,Calle 73 con Carrera 23 Bis,4.804627,-75.741394,busae
+b18876,Carrera 23 Bis con Calle 74,4.804061,-75.742349,busae
+b18877,Calle 75 con Carrera 23 Bis,4.803113,-75.743893,busae
+b18878,Carrera 22 cerca de Calle 74,4.804368,-75.743922,busae
+b18879,Carrera 22 con Calle 73 Bis,4.805397,-75.742819,busae
+b18880,Carrera 23 con Calle 73 Bis,4.804885,-75.741891,busae
+b18881,Carrera 21 con Calle 73,4.806891,-75.742190,busae
+b18882,Calle 72 con Carrera 22,4.806301,-75.740984,busae
+b18883,Calle 72 con Carrera 24,4.805156,-75.740301,busae
+b18884,Calle 72 con Carrera 24 Bis,4.804595,-75.739881,busae
+b18885,Calle 72 con Carrera 27,4.803165,-75.738577,busae
+b18891,Maracay,4.808035,-75.841260,busae
+b18892,Entrada 2A Indaco,4.810398,-75.840693,busae
+b18894,Bodegas Ara,4.812967,-75.840363,busae
+b18896,Hyundai,4.818032,-75.840433,busae
+b18897,Bomba Biomax Pereira - La Virginia,4.821483,-75.841084,busae
+b18898,Entrada 8 Jaibana,4.824332,-75.841742,busae
+b18900,Alto de las Aves,4.838325,-75.856898,busae
+b18901,El Saman,4.863418,-75.868320,busae
+b18902,Bodega Hato Viejo,4.869588,-75.869518,busae
+b18903,Frente a entrada Caimalito,4.879150,-75.870457,busae
+b18904,Entrada Zona Franca,4.881357,-75.870180,busae
+b18905,Entrada La Virginia,4.889470,-75.871023,busae
+b18906,Entrada media La Virginia,4.889794,-75.874308,busae
+b18907,Calle 5 Carrera 10,4.892868,-75.880630,busae
+b18908,Frente a la Alcaldía,4.893460,-75.882607,busae
+b18910,Carrera 8 con Carrera 9,4.896939,-75.881692,busae
+b18911,Funeraria,4.897332,-75.882915,busae
+b18912,Pio pez Avenida Principal,4.897852,-75.884655,busae
+b18914,Blanquitas,4.898860,-75.881802,busae
+b18915,Escuela General Santander,4.899843,-75.881098,busae
+b18916,Asadero Santy Hospital,4.900775,-75.881028,busae
+b18917,Escuela bienestar familiar,4.901615,-75.880848,busae
+b18918,Calle 15 Los Paisanitos,4.901517,-75.879627,busae
+b18919,Calle 15 Carrera 12,4.901530,-75.878721,busae
+b18922,Colegio Alfonso López inicio ruta,4.901900,-75.883330,busae
+b18924,Casa de la Cultura,4.901687,-75.881705,busae
+b18925,Escuela General Santander subida Pereira,4.900209,-75.881091,busae
+b18926,Las Blanquitas,4.898854,-75.881724,busae
+b18927,Calle 12 Carrera 6,4.899022,-75.883859,busae
+b18928,Calle 12 con Carrera 5,4.899085,-75.884525,busae
+b18929,Droguería La mejor,4.897275,-75.884810,busae
+b18931,Droguería Rey Salud,4.895598,-75.881878,busae
+b18932,Calle las Materas,4.893242,-75.881823,busae
+b18934,Vivero Libertadores - Institución Educativa Pedro Pablo,4.889257,-75.871307,busae
+b18935,Zona Franca,4.882637,-75.870045,busae
+b18936,Caimalito,4.879333,-75.870403,busae
+b18937,Cerritos Piñas 1,4.801722,-75.840156,busae
+b18939,Barrio Los Cisnes Avenida de las Américas,4.801863,-75.741415,busae
+b18943,Entrada los naranjos,4.839379,-75.666797,busae
+b18944,Parque los naranjos,4.840443,-75.667762,busae
+b18946,Montallantas Calle 50 Carrera 10a,4.842422,-75.669503,busae
+b18948,Entrada villa del campo,4.845038,-75.669808,busae
+b18949,Villa del campo,4.845610,-75.668545,busae
+b18950,Entrada Bombay,4.846268,-75.667373,busae
+b18951,Iglesia pentecostal-Bombay,4.845394,-75.666612,busae
+b18952,Bombay 3,4.845832,-75.664633,busae
+b18953,Institución Educativa Los Andes,4.846777,-75.664218,busae
+b18954,Conjunto cerrado Maple,4.848493,-75.664997,busae
+b18955,Club Tercera Edad,4.850479,-75.663862,busae
+b18956,Agua Azul,4.850915,-75.661020,busae
+b18957,Apartamentos Milleniun,4.849700,-75.661412,busae
+b18958,Carbonero,4.848393,-75.660878,busae
+b18959,Productos la Niña,4.847190,-75.660129,busae
+b18960,Cristo Rey,4.845447,-75.661532,busae
+b18962,Avenida Simón Bolívar Calle 56,4.840613,-75.664877,busae
+b18967,Crucero - Hotel,4.837223,-75.668557,busae
+b18969,Mataburro,4.841573,-75.663833,busae
+b18970,Santa Teresita,4.842595,-75.663073,busae
+b18971,Avenida Simón Bolívar con Calle 65,4.844370,-75.662043,busae
+b18974,Cementerio Planes de la Paz,4.855398,-75.655837,busae
+b18975,Chatarrería Calle 74,4.857038,-75.659105,busae
+b18976,Barrio Bosques Etapa 1,4.857690,-75.661108,busae
+b18977,Boca Canoa,4.861603,-75.661893,busae
+b18978,Apostar 72,4.860066,-75.661300,busae
+b18979,Barrio Bosques Etapa 2,4.858962,-75.661203,busae
+b18982,Apostar Barrio La Romelia Calle 80,4.856822,-75.655627,busae
+b19009,Salida barrio Buenos Aires,4.839455,-75.671690,busae
+b19010,Parqueadero el Puente,4.839840,-75.673105,busae
+b19013,Droguería Pachito,4.842612,-75.672535,busae
+b19014,Arauca,4.843795,-75.671619,busae
+b19015,Al frente de Tacuará,4.845977,-75.670130,busae
+b19016,Barrio La Alameda,4.848938,-75.666697,busae
+b19019,Autopista del Café - La Romelia,4.858528,-75.653268,busae
+b19020,Autopista del Café con Calle 81,4.857384,-75.654893,busae
+b19021,Busscar,4.856955,-75.655807,busae
+b19022,Puerto Azul,4.857832,-75.656545,busae
+b19023,Galaxia,4.857723,-75.658030,busae
+b19025,Bosques 3,4.856588,-75.659882,busae
+b19026,Bosques 3 la capilla,4.856072,-75.660718,busae
+b19028,Transversal 10 con Calle 70,4.854957,-75.662730,busae
+b19029,Calle 70 cerca de Transversal 10,4.854165,-75.662513,busae
+b19030,Tejares de la Loma,4.852922,-75.661897,busae
+b19032,Estadio,4.850688,-75.663720,busae
+b19033,Bomba Texaco,4.848787,-75.667480,busae
+b19034,Conjunto Tacuara,4.846503,-75.669882,busae
+b19035,Paradero Arauca,4.844177,-75.671537,busae
+b19037,Panadería Espiga de Oro,4.841620,-75.673393,busae
+b19039,Mercataller,4.839198,-75.675277,busae
+b19040,Entrada barrio Guadalupe,4.837658,-75.675393,busae
+b19041,Parque Guadalupe,4.837182,-75.674168,busae
+b19043,Panadería Trigales,4.834665,-75.672776,busae
+b19049,Entrada Barrio San Diego,4.840551,-75.664708,busae
+b19051,Escuela San Diego,4.838793,-75.663348,busae
+b19052,Entrada Barrio Panorama Country,4.837313,-75.662116,busae
+b19053,Iglesia Barrio San Diego,4.836192,-75.661895,busae
+b19054,Puerto Nuevo,4.837002,-75.660850,busae
+b19055,Cancha El Ensueño,4.837265,-75.659917,busae
+b19056,Reversadero el Ensueño,4.837084,-75.658348,busae
+b19057,Cancha el Ensueño,4.837218,-75.659776,busae
+b19058,Urbanización Puerto Nuevo,4.837108,-75.660803,busae
+b19060,Entrada Country,4.837366,-75.662072,busae
+b19061,Institución Educativa San Diego,4.838690,-75.663179,busae
+b19062,Calle 56 Carrera 17 barrio San Diego,4.839791,-75.664065,busae
+b19064,Entrada Barrio Guadualito,4.840446,-75.663866,busae
+b19065,Barrio Cerro Azul,4.840442,-75.662423,busae
+b19066,Reversadero Cerro Azul,4.841646,-75.660766,busae
+b19070,Apostar Santa Teresita,4.842172,-75.663542,busae
+b19073,Ferrecentro,4.839775,-75.665883,busae
+b19083,Motel Las Orquídeas,4.849533,-75.659155,busae
+b19085,San Isidro,4.859123,-75.651910,busae
+b19086,Eco Hotel,4.857077,-75.646753,busae
+b19087,Autopista del Café - Renacimiento,4.854149,-75.647834,busae
+b19088,Autopista del Café - Renacimiento,4.853743,-75.645128,busae
+b19089,Autopista del Café - Boqueron,4.852842,-75.640088,busae
+b19090,Tambo,4.854570,-75.636702,busae
+b19091,Mirador de Pedro,4.858393,-75.638660,busae
+b19093,Entrada Vereda Agua Azul,4.860935,-75.641142,busae
+b19094,Restaurante Rio Bamba,4.860545,-75.645238,busae
+b19095,Autopista del Café,4.861287,-75.646260,busae
+b19096,Finca la Esperanza,4.859847,-75.648107,busae
+b19097,San Cayetano,4.858337,-75.649887,busae
+b19098,Parada St. Rosa - Pereira,4.858420,-75.651112,busae
+b19101,Servilujo,4.855523,-75.655933,busae
+b19102,Fiscalía,4.851223,-75.658312,busae
+b19104,Oropan,4.847810,-75.660042,busae
+b19105,Institución Educativa Cristo Rey,4.845552,-75.661445,busae
+b19114,Carrera 21 Calle 43 y 44 Panadería El Biscocho,4.834918,-75.665983,busae
+b19115,Parque Barro Blanco Calle 48,4.836068,-75.664210,busae
+b19116,Calle 48 Carrera 22 Ara,4.835650,-75.663050,busae
+b19118,Entrada Barrio Primavera Azul,4.835577,-75.661301,busae
+b19119,Manzana 4 Barrio Primavera Azul,4.834763,-75.660248,busae
+b19120,Parqueaderos Barrio Primavera Azul,4.833970,-75.660456,busae
+b19121,Manzana 15 Barrio primavera Azul,4.833452,-75.659737,busae
+b19122,Manzana 28 Barrio Primavera Azul,4.833382,-75.658552,busae
+b19123,Manzana 32 Barrio Primavera Azul,4.833623,-75.657632,busae
+b19124,Manzana 40 Barrio Primavera Azul,4.834065,-75.657627,busae
+b19125,Manzana 38 Barrio Primavera Azul,4.833775,-75.658095,busae
+b19126,Manzana 24 cancha Barrio Primavera Azul,4.834160,-75.659567,busae
+b19128,Salida Barrio Primavera Azul,4.835457,-75.661105,busae
+b19129,Iglesia Barrio San Diego,4.836060,-75.662011,busae
+b19130,Institución Educativa Nueva Granada Calle 52,4.836992,-75.662965,busae
+b19131,Apostar Calle 52 Carrera 20,4.837747,-75.663900,busae
+b19132,Parque El Martillo Carrera 20,4.837502,-75.664455,busae
+b19133,Maglosa Carrera 20 Conjunto Residencial,4.836844,-75.665310,busae
+b19137,Entrada Barrio Buenos Aires,4.837552,-75.670010,busae
+b19138,Institución Educativa María Auxiliadora,4.838528,-75.670853,busae
+b19140,Carrera 10B con Calle 42,4.839783,-75.672455,busae
+b19144,Fruver Playa Rica,4.841441,-75.673403,busae
+b19150,Iglesia Pentecostal,4.846866,-75.666500,busae
+b19151,Iglesia Ministerial,4.848583,-75.666908,busae
+b19156,Apostar Los Reyes,4.841959,-75.673816,busae
+b19157,Los Reyes,4.842449,-75.674656,busae
+b19158,Panadería San Félix,4.840600,-75.674402,busae
+b19160,Agencia de Maderas,4.840130,-75.674094,busae
+b19161,Parqueadero el Puente,4.839882,-75.673402,busae
+b19162,Apostar Buenos Aires,4.838783,-75.671898,busae
+b19163,Tienda la 14,4.838328,-75.670037,busae
+b19164,Hotel Estambul,4.837613,-75.668525,busae
+b19169,"Aeropuerto, frente a Centro Comercial Unicentro",4.809971,-75.741214,busae
+b19171,Motel la Terraza,4.809925,-75.750903,busae
+b19172,Homeris,4.811320,-75.754783,busae
+b19174,Postobón Belmonte,4.812305,-75.760183,busae
+b19175,Kanata Edif,4.810120,-75.761629,busae
+b19176,San Felipe Conjunto Residencial,4.808972,-75.762495,busae
+b19177,El Palmar Conjunto Residencial,4.809625,-75.763310,busae
+b19178,Reversadero 1 Belmonte,4.810482,-75.762707,busae
+b19179,Las Españolas Restaurante,4.809356,-75.763440,busae
+b19180,Carrera 17B con Calle 100,4.808827,-75.762115,busae
+b19181,Universidad Libre Paradero,4.807787,-75.761478,busae
+b19183,Villas de la Madrid Conjunto Residencial,4.808152,-75.758742,busae
+b19184,El Campin I-II Conjunto Residencial,4.808105,-75.757547,busae
+b19185,D1 Belmonte,4.808648,-75.757227,busae
+b19186,Reversadero 2 Belmonte,4.809037,-75.756895,busae
+b19187,Campin III,4.808671,-75.757200,busae
+b19189,Toluca Conjunto Residencial,4.808008,-75.758360,busae
+b19190,Calimeños,4.808993,-75.759533,busae
+b19191,Parque Belmonte,4.810007,-75.759475,busae
+b19192,Fin Parque Belmonte,4.810307,-75.760244,busae
+b19193,Movitierra,4.811584,-75.759191,busae
+b19194,Entrada Barrio Belmonte,4.812444,-75.759020,busae
+b19197,Kia Univilla,4.810508,-75.752730,busae
+b19199,Cancha Gamma,4.808722,-75.747057,busae
+b19200,Rincón de Unicentro Conjunto Residencial,4.809097,-75.744558,busae
+b19204,Centro Comercial Único,4.829502,-75.678509,busae
+b19206,Pradera Verde,4.827594,-75.671047,busae
+b19207,Droguería Farmacenter Diagonal 25,4.827112,-75.672120,busae
+b19208,Reservas del lago,4.826953,-75.673251,busae
+b19209,Rotonda Lago La Pradera,4.827158,-75.673920,busae
+b19210,Colmenares,4.828169,-75.674266,busae
+b19211,Panadería Don Pan,4.829007,-75.674171,busae
+b19212,Supermercado la gran esquina,4.828676,-75.673156,busae
+b19213,Droguería La Rebaja Milán,4.828700,-75.673948,busae
+b19214,Parqueadero del Centro Comercial Unico,4.829248,-75.677362,busae
+b19215,Reservas de Milán,4.828938,-75.675166,busae
+b19220,Torres Ambar,4.827996,-75.669701,busae
+b19223,"Aeropuerto, frente a Conjunto Residencial Cañaveral",4.811583,-75.738268,busae
+b19227,CAI Belmonte,4.811562,-75.755743,busae
+b19228,Frente a entrada Barrio Belmonte,4.812327,-75.758007,busae
+b19229,Foton,4.813702,-75.764908,busae
+b19231,Centro Comercial Portal de Cerritos,4.812277,-75.773205,busae
+b19232,Frente entrada tigre,4.813100,-75.782207,busae
+b19233,Planta Terpel,4.813868,-75.784248,busae
+b19234,Entrada 1 Col. La Salle,4.814065,-75.788520,busae
+b19235,Entrada 2 Casa Santamaria,4.814070,-75.790700,busae
+b19236,Entrada 3 Los Lagos,4.813882,-75.793657,busae
+b19237,Entrada Galicia,4.811467,-75.796064,busae
+b19238,Ara Galicia,4.811558,-75.796825,busae
+b19239,Galicia Alta,4.811503,-75.798980,busae
+b19240,Súper Inter Vía Parque Consotá,4.810643,-75.800323,busae
+b19241,Distribelleza,4.810045,-75.801310,busae
+b19242,Montemadero Conjunto Residencial,4.809258,-75.802667,busae
+b19243,Casas del Campo Conjunto Residencial,4.808583,-75.803728,busae
+b19244,Salida Conjunto Residencial Casas del Campo,4.808048,-75.804670,busae
+b19245,Centro Comercial Portal Plaza Vía Parque Consotá,4.806181,-75.805398,busae
+b19246,Galicia del Parque Conjunto Residencial,4.802992,-75.806055,busae
+b19247,Parque Consotá,4.799082,-75.805847,busae
+b19248,Galicia del parque,4.802775,-75.806083,busae
+b19249,Portería Galicia del Parque,4.803547,-75.804030,busae
+b19250,Rio Verde Conjunto Residencial,4.802116,-75.801097,busae
+b19251,Sol De Galicia Portería,4.803340,-75.798903,busae
+b19252,Portería Nobori,4.804318,-75.799063,busae
+b19253,Galicia Verde Portería,4.805180,-75.797812,busae
+b19254,Cerritos Reservado Conjunto Residencial,4.806521,-75.798240,busae
+b19255,Cerritos Campestre,4.811370,-75.797250,busae
+b19257,Salida Galicia,4.811626,-75.795882,busae
+b19258,Uniminuto,4.811074,-75.791213,busae
+b19259,Muebles DJ,4.811603,-75.789297,busae
+b19260,Monte Serrano,4.811428,-75.787495,busae
+b19261,Tangara Conjunto Residencial,4.812030,-75.785947,busae
+b19263,Ruiz Autos,4.812047,-75.777082,busae
+b19265,Restaurante Entre Vagones Avenida 30 de agosto,4.810675,-75.770153,busae
+b19266,Entrada 17 Liceo Ingles,4.811395,-75.768863,busae
+b19267,Colanta Avenida 30 de agosto,4.813743,-75.764121,busae
+b19268,Casaval,4.813683,-75.762608,busae
+b19271,Media Commerce,4.812020,-75.757298,busae
+b19274,Almacafé,4.809180,-75.749950,busae
+b19285,D1 Univilla,4.810628,-75.752693,busae
+b19288,La Rioja,4.813929,-75.764010,busae
+b19289,Bahía Autopartes Avenida 30 de agosto,4.811383,-75.769148,busae
+b19293,Entrada 4 Las Cascadas,4.813562,-75.795893,busae
+b19294,Frente a Cerritos Mall,4.813777,-75.800905,busae
+b19295,Entrada Pavas,4.814285,-75.804208,busae
+b19296,Frente Bomba Santa Bárbara,4.809312,-75.811853,busae
+b19297,Farmatodo Avenida Pereira - Cartago,4.807971,-75.814244,busae
+b19298,Cerritos del Mar,4.806660,-75.817730,busae
+b19299,Entrada 7 Exco,4.806718,-75.819725,busae
+b19300,Suzuki,4.806140,-75.822002,busae
+b19301,Entrada 8 Cafelia,4.804022,-75.824792,busae
+b19302,Bomba Primax Cerritos,4.802883,-75.827728,busae
+b19303,Castilla Plaza,4.803343,-75.831927,busae
+b19306,Plaza de Ferias,4.806273,-75.842018,busae
+b19307,Salida Plaza de Ferias,4.808411,-75.841136,busae
+b19308,Báscula Pereira - La Virginia,4.815770,-75.840339,busae
+b19311,Reversadero Pereira - la Virginia,4.826675,-75.842890,busae
+b19312,Magnetron Pereira - la Virginia,4.825478,-75.842180,busae
+b19313,Condominio el Diamante,4.819423,-75.840658,busae
+b19315,Portería Maracay,4.809292,-75.841427,busae
+b19316,Plaza de Toros Cerritos,4.805848,-75.842380,busae
+b19317,CEDI Exito,4.803076,-75.842587,busae
+b19319,Bahía Intersección Cerritos,4.801154,-75.842227,busae
+b19320,Liceo Campestre,4.797701,-75.846822,busae
+b19321,Entrada 11 Pereira - Cartago,4.796913,-75.848147,busae
+b19322,Club Campestre,4.797232,-75.850882,busae
+b19323,Entrada 12 San Isidro,4.795887,-75.855175,busae
+b19324,Peaje Cerritos,4.794098,-75.858713,busae
+b19325,Peajes Cerritos,4.793870,-75.858983,busae
+b19326,Reservas del Campestre,4.797085,-75.850955,busae
+b19327,Puesto de Piñas,4.799727,-75.843732,busae
+b19328,Bahía Cerritos,4.800875,-75.841808,busae
+b19330,Atraer,4.802457,-75.838247,busae
+b19331,Bavaria,4.803242,-75.833275,busae
+b19332,Entrada 11 Los Planes,4.802686,-75.827801,busae
+b19333,Magnetron Galicia,4.803035,-75.825650,busae
+b19334,Bomba Biomax Pereira - Cartago,4.806322,-75.820943,busae
+b19335,Faro Apartamentos,4.806447,-75.817743,busae
+b19336,Entrada Ucumarí,4.808828,-75.812333,busae
+b19338,Vía Cerritos Pereira - Esperanza Galicia,4.812393,-75.807332,busae
+b19339,Cerritos Mall,4.813673,-75.801478,busae
+b19345,Salida Avenida Pereira - Cartago,4.813571,-75.783688,busae
+b19346,Volkswagen,4.812507,-75.781055,busae
+b19348,Mukava del Viento Conjunto Residencial,4.810752,-75.773783,busae
+b19360,Cañaveral Conjunto Residencial,4.811263,-75.738507,busae
+b19368,ARA Belmonte,4.812245,-75.757700,busae
+b19371,Bomba Terpel Univilla Calle 94,4.810982,-75.754197,busae
+b19372,Iglesia Casa Sobre la Roca,4.810450,-75.754500,busae
+b19373,Veritran,4.809920,-75.754900,busae
+b19374,Birikaira Conjunto Residencial,4.809453,-75.755300,busae
+b19375,Obelisco de la Villa Conjunto Residencial,4.807742,-75.756000,busae
+b19376,Rotonda Carrera 19 Expofuturo,4.806060,-75.757100,busae
+b19377,Policía Nacional - Sanidad,4.804982,-75.756200,busae
+b19378,Velódromo,4.805073,-75.754900,busae
+b19379,Canchas de baloncesto Villa Olímpica,4.805603,-75.753200,busae
+b19382,Rincón de la Villa Conjunto Residencial,4.805902,-75.749800,busae
+b19384,La Alhambra Conjunto Residencial,4.806787,-75.747100,busae
+b19385,Senderos de Unicentro Conjunto Residencial,4.807259,-75.744900,busae
+b19392,Castilla la Nueva,4.788692,-75.868148,busae
+b19393,Entrada 5 Corinto,4.770463,-75.882665,busae
+b19394,Puente Blanco,4.766445,-75.894070,busae
+b19397,Papeles Nacionales,4.758367,-75.904036,busae
+b19399,Allen Pro,4.760627,-75.906967,busae
+b19400,Salida Puerto Caldas,4.758963,-75.900000,busae
+b19401,Las Casonas,4.787877,-75.868360,busae
+b19403,Cerritos piñas 1,4.800777,-75.842007,busae
+b19407,Met Group sas,4.802823,-75.828568,busae
+b19409,Finca Rigo - Bomba Primax,4.806192,-75.821317,busae
+b19411,Hotel Sonesta,4.810437,-75.809998,busae
+b19414,Automax Pereira,4.813326,-75.795795,busae
+b19415,Toyota,4.813538,-75.794497,busae
+b19421,Jugos Hit,4.812965,-75.760273,busae
+b19434,"Aeropuerto, frente a Cancha Gamma",4.808795,-75.747552,busae
+b19435,Entrada Barrio Nacederos,4.809970,-75.750028,busae
+b19436,Entrada Barrio Gilberto Peláez,4.815987,-75.740337,busae
+b19437,Barrio Gilberto Peláez,4.816882,-75.740243,busae
+b19438,Manzana 16,4.817817,-75.739387,busae
+b19439,Reversadero Barrio Gilberto Peláez,4.818572,-75.737937,busae
+b19440,Manzana 9 Barrio Gilberto Peláez,4.818562,-75.738445,busae
+b19441,Manzana 17 Barrio Gilberto Peláez,4.817622,-75.739728,busae
+b19442,Manzana 19 Barrio Gilberto Peláez,4.817242,-75.740083,busae
+b19443,Gimnasio Barrio Gilberto Peláez,4.816239,-75.740250,busae
+b19444,Rotonda Aeropuerto Matecaña,4.815011,-75.739633,busae
+b19445,Entrada Aeropuerto Matecaña,4.815827,-75.738215,busae
+b19446,Frente a pista Aeropuerto Matecaña,4.815693,-75.733172,busae
+b19447,Calle 62 inicio pista Aeropuerto Matecaña,4.816008,-75.731932,busae
+b19470,Estanquillo Carrera 8,4.895342,-75.882487,busae
+b19491,Ara T. 6,4.895873,-75.884237,busae
+b19502,Turín,4.816639,-75.714550,busae
+b19503,Entrada Barrio Las Palmas,4.818119,-75.714700,busae
+b19504,Avenida Rio - Entrada Pedregales,4.821247,-75.712000,busae
+b19507,Carnicería Olam parada oficial,4.823753,-75.725300,busae
+b19508,Cancha SENA Parque Industrial,4.824061,-75.726700,busae
+b19509,Restaurante Alitas,4.822388,-75.726900,busae
+b19510,Panadería El Cafetal,4.821690,-75.729100,busae
+b19511,Rotonda Barrio Parque Industrial,4.822098,-75.731400,busae
+b19512,Entrada Barrio Llano Grande,4.822398,-75.734100,busae
+b19513,Salida rotonda Barrio Llano Grande,4.822952,-75.735000,busae
+b19514,Tienda Barrio Llano Grande,4.825185,-75.734200,busae
+b19515,Manzana 14 Barrio Altos de Llano Grande,4.825927,-75.733300,busae
+b19517,Entrada 2 Mirador de Llano Grande Bloques,4.827123,-75.734800,busae
+b19518,Panadería Cositas de Horno Barrio Llano Grande,4.828210,-75.735400,busae
+b19519,Manzana 6 Barrio Llano Grande,4.828026,-75.736000,busae
+b19520,Cancha Barrio Mirador de Llano Grande,4.827523,-75.736900,busae
+b19521,Torre 43 Barrio Llano Grande,4.826378,-75.738000,busae
+b19522,Torre 55 Barrio Llano Grande,4.825978,-75.737500,busae
+b19523,Torre 61 Barrio Llano Grande,4.825898,-75.736800,busae
+b19524,Las Galias Barrio Llano Grande,4.826913,-75.734800,busae
+b19525,Manzana 7 Barrio Altos de Llano Grande,4.825472,-75.734300,busae
+b19526,Manzana 3 Altos de Llano Grande,4.824637,-75.734100,busae
+b19527,Salida Barrio Llano Grande,4.823383,-75.734700,busae
+b19528,Entrada Barrio Luis Alberto Duque,4.823117,-75.736700,busae
+b19529,Puente salida Barrio Luis Alberto Duque,4.822235,-75.734500,busae
+b19531,Portal de San Luis Conjunto Residencial,4.821492,-75.728900,busae
+b19533,Cancha sector B Barrio Parque Industrial,4.822448,-75.725200,busae
+b19535,Salida Pedregales,4.821128,-75.713200,busae
+b19536,Puente peatonal Avenida Del Rio,4.819937,-75.710800,busae
+b19537,Carrera 5 Calle 42 Cafeteria Las Palmas,4.818410,-75.714100,busae
+b19540,Panadería Extra Pan,4.818550,-75.713623,busae
+b19543,Entrada Pedregales,4.821161,-75.712949,busae
+b19551,Reversadero Barrio Málaga,4.828083,-75.727612,busae
+b19553,Manzana 22 Barrio Málaga,4.827682,-75.728093,busae
+b19554,Manzana 19 Barrio Málaga,4.826935,-75.728502,busae
+b19555,Salida Barrio Málaga,4.825755,-75.728800,busae
+b19556,Manzana 24 Sector A Barrio Parque Industrial,4.824878,-75.728312,busae
+b19557,Sector A Barrio Parque Industrial,4.822598,-75.728680,busae
+b19558,Parroquia Santa María Barrio Parque Industrial,4.821700,-75.728847,busae
+b19559,Carrera 5 Calle 61 Barrio Parque Industrial,4.821737,-75.729442,busae
+b19560,Carrera 5 Calle 62 Barrio Parque Industrial,4.821973,-75.730858,busae
+b19561,Ara Barrio Parque Industrial Carrera 5,4.821923,-75.731366,busae
+b19562,Carrera 6 Calle 61 Parque industrial,4.820712,-75.729957,busae
+b19563,Carrera 6 Calle 62 Barrio Parque Industrial,4.820768,-75.730806,busae
+b19564,Institución Educativa Boquia,4.821035,-75.732340,busae
+b19565,Carrera 6 Calle 64a Barrio Ciudad Boquía,4.821177,-75.733748,busae
+b19566,Parqueadero Transperla Barrio Ciudad Boquía,4.820790,-75.735185,busae
+b19567,Carrera 7 Calle 65a Barrio Ciudad Boquía,4.820045,-75.735245,busae
+b19568,Carrera 7 Calle 64a Barrio Ciudad Boquía,4.819728,-75.734072,busae
+b19569,Sector D Barrio Ciudad Boquía,4.820022,-75.732162,busae
+b19570,Supermercado Mi Viejo Paris Barrio Parque Industrial,4.821406,-75.731931,busae
+b19573,Puente peatonal salida Parque industrial,4.821085,-75.726317,busae
+b19574,Apostar Sector B Barrio Parque Industrial,4.821879,-75.725316,busae
+b19576,Carrera 3 - Sucursal del Pandebono,4.823710,-75.724933,busae
+b19578,Calle 41 Avenida Del Rio,4.818833,-75.712553,busae
+b19580,Institución Educativa Jesús de la Buena Esperanza,4.817912,-75.715368,busae
+b19583,Entrada Guayabal,4.790120,-75.672565,busae
+b19584,La Mina,4.789305,-75.674191,busae
+b19585,Panadería Remanso,4.788916,-75.673712,busae
+b19586,Tienda M&m,4.788277,-75.673215,busae
+b19587,La Mina,4.787950,-75.672980,busae
+b19588,Estanquillo Brisas,4.787519,-75.672673,busae
+b19589,La Mina,4.787127,-75.672378,busae
+b19590,Iglesia Pentecostal,4.786480,-75.671898,busae
+b19591,Tienda del control de busetas,4.785916,-75.671482,busae
+b19592,La Mina,4.785385,-75.671080,busae
+b19593,Panadería yeral pan,4.786030,-75.671590,busae
+b19595,La Mina,4.787607,-75.672735,busae
+b19596,La Mina,4.788277,-75.673244,busae
+b19597,Institución Educativa Jaime Salazar Robledo,4.792603,-75.673235,busae
+b19600,Entrada el Remanso,4.789177,-75.671678,busae
+b19601,Frente Coliseo,4.788455,-75.670080,busae
+b19602,Guayabal bajo,4.787273,-75.669170,busae
+b19603,Vía el Remanso,4.786537,-75.668618,busae
+b19604,Iglesia de Guayabal,4.786717,-75.667137,busae
+b19605,Panadería Guayabal Manzana 17,4.786525,-75.666348,busae
+b19606,Manzana 99 Guayabal Alto,4.785598,-75.665532,busae
+b19607,El Chocho,4.784940,-75.663701,busae
+b19608,Carrera 35 calle 35e,4.785038,-75.664377,busae
+b19609,Tienda manzana 107,4.785646,-75.665582,busae
+b19610,Revuelteria Manzana 109,4.786703,-75.666557,busae
+b19611,Billares trasnocho,4.786661,-75.667861,busae
+b19612,La Y taller motos,4.786475,-75.668517,busae
+b19613,Ferretería Guayabal,4.787470,-75.669303,busae
+b19615,Entrada remanso subiendo a Guayabal,4.789207,-75.671690,busae
+b19616,Principal via remanso,4.789804,-75.672049,busae
+b19619,Sede comunal Tokio,4.793811,-75.675092,busae
+b19620,Discoteca Killer,4.793227,-75.676126,busae
+b19621,Jardín Perlitas del otun,4.792622,-75.677805,busae
+b19622,Estanquillo el Porvenir,4.792610,-75.678758,busae
+b19623,La Economía Tokio,4.792217,-75.679373,busae
+b19624,Sede comunal Tokio 3 - reversadero,4.791498,-75.679767,busae
+b19625,Institución Educativa Jaime Salazar Robledo,4.792543,-75.673383,busae
+b19629,Carrera 24 con Calle 15B Este,4.793335,-75.669163,busae
+b19630,Cancha loma las brisas,4.793045,-75.668007,busae
+b19631,Fin de loma el danubio,4.795165,-75.667082,busae
+b19632,Villa Santana,4.796945,-75.668330,busae
+b19633,Entrada Monserrate,4.797439,-75.668317,busae
+b19634,Entrada kioscos,4.798790,-75.667601,busae
+b19636,Carrera 19 con Calle 17 Bis Este,4.799777,-75.667125,busae
+b19637,Entrada los kioscos,4.800042,-75.667578,busae
+b19638,Nuevo plan - juegos infantiles,4.801232,-75.667387,busae
+b19639,Entrada las Margaritas,4.802150,-75.667020,busae
+b19640,Carrera 17 cerca de Calle 20E,4.800765,-75.664507,busae
+b19641,Calle 20E con Carrera 17,4.800158,-75.664667,busae
+b19642,Manzana 7 ciudadela comfamiliar,4.799990,-75.665400,busae
+b19643,El Otoño,4.798672,-75.666084,busae
+b19644,Cancha sintética - fundación pan de vida,4.797624,-75.666936,busae
+b19645,Los rieles,4.797880,-75.667352,busae
+b19646,El intermedio,4.798512,-75.667313,busae
+b19647,Calle 17 Bis Este con Calle 18 Este,4.799248,-75.667256,busae
+b19649,Tienda mixta la esquina,4.793198,-75.668292,busae
+b19651,Carrera 25 con Calle 15 Este,4.792210,-75.669778,busae
+b19652,Calle 17 Este con Carrera 24,4.793272,-75.667870,busae
+b19653,Calle 17 Este con Carrera 23,4.793823,-75.667718,busae
+b19656,Vía a Canceles con Calle 17B Este,4.797157,-75.669310,busae
+b19657,Entrada canceles,4.797492,-75.670630,busae
+b19658,Don Gabo,4.797986,-75.673002,busae
+b19659,Casa de justicia,4.797340,-75.669200,busae
+b19660,Los kioscos,4.799517,-75.668003,busae
+b19661,Kioscos 2,4.800010,-75.667672,busae
+b19662,Parque lineal nuevo plan,4.800950,-75.667443,busae
+b19664,Monserrate,4.802865,-75.667525,busae
+b19665,Panadería Villapan,4.803217,-75.668273,busae
+b19666,Estanquillo Monserrate,4.802805,-75.668135,busae
+b19667,Junta de acción comunal,4.802395,-75.667622,busae
+b19669,Calle 18 Este con Calle 17 Bis Este,4.799387,-75.667243,busae
+b19670,San Vicente Alto,4.798175,-75.668135,busae
+b19673,Institución Educativa Manos Unidas,4.794613,-75.666460,busae
+b19674,Reversadero el Danubio Alto,4.793760,-75.665737,busae
+b19675,Loma de las brisas,4.793602,-75.667813,busae
+b19685,Estación Ucumarí,4.813805,-75.713656,busae
+b19697,Estación CAM,4.833416,-75.672833,busae
+b19787,Estación El Viajero,4.813207,-75.733992,busae
+b19809,Comfamiliar,4.833345,-75.672112,busae
+b19810,Calle 36 con Carrera 21,4.833111,-75.670083,busae
+b19811,Entrada Molivento,4.832222,-75.670243,busae
+b19812,Molivento 1,4.830732,-75.670090,busae
+b19813,Calle 35A con Diagonal 25,4.828265,-75.669462,busae
+b19814,Barrio El Progreso,4.829143,-75.668504,busae
+b19816,Droguería Farmacenter,4.829275,-75.666006,busae
+b19817,Molivento 2,4.830129,-75.664372,busae
+b19819,Mirador de villavento,4.829675,-75.662545,busae
+b19820,Zaguán de Villavento,4.826673,-75.661681,busae
+b19821,Zaguán de Villavento 2,4.827172,-75.661632,busae
+b19822,Mirador de Villavento 2,4.829728,-75.662385,busae
+b19823,Barrio Las Colinas,4.830146,-75.662798,busae
+b19825,Barrio Las Colinas,4.829775,-75.665224,busae
+b19827,D1 Molivento,4.829273,-75.666821,busae
+b19829,Portería Molivento 1,4.830774,-75.669909,busae
+b19830,Calle 35A con Carrera 21,4.832285,-75.670049,busae
+b19831,Canchas comfamiliar,4.832061,-75.671126,busae
+b19838,CAI El Acuario,4.800036,-75.735134,busae
+b19839,La Floresta Mini Market,4.798928,-75.734262,busae
+b19841,Iglesia El Misericordioso,4.795511,-75.730992,busae
+b19842,Droguería Farmadona,4.793683,-75.728678,busae
+b19843,Parque los Independientes,4.792533,-75.728658,busae
+b19846,Liceo Teatrin de Sueños,4.790787,-75.730717,busae
+b19847,Droguería Hacienda Cuba,4.789857,-75.729793,busae
+b19848,Western Union Hacienda Cuba,4.789321,-75.728245,busae
+b19849,Mr. Burguer Montelíbano,4.788771,-75.726612,busae
+b19851,Manzana 2 Calle 84 Montelíbano,4.786372,-75.724338,busae
+b19852,Apostar Esquina Montelíbano Regreso,4.788767,-75.725915,busae
+b19860,Colegio Byron Gaviria,4.796258,-75.732066,busae
+b19863,Iglesia Unión Misionera,4.800745,-75.735790,busae
+b19865,Intercambiador Cuba,4.804692,-75.738659,busae
+b19866,Manzana 4 Montelíbano,4.787500,-75.724345,busae
+b19870,Santa Bárbara,4.828975,-75.676151,busae
+b19871,Punta Brava,4.842997,-75.659856,busae
+b19872,Semáforo Entrada Camilo Torres,4.845042,-75.659808,busae
+b19873,La Y Camilo Torres,4.844811,-75.658419,busae
+b19874,Calle 43 # 19 - 35 Barrio Los Molinos,4.835067,-75.666645,busae
+b19876,Barrio Los Cristales,4.802647,-75.735369,busae
+b19877,Perros la 30 Cuba,4.802978,-75.736192,busae
+b19878,D1 Barrio 2500 Lotes,4.792158,-75.727403,busae
+b19879,Calle 97 Carrera 17a Barrio Belmonte,4.808250,-75.760194,busae
+b19880,Cerritos Las Piñas,4.801797,-75.840453,busae
+b19881,Rotonda Obelisco Salida 2 Villa Olimpica,4.806722,-75.751892,busae
+b19886,Avenida Rápida Calle 50,4.844095,-75.671196,busae
+b20421,Carrera 6 Calle . 16,4.815229,-75.691562,busae
+b20422,Carrera 6 Calle 19,4.815515,-75.694031,busae
+b20423,Coliseo Menor,4.817216,-75.694019,busae
+b20424,Carrera 4 Calle 21,4.817407,-75.695581,busae
+b20425,Carrera 4 Calle 24,4.817691,-75.698035,busae
+b20426,Calle 24 Carrera 8,4.814340,-75.698497,busae
+b20427,Calle 24 Carrera 9 y 10,4.813133,-75.698621,busae
+b20428,Calle 24 Carrera 12,4.810925,-75.698869,busae
+b20436,Parque Olaya Contingencia,4.809347,-75.696511,busae
+cable-olaya,Megacable Parque Olaya,4.808936,-75.696336,busae
+cable-terminal,Megacable Terminal,4.802957,-75.692656,busae
+cable-utp,Megacable UTP,4.799963,-75.686483,busae
+e0001,Barrio Pinares de San Martín,4.800588,-75.686755,estimated
+e0002,Barrio Pinares de San Martín,4.800021,-75.689344,estimated
+e0003,Plaza Francia,4.797644,-75.690999,estimated
+e0004,Calle 17 cerca de Carrera 23,4.800294,-75.693857,estimated
+e0005,Calle 17 con Carrera 16,4.806148,-75.693416,estimated
+e0006,Carrera 13 con Calle 16,4.809225,-75.692345,estimated
+e0007,Calle 13 con Carrera 12 Bis,4.808998,-75.689687,estimated
+e0008,Calle 13 con Carrera 9,4.812287,-75.689336,estimated
+e0009,Calle 13 con Carrera 5,4.815689,-75.688942,estimated
+e0010,Carrera 4 con Calle 15,4.816904,-75.690798,estimated
+e0011,Carrera 4 con Calle 27 Bis,4.818072,-75.700928,estimated
+e0012,Carrera 6 con Calle 29,4.816517,-75.702370,estimated
+e0013,Carrera 6 con Calle 33,4.816881,-75.705719,estimated
+e0014,Carrera 6 con Calle 37,4.817287,-75.709068,estimated
+e0015,Carrera 6 con Calle 40,4.817611,-75.711948,estimated
+e0016,Avenida del Río con Carrera 5,4.816435,-75.717276,estimated
+e0017,Avenida 30 de Agosto cerca de Calle 50,4.816076,-75.720322,estimated
+e0018,Avenida 30 de Agosto con Calle 50,4.815972,-75.722424,estimated
+e0019,Avenida 30 de Agosto - Aeropuerto,4.815689,-75.726397,estimated
+e0020,Avenida 30 de Agosto con Calle 63,4.813658,-75.733042,estimated
+e0021,Avenida 30 de Agosto cerca de Calle 63,4.813265,-75.735034,estimated
+e0022,Avenida 30 de Agosto cerca de Calle 82,4.809280,-75.744356,estimated
+e0023,Avenida 30 de Agosto cerca de Calle 100,4.813300,-75.760806,estimated
+e0024,Avenida 30 de Agosto intersección Belmonte cerca de Glorieta Mercasa,4.811793,-75.768591,estimated
+e0025,Vía Pereira Cerritos - Belmonte Bajo,4.812583,-75.777668,estimated
+e0026,Vía Pereira Cerritos - Esperanza Galicia,4.811347,-75.809200,estimated
+e0027,Estación Villegas,4.809150,-75.830860,estimated
+e0028,Paradero,4.816872,-75.834341,estimated
+e0029,Vía Cerritos la Virginia,4.830721,-75.847546,estimated
+e0030,Vía Cerritos la Virginia,4.834934,-75.851827,estimated
+e0031,Vía Cerritos la Virginia,4.843248,-75.862247,estimated
+e0032,Vía Cerritos la Virginia,4.850019,-75.864827,estimated
+e0033,Vía Cerritos la Virginia,4.856278,-75.867911,estimated
+e0034,Vía Cerritos la Virginia,4.874034,-75.871641,estimated
+e0035,Carrera 22 con Carrera 20A,4.886810,-75.869598,estimated
+e0036,Calle 5 - Caimalito,4.891980,-75.877162,estimated
+e0037,Carrera 10 con Calle 9,4.896198,-75.880745,estimated
+e0038,Calle 9 con Carrera 10,4.896285,-75.880881,estimated
+e0039,Carrera 12A con Calle 13,4.899931,-75.880145,estimated
+e0040,La Virginia,4.898257,-75.880390,estimated
+e0041,Carrera 11 con Calle 8,4.895277,-75.879981,estimated
+e0042,Carrera 10 con Calle 11,4.897818,-75.880577,estimated
+e0043,Calle 13 con Carrera 12A,4.899837,-75.880192,estimated
+e0044,Calle 15 con Carrera 9,4.901717,-75.881309,estimated
+e0045,La Virginia,4.903165,-75.883216,estimated
+e0046,Calle 19 con Carrera 5,4.905366,-75.884223,estimated
+e0047,La Virginia,4.903991,-75.885603,estimated
+e0048,Calle 17 con Carrera 2,4.903496,-75.887692,estimated
+e0049,Vía al Ingenio RIsaralda,4.904232,-75.891001,estimated
+e0050,La Virginia,4.906518,-75.890518,estimated
+e0051,La Virginia,4.906761,-75.890410,estimated
+e0052,La Virginia,4.905038,-75.891821,estimated
+e0053,Calle 17 con Carrera 2,4.903417,-75.887905,estimated
+e0054,Calle 17 cerca de Calle 18,4.902941,-75.885953,estimated
+e0055,Calle 19 con Carrera 5,4.905264,-75.884434,estimated
+e0056,La Virginia,4.903379,-75.883294,estimated
+e0057,La Virginia,4.902269,-75.883282,estimated
+e0058,Calle 19 con Carrera 9A,4.905147,-75.882752,estimated
+e0059,La Virginia,4.903682,-75.884387,estimated
+e0060,Carrera 5 con Calle 13,4.900330,-75.884750,estimated
+e0061,Carrera 7A con Calle 8,4.895146,-75.883886,estimated
+e0062,Carrera 7 con Calle 9,4.896459,-75.883532,estimated
+e0063,Calle 5 con Carrera 12,4.892713,-75.880051,estimated
+e0064,Calle 5 - Caimalito,4.891351,-75.876550,estimated
+e0065,Calle 5,4.889684,-75.874193,estimated
+e0066,Vía Cerritos la Virginia,4.874024,-75.871716,estimated
+e0067,Vía Cerritos la Virginia,4.856251,-75.867978,estimated
+e0068,Vía Cerritos la Virginia,4.849986,-75.864891,estimated
+e0069,Vía Cerritos la Virginia,4.843199,-75.862300,estimated
+e0070,Vía Cerritos la Virginia,4.835058,-75.852018,estimated
+e0071,Vía Cerritos la Virginia,4.830111,-75.846836,estimated
+e0072,Vía Cerritos Pereira - Jardin Infantil Volteretas,4.813872,-75.790847,estimated
+e0073,Avenida 30 de Agosto con Calle 104,4.813656,-75.762494,estimated
+e0074,Avenida 30 de Agosto - D1,4.810449,-75.752584,estimated
+e0075,Avenida 30 de Agosto cerca de Calle 63,4.812719,-75.735851,estimated
+e0076,Avenida 30 de Agosto con Calle 63,4.813357,-75.733408,estimated
+e0077,Avenida 30 de Agosto cerca de Avenida San Mateo,4.815208,-75.729515,estimated
+e0078,Avenida San Mateo cerca de Vía Pereira - Marsella,4.815318,-75.727518,estimated
+e0079,Avenida 30 de Agosto cerca de Calle 50,4.815673,-75.723824,estimated
+e0080,Avenida 30 de Agosto cerca de Calle 50,4.815878,-75.720236,estimated
+e0081,Carrocerías y Furgones,4.816006,-75.716974,estimated
+e0082,Carrera 9 Bis con Calle 43,4.815187,-75.714874,estimated
+e0083,Carrera 9 con Calle 40,4.815004,-75.712101,estimated
+e0084,Calle 37 con Carrera 10,4.814013,-75.709580,estimated
+e0085,Carrera 10 con Calle 33,4.813487,-75.706332,estimated
+e0086,Carrera 10 con Calle 29,4.813117,-75.702972,estimated
+e0087,Calle 26 con Carrera 10 Bis,4.812492,-75.700424,estimated
+e0088,Carrera 11 con Calle 23,4.811686,-75.698032,estimated
+e0089,Carrera 11 con Calle 19,4.811235,-75.694201,estimated
+e0090,Calle 18 con Avenida 30 de Agosto,4.808552,-75.694080,estimated
+e0091,Calle 17 con Carrera 16,4.806151,-75.693576,estimated
+e0092,Calle 17 con Carrera 20,4.803677,-75.695520,estimated
+e0093,Calle 14 con Carrera 19,4.803308,-75.691217,estimated
+e0094,Carrera 20 con Calle 10,4.802424,-75.688274,estimated
+e0095,Calle 32 Bis cerca de Calle 33,4.796806,-75.710472,estimated
+e0096,Calle 32 con Calle 33,4.795085,-75.709148,estimated
+e0097,Calle 33 con Carrera 33,4.795023,-75.710275,estimated
+e0098,Calle 32 cerca de Carrera 33,4.797795,-75.707074,estimated
+e0099,La Fogata parrilla bar,4.800916,-75.708757,estimated
+e0100,Carrera 19 Bis con Calle 23,4.804335,-75.698881,estimated
+e0101,Calle 21 con Carrera 17 Bis,4.805667,-75.696922,estimated
+e0102,Calle 21 con Carrera 10,4.812268,-75.696143,estimated
+e0103,Carrera 9 cerca de Calle 23,4.813496,-75.698459,estimated
+e0104,Carrera 9 con Calle 27,4.813785,-75.700979,estimated
+e0105,Carrera 9 con Calle 31,4.814174,-75.704339,estimated
+e0106,Carrera 9 con Calle 35,4.814564,-75.707678,estimated
+e0107,Carrera 12 con Calle 37,4.813277,-75.709527,estimated
+e0108,Carrera 11 con Calle 41,4.814084,-75.712811,estimated
+e0109,Carrera 10 con Calle 43,4.814861,-75.714709,estimated
+e0110,Avenida del Río con Carrera 5,4.816416,-75.717215,estimated
+e0111,Calle 50 con Carrera 10,4.815229,-75.720996,estimated
+e0112,Carrera 11 cerca de Calle 46,4.814229,-75.717984,estimated
+e0113,Carrera 17B cerca de Avenida 10 Juegos,4.809633,-75.713484,estimated
+e0114,Carrera 17B cerca de Carrera 18 Bis,4.808493,-75.711746,estimated
+e0115,Avenida de las Américas con Calle 50,4.807576,-75.723647,estimated
+e0116,Avenida de las Américas,4.808467,-75.728834,estimated
+e0117,Avenida de las Américas cerca de Avenida San Mateo,4.809351,-75.733056,estimated
+e0118,Avenida de las Américas con Calle 64,4.809080,-75.735574,estimated
+e0119,Avenida de las Américas con Calle 67 Bis,4.807264,-75.736727,estimated
+e0120,Avenida de las Américas con Calle 71,4.804551,-75.739457,estimated
+e0121,Avenida de las Américas cerca de Calle 86,4.800495,-75.752060,estimated
+e0122,Avenida de las Américas,4.808816,-75.766575,estimated
+e0123,Galicia Alta,4.813844,-75.797556,estimated
+e0124,Vía a Galicia - Restaurante Cazuela Paisa,4.811163,-75.792118,estimated
+e0125,Galicia Alta,4.808233,-75.791399,estimated
+e0126,Galicia Alta,4.806203,-75.793060,estimated
+e0127,Galicia Alta,4.807493,-75.791304,estimated
+e0128,Vía Cerritos Pereira cerca de Vía la salle,4.813762,-75.787331,estimated
+e0129,Barrio Esperanza Galicia,4.805310,-75.805449,estimated
+e0130,Barrio Esperanza Galicia,4.808151,-75.804402,estimated
+e0131,Barrio Esperanza Galicia,4.809298,-75.802588,estimated
+e0132,Galicia Alta,4.811161,-75.799449,estimated
+e0133,Vía a Galicia - La ChocoLera,4.811190,-75.794624,estimated
+e0134,Vía a Galicia - Galicia Alta,4.811087,-75.791392,estimated
+e0135,Galicia Alta,4.805838,-75.793051,estimated
+e0136,Galicia Alta,4.808026,-75.791303,estimated
+e0137,Glorieta Mercasa con Avenida 30 de Agosto intersección Belmonte,4.811620,-75.766755,estimated
+e0138,Avenida de las Américas - Comuna Olímpica,4.800468,-75.753258,estimated
+e0139,Avenida de las Américas cerca de Calle 83,4.800439,-75.748063,estimated
+e0140,Avenida de las Américas con Calle 72,4.804201,-75.739507,estimated
+e0141,Avenida de las Américas con Calle 64,4.808929,-75.735367,estimated
+e0142,Avenida de las Américas cerca de Avenida San Mateo,4.808974,-75.733048,estimated
+e0143,Avenida de las Américas cerca de Avenida de la Independencia,4.807885,-75.729896,estimated
+e0144,Avenida de las Américas - Texaco,4.806764,-75.719014,estimated
+e0145,Carrera 17B cerca de Avenida 10 Juegos,4.809421,-75.713188,estimated
+e0146,Calle 46 con Carrera 11,4.813420,-75.717149,estimated
+e0147,Calle 42 con Avenida 30 de Agosto,4.813736,-75.713899,estimated
+e0148,Calle 21 Bis con Carrera 21,4.803051,-75.697766,estimated
+e0149,Calle 30 con Carrera 21,4.803903,-75.704384,estimated
+e0150,Carrera 24 cerca de Calle 31B,4.801783,-75.704292,estimated
+e0151,Carrera 24 cerca de Calle 33,4.803560,-75.707082,estimated
+e0152,Villa Del Palmar,4.802740,-75.709593,estimated
+e0153,La Fogata parrilla bar,4.800814,-75.708853,estimated
+e0154,Carrera 31 cerca de Calle 32,4.798866,-75.707355,estimated
+e0155,Calle 32 cerca de Carrera 33,4.797519,-75.707830,estimated
+e0156,Calle 33 con Carrera 34,4.794219,-75.710767,estimated
+e0157,Calle 33 cerca de Calle 32 Bis,4.794877,-75.709226,estimated
+e0158,Barrio Rincón de la Estación,4.852793,-75.662851,estimated
+e0159,Autopista del Café cerca de Avenida Simón Bolívar,4.853035,-75.658786,estimated
+e0160,Barrio Los Guamos,4.863697,-75.654179,estimated
+e0161,Aguazul,4.868784,-75.653680,estimated
+e0162,Barrio Los Guamos,4.863616,-75.654459,estimated
+e0163,Calle 43 con Avenida Simón Bolívar,4.836367,-75.668781,estimated
+e0164,Carrera 21 con Calle 42,4.834435,-75.666913,estimated
+e0165,Carrera 21 con Transversal 21,4.831500,-75.674353,estimated
+e0166,Calle 25 con Transversal 21,4.825908,-75.674674,estimated
+e0167,Avenida la Pradera con Calle 20,4.823276,-75.674920,estimated
+e0168,Avenida la Pradera con Carrera 20,4.825889,-75.677538,estimated
+e0169,Carrera 19 con Calle 19A,4.825860,-75.679380,estimated
+e0170,Carrera 19 con Diagonal 17,4.823512,-75.680817,estimated
+e0171,Carrera 16B con Calle 13,4.821780,-75.682301,estimated
+e0172,Calle 8 con Carrera 16,4.820461,-75.684738,estimated
+e0173,Calle 8 cerca de Avenida Simón Bolívar,4.820651,-75.686264,estimated
+e0174,Calle 6 con Carrera 17,4.818367,-75.684175,estimated
+e0175,Carrera 21 con Calle 3,4.816215,-75.682532,estimated
+e0176,Carrera 6 con Calle 9,4.814623,-75.685808,estimated
+e0177,Calle 10 con Carrera 6,4.814781,-75.686540,estimated
+e0178,Carrera 6 Bis con Carrera 7,4.813922,-75.686663,estimated
+e0179,Calle 8 con Carrera 9,4.812082,-75.685177,estimated
+e0180,Calle 8 con Carrera 12 Bis,4.808702,-75.685564,estimated
+e0181,Carrera 12 Bis con Calle 12,4.809174,-75.688761,estimated
+e0182,Calle 13 con Carrera 10,4.811478,-75.689416,estimated
+e0183,Avenida del Ferrocarril con Calle 14,4.809822,-75.690191,estimated
+e0184,Calle 17 con Vía Pereira Armenia,4.800724,-75.694247,estimated
+e0185,Vía Pereira Armenia - El Rocío,4.788308,-75.696200,estimated
+e0186,Vía Pereira Armenia - El Rocío,4.785481,-75.697083,estimated
+e0187,Vía Pereira Armenia - El Rocío,4.783988,-75.698679,estimated
+e0188,Vía Pereira Armenia - Terpel,4.778533,-75.695294,estimated
+e0189,Vía Pereira Armenia - La Suegra,4.772416,-75.691906,estimated
+e0190,Vía Pereira Armenia - Tribunas,4.765845,-75.689123,estimated
+e0191,Vía Pereira Armenia - Tribunas,4.760744,-75.683797,estimated
+e0192,Vía Pereira Armenia - Alegrias,4.750372,-75.670684,estimated
+e0193,Vía Pereira Armenia - Canchas Deportivas de Guacari,4.747324,-75.664577,estimated
+e0194,Autopista del Café - El Rocío,4.741837,-75.661263,estimated
+e0195,Autopista del Café - El Rocío,4.738563,-75.655636,estimated
+e0196,Autopista del Café - El Rocío,4.742751,-75.662220,estimated
+e0197,Vía Pereira Armenia - Tribunas,4.765711,-75.688838,estimated
+e0198,Vía Pereira Armenia - La Suegra,4.772227,-75.691784,estimated
+e0199,Vía Pereira Armenia - El Rocío,4.783863,-75.698859,estimated
+e0200,Vía Pereira Armenia - El Rocío,4.785750,-75.696974,estimated
+e0201,Vía Pereira Armenia - El Rocío,4.788716,-75.696238,estimated
+e0202,Vía Pereira Armenia con Carrera 29,4.795748,-75.694915,estimated
+e0203,Calle 17 con Avenida 30 de Agosto,4.808699,-75.693149,estimated
+e0204,Carrera 10 con Calle 14,4.811643,-75.690401,estimated
+e0205,Carrera 10 con Calle 10,4.811266,-75.687062,estimated
+e0206,Calle 9 con Carrera 7,4.813598,-75.685776,estimated
+e0207,Carrera 6 Bis con Carrera 9,4.812302,-75.686854,estimated
+e0208,Carrera 6 con Calle 9,4.814503,-75.686041,estimated
+e0209,Carrera 21 con Calle 1A,4.815047,-75.682990,estimated
+e0210,Calle 6 con Carrera 18,4.817983,-75.683415,estimated
+e0211,Carrera 16 con Carrera 16B,4.820240,-75.684559,estimated
+e0212,Calle 14 con Carrera 16B,4.822396,-75.682704,estimated
+e0213,Barrio Santa Mónica,4.824580,-75.678608,estimated
+e0214,Carrera 21 con Calle 22,4.825198,-75.676291,estimated
+e0215,Calle 22 con Transversal 21,4.823640,-75.674622,estimated
+e0216,Transversal 21 con Calle 24,4.825193,-75.674470,estimated
+e0217,Transversal 21 con Carrera 21,4.831356,-75.674372,estimated
+e0218,Carrera 21 con Calle 35,4.831950,-75.671410,estimated
+e0219,Carrera 21 cerca de Calle 41,4.833533,-75.668533,estimated
+e0220,Avenida del Ferrocarril con Diagonal 54,4.847131,-75.669245,estimated
+e0221,Autopista del Café cerca de Avenida Simón Bolívar,4.853377,-75.658492,estimated
+e0222,Transversal 10 con Diagonal 72,4.856495,-75.659937,estimated
+e0223,Avenida del Ferrocarril con Calle 42B,4.841417,-75.673565,estimated
+e0224,Calle 32 con Carrera 8,4.837475,-75.677261,estimated
+e0225,Transversal 8 con Diagonal 26,4.834771,-75.681364,estimated
+e0226,Diagonal 26 con Avenida del Ferrocarril,4.832005,-75.680707,estimated
+e0227,Diagonal 25 con Avenida Simón Bolívar,4.830117,-75.678758,estimated
+e0228,Barrio Sultana,4.819551,-75.674300,estimated
+e0229,Calle 12 con Carrera 21D,4.820317,-75.678654,estimated
+e0230,Calle 13 con Carrera 17A,4.821629,-75.681409,estimated
+e0231,Carrera 4 con Calle 12,4.816583,-75.687908,estimated
+e0232,Calle 14 con Carrera 6,4.815162,-75.689952,estimated
+e0233,Calle 17 con Avenida Sur,4.803934,-75.695023,estimated
+e0234,Avenida de las Américas cerca de Carrera 16,4.807555,-75.706699,estimated
+e0235,Carrera 21 cerca de Calle 67 Bis,4.808187,-75.738684,estimated
+e0236,Carrera 21 con Calle 72,4.807111,-75.741249,estimated
+e0237,Carrera 17 con Calle 83,4.806796,-75.747652,estimated
+e0238,Carrera 17 con Calle 85,4.805483,-75.750933,estimated
+e0239,Villa Olímpica,4.808178,-75.751344,estimated
+e0240,Comuna Olímpica,4.806150,-75.752834,estimated
+e0241,Comuna Olímpica,4.803671,-75.757289,estimated
+e0242,Comuna Olímpica,4.802860,-75.759563,estimated
+e0243,Calle 98 con Carrera 18A,4.807556,-75.761314,estimated
+e0244,Calle 100 con Carrera 16A,4.810385,-75.761502,estimated
+e0245,Villa Olímpica,4.808482,-75.751376,estimated
+e0246,Comuna Olímpica,4.806572,-75.752721,estimated
+e0247,Carrera 19 - Comuna Olímpica,4.805047,-75.755402,estimated
+e0248,Carrera 21 cerca de Carrera 24 Bis,4.809133,-75.737286,estimated
+e0249,Calle 64 con Avenida de las Américas,4.809009,-75.735453,estimated
+e0250,Avenida de las Américas con Avenida 10,4.808039,-75.709612,estimated
+e0251,Avenida Sur con Calle 17,4.803208,-75.695956,estimated
+e0252,Calle 13 con Carrera 8,4.813143,-75.689228,estimated
+e0253,Carrera 5 con Calle 10,4.815484,-75.686541,estimated
+e0254,Calle 12 con Carrera 20B,4.822066,-75.679535,estimated
+e0255,Barrio Sultana,4.818947,-75.674377,estimated
+e0256,Transversal 21 cerca de Avenida la Pradera,4.821773,-75.674359,estimated
+e0257,Carrera 21 con Calle 25,4.826511,-75.675097,estimated
+e0258,Diagonal 25 con Avenida del Ferrocarril,4.831535,-75.680205,estimated
+e0259,Diagonal 26 con Transversal 8,4.834612,-75.681400,estimated
+e0260,Carrera 7 con Calle 32,4.837584,-75.677683,estimated
+e0261,Avenida del Ferrocarril con Transversal 8,4.834560,-75.678547,estimated
+e0262,Avenida del Ferrocarril con Diagonal 26,4.832049,-75.680487,estimated
+e0263,Avenida del Ferrocarril con Transversal 9,4.833570,-75.678983,estimated
+e0264,Avenida del Ferrocarril con Calle 31A,4.836310,-75.677103,estimated
+e0265,Avenida del Ferrocarril con Calle 40,4.839382,-75.674849,estimated
+e0266,Barrio Puerta de Abacanto,4.794720,-75.697616,estimated
+e0267,Calle 32 con Calle 18,4.794839,-75.696172,estimated
+e0268,Carrera 23 Bis con Carrera 23,4.798697,-75.695637,estimated
+e0269,Calle 21 Bis con Carrera 21 Bis,4.802122,-75.697897,estimated
+e0270,Calle 21 Bis con Carrera 21 Bis,4.802093,-75.698026,estimated
+e0271,Vía Pereira Armenia con Calle 18,4.796705,-75.694804,estimated
+e0272,Carrera 20 con Calle 22 Bis,4.803904,-75.698228,estimated
+e0273,Calle 24A con Carrera 19,4.805185,-75.700586,estimated
+e0274,Calle 20 con Carrera 21,4.802722,-75.696423,estimated
+e0275,Carrera 4 con Calle 30 Bis,4.818405,-75.703837,estimated
+e0276,Carrera 4 con Calle 35,4.818774,-75.707189,estimated
+e0277,Calle 44 con Carrera 9 Bis,4.815482,-75.715364,estimated
+e0278,Avenida 10 Juegos - El Jardín,4.810679,-75.713778,estimated
+e0279,Carrera 24 Bis con Calle 67 Bis,4.807383,-75.737144,estimated
+e0280,Carrera 23 con Calle 71,4.806213,-75.740254,estimated
+e0281,Carrera 22 Bis con Calle 73 Bis,4.805172,-75.742362,estimated
+e0282,Calle 74 con Carrera 24B,4.802851,-75.741630,estimated
+e0283,Calle 72C con Carrera 26 Bis,4.803075,-75.739480,estimated
+e0284,Carrera 27 con Calle 71,4.803730,-75.737835,estimated
+e0285,Calle 74 con Carrera 25,4.801821,-75.740902,estimated
+e0286,Calle 75C con Carrera 26,4.800367,-75.740907,estimated
+e0287,Avenida de la Independencia con Carrera 26,4.799277,-75.740807,estimated
+e0288,Avenida de las Américas con Glorieta Condina,4.800654,-75.757856,estimated
+e0289,Variante Condina - Nuevo Sol,4.791756,-75.746099,estimated
+e0290,Calle 48 con Carrera 10,4.815067,-75.718923,estimated
+e0291,Calle 27 con Carrera 8,4.814488,-75.700973,estimated
+e0292,Calle 27 con Carrera 5,4.817049,-75.700686,estimated
+e0293,Carrera 5 con Calle 23,4.816742,-75.697481,estimated
+e0294,Carrera 5 con Calle 16,4.816060,-75.691572,estimated
+e0295,Carrera 15 con Calle 21,4.808094,-75.696568,estimated
+e0296,Calle 22 con Avenida 30 de Agosto,4.808851,-75.697460,estimated
+e0297,Calle 21 con Carrera 17 Bis,4.805893,-75.696971,estimated
+e0298,Carrera 20 con Calle 23,4.803963,-75.698708,estimated
+e0299,Calle 24A con Carrera 21A,4.803892,-75.700949,estimated
+e0300,Carrera 24 con Calle 20,4.799527,-75.697795,estimated
+e0301,Vía Pereira Armenia con Calle 18,4.796496,-75.694711,estimated
+e0302,Calle 20 Bis con Carrera 21 Bis,4.802502,-75.696883,estimated
+e0303,El Estanquillo,4.834147,-75.697706,estimated
+e0304,Variante Romelia - El Pollo cerca de Vía la Unión,4.835388,-75.695481,estimated
+e0305,Variante Romelia - El Pollo con Calle 19,4.836001,-75.692332,estimated
+e0306,Calle 18 con Calle 19,4.834145,-75.691171,estimated
+e0307,Carrera 2 con Calle 14,4.832047,-75.691976,estimated
+e0308,Carrera 4A con Calle 16,4.829601,-75.690523,estimated
+e0309,Carrera 3B con Calle 14,4.830315,-75.691394,estimated
+e0310,Carrera 2 con Calle 18,4.832898,-75.690468,estimated
+e0311,Calle 18 con Carrera 1 Norte,4.833977,-75.691173,estimated
+e0312,Carrera 2 con Calle 19B,4.834048,-75.688808,estimated
+e0313,Transversal 8 con Diagonal 20A,4.834218,-75.685505,estimated
+e0314,Transversal 8 con Carrera 7A,4.833436,-75.682233,estimated
+e0315,Calle 23 con Carrera 8,4.832065,-75.682630,estimated
+e0316,Avenida del Ferrocarril con Calle 17,4.826419,-75.684626,estimated
+e0317,Calle 9 cerca de Calle 15,4.824200,-75.686917,estimated
+e0318,Barrio Cola de Gurre,4.821989,-75.688973,estimated
+e0319,Carrera 12 con Calle 21,4.810681,-75.696259,estimated
+e0320,Carrera 12 con Calle 24,4.810960,-75.698759,estimated
+e0321,Primax,4.811115,-75.700663,estimated
+e0322,Avenida Belalcázar con Calle 21,4.806843,-75.696896,estimated
+e0323,Calle 18 con Carrera 16,4.806572,-75.694030,estimated
+e0324,Avenida Belalcázar con Carrera 17,4.805808,-75.691299,estimated
+e0325,Calle 14 cerca de Calle 13,4.802422,-75.691452,estimated
+e0326,Calle 99 con Carrera 16B,4.809647,-75.760816,estimated
+e0327,Calle 97 con Carrera 16B,4.809291,-75.759287,estimated
+e0328,Calle 98 con Carrera 18A,4.807693,-75.761255,estimated
+e0329,Calle 81 con Carrera 27,4.799911,-75.745867,estimated
+e0330,Carrera 19 cerca de Calle 83,4.804311,-75.747447,estimated
+e0331,Avenida Circunvalar con Calle 9,4.808120,-75.686885,estimated
+e0332,Carrera 12 Bis con Calle 5,4.808300,-75.683246,estimated
+e0333,Carrera 12 Bis con Calle 9,4.808939,-75.686227,estimated
+e0334,Avenida Simón Bolívar con Avenida del Ferrocarril,4.821210,-75.684770,estimated
+e0335,Glorieta Makro con Calle 15,4.824542,-75.685357,estimated
+e0336,Avenida del Ferrocarril con Calle 17A,4.826773,-75.683966,estimated
+e0337,Carrera 10 con Calle 20,4.829682,-75.681928,estimated
+e0338,Avenida del Ferrocarril con Calle 24,4.831428,-75.681054,estimated
+e0339,Calle 23 con Carrera 7,4.832975,-75.683370,estimated
+e0340,Transversal 8 cerca de Carrera 7A,4.833604,-75.682687,estimated
+e0341,Transversal 8 cerca de Diagonal 20,4.834545,-75.686656,estimated
+e0342,Carrera 2 con Calle 19B,4.833993,-75.689124,estimated
+e0343,Calle 19 con Calle 18,4.834505,-75.690955,estimated
+e0344,Calle 14 con Carrera 3B,4.830324,-75.691558,estimated
+e0345,Calle 14 - El Limonar,4.831860,-75.692079,estimated
+e0346,Calle 19 con Calle 18,4.834473,-75.691297,estimated
+e0347,Variante Romelia - El Pollo con Calle 19,4.836157,-75.692797,estimated
+e0348,Variante Romelia - El Pollo con Vía la Unión,4.835592,-75.695379,estimated
+e0349,Calle 69 con Carrera 19E,4.844693,-75.657904,estimated
+e0350,Calle 43 con Carrera 15,4.837324,-75.669761,estimated
+e0351,Calle 38 con Carrera 14,4.836325,-75.671775,estimated
+e0352,Calle 37 con Carrera 11,4.837604,-75.673795,estimated
+e0353,Calle 34 con Carrera 10A,4.837394,-75.675056,estimated
+e0354,Calle 15 con Carrera 9,4.825476,-75.686587,estimated
+e0355,Calle 15 - Conjunto Residencial Bambú,4.827742,-75.689102,estimated
+e0356,Calle 15 - La Macarena,4.826767,-75.688247,estimated
+e0357,Glorieta Makro con Calle 15,4.824797,-75.685832,estimated
+e0358,Barrio Cola de Gurre,4.822010,-75.687315,estimated
+e0359,Avenida del Río con Calle 12,4.817891,-75.687256,estimated
+e0360,Avenida del Río con Calle 15,4.818909,-75.690177,estimated
+e0361,Avenida del Río con Calle 19,4.820346,-75.693454,estimated
+e0362,Avenida del Río con Calle 23,4.820345,-75.696848,estimated
+e0363,Avenida del Río con Calle 27,4.821562,-75.700086,estimated
+e0364,Avenida del Río cerca de Carrera 2,4.821725,-75.709288,estimated
+e0365,Avenida de las Américas con Glorieta Corales,4.800004,-75.742957,estimated
+e0366,Avenida de la Independencia con Calle 76B,4.799238,-75.738581,estimated
+e0367,Carrera 23 con Carrera 23 Bis,4.801510,-75.744797,estimated
+e0368,Calle 78 con Carrera 24,4.801189,-75.742866,estimated
+e0369,El Cardal,4.791894,-75.733471,estimated
+e0370,Glorieta Corales con Avenida de las Américas,4.800196,-75.742742,estimated
+e0371,Avenida del Río con Calle 27,4.821533,-75.700311,estimated
+e0372,Avenida del Río con Calle 23,4.820329,-75.697074,estimated
+e0373,Avenida del Río con Calle 19,4.820239,-75.693657,estimated
+e0374,Avenida del Río con Calle 15,4.818868,-75.690402,estimated
+e0375,Avenida del Río con Carrera 3,4.818072,-75.687726,estimated
+e0376,Calle 15 cerca de Carrera 9,4.826205,-75.687575,estimated
+e0377,Calle 15 - Conjunto Residencial Zapan,4.827918,-75.689864,estimated
+e0378,Calle 15 - Prosocial,4.826300,-75.687783,estimated
+e0379,Diagonal 26 con Avenida del Ferrocarril,4.831929,-75.680398,estimated
+e0380,Diagonal 25A con Transversal 8,4.834727,-75.681811,estimated
+e0381,Calle 35 con Carrera 11A,4.836818,-75.674034,estimated
+e0382,Carrera 21 con Calle 35B,4.832319,-75.670610,estimated
+e0383,Avenida Simón Bolívar con Calle 56,4.840544,-75.664782,estimated
+e0384,Barrio Frailes,4.811829,-75.661730,estimated
+e0385,Calle 8 cerca de Diagonal 25,4.812748,-75.658836,estimated
+e0386,Diagonal 25 con Calle 21,4.814886,-75.658925,estimated
+e0387,Calle 8 - Diana Turbay,4.812515,-75.659554,estimated
+e0388,Diagonal 25 - La Floresta,4.817897,-75.660168,estimated
+e0389,Diagonal 25 - Las Violetas,4.822565,-75.663121,estimated
+e0390,Diagonal 25 - Villas de la Pradera,4.824498,-75.665006,estimated
+e0391,Diagonal 25 - Bonanza de la Pradera,4.825879,-75.667873,estimated
+e0392,Carrera 20 con Calle 22,4.826435,-75.677245,estimated
+e0393,El Jardín,4.805372,-75.718828,estimated
+e0394,Avenida Paralela Norte - Consota,4.803264,-75.719068,estimated
+e0395,Carrera 28B - Iglesia Sinaí,4.801607,-75.721546,estimated
+e0396,Carrera 38 - Parroquia Nuestra Señora de la Candelaria,4.802367,-75.727059,estimated
+e0397,Carrera 34A cerca de Carrera 32,4.800672,-75.733140,estimated
+e0398,Calle 74C con Carrera 36A,4.798496,-75.733029,estimated
+e0399,Calle 76 con Carrera 39,4.795099,-75.730873,estimated
+e0400,Calle 76 con Carrera 42,4.792805,-75.729747,estimated
+e0401,Calle 80 cerca de Carrera 37B,4.794901,-75.733604,estimated
+e0402,Calle 80 cerca de Carrera 41A,4.793123,-75.731056,estimated
+e0403,Calle 80 D cerca de Carrera 42,4.790967,-75.730084,estimated
+e0404,Perla del Otún,4.789986,-75.729435,estimated
+e0405,Carrera 42 con Calle 80 B,4.791978,-75.730451,estimated
+e0406,Calle 76 con Carrera 40A,4.794164,-75.730881,estimated
+e0407,Carrera 31 con Calle 75,4.801165,-75.736047,estimated
+e0408,Dorado II,4.801897,-75.718554,estimated
+e0409,Avenida Paralela Norte - Arco Iris de la Cola,4.803793,-75.718052,estimated
+e0410,Carrera 21 con Avenida Santa Mónica,4.823858,-75.677612,estimated
+e0411,Diagonal 25 - Bonanza de la Pradera,4.826668,-75.668619,estimated
+e0412,Diagonal 25 - Los Lagos,4.824981,-75.666143,estimated
+e0413,Diagonal 25 - Las Violetas,4.823127,-75.663514,estimated
+e0414,Diagonal 25 - La Floresta,4.818045,-75.660348,estimated
+e0415,Diagonal 25 con Calle 21,4.815029,-75.659102,estimated
+e0416,Calle 8 cerca de Diagonal 25,4.812901,-75.658668,estimated
+e0417,Carrera 24 con Calle 15 Este,4.793435,-75.669810,estimated
+e0418,Avenida Santander con Calle 2E,4.809465,-75.678257,estimated
+e0419,Carrera 11 con Calle 3,4.809795,-75.681059,estimated
+e0420,Carrera 12 con Calle 2B,4.808856,-75.680941,estimated
+e0421,Avenida Circunvalar con Calle 13,4.808540,-75.689902,estimated
+e0422,Carrera 18 con Calle 11,4.804278,-75.689654,estimated
+e0423,La Fogata parrilla bar,4.800467,-75.708998,estimated
+e0424,Calle 33 con Carrera 35,4.793954,-75.710974,estimated
+e0425,Carrera 37B con Calle 70,4.793306,-75.714966,estimated
+e0426,Calle 70 - Mirador de Bella Sardi,4.794140,-75.718140,estimated
+e0427,Avenida los 2500 con Carrera 44,4.792960,-75.727910,estimated
+e0428,Carrera 44 con Calle 76,4.792291,-75.728944,estimated
+e0429,Calle 76 con Carrera 42,4.792640,-75.729595,estimated
+e0430,Calle 74C con Carrera 34A,4.799551,-75.733694,estimated
+e0431,Calle 70 - Ebano,4.794698,-75.719093,estimated
+e0432,Calle 32 con Carrera 30,4.799919,-75.705534,estimated
+e0433,Cafetal poblado,4.800803,-75.707671,estimated
+e0434,Carrera 24 cerca de Calle 28B,4.803719,-75.703036,estimated
+e0435,Carrera 18 con Calle 22 Bis,4.805190,-75.698314,estimated
+e0436,Carrera 19 con Calle 11,4.803602,-75.689771,estimated
+e0437,Calle 14 cerca de Calle 13,4.800648,-75.691525,estimated
+e0438,Calle 14 con Carrera 15 Bis,4.806987,-75.690773,estimated
+e0439,Calle 2E con Carrera 12,4.808575,-75.678323,estimated
+e0440,Calle 2 con Carrera 10,4.810378,-75.680207,estimated
+e0441,Avenida Santander con Carrera 11,4.809371,-75.678482,estimated
+e0442,Calle 15 Este con Carrera 24,4.793603,-75.669720,estimated
+e0443,Autopista del Café con Calle 80,4.856352,-75.655517,estimated
+e0444,Avenida del Ferrocarril con Variante Romelia - El Pollo,4.849383,-75.666321,estimated
+e0445,Calle 66 con Variante Romelia - El Pollo,4.848630,-75.665084,estimated
+e0446,Carrera 12 cerca de Carrera 13,4.846633,-75.665829,estimated
+e0447,Carrera 12 con Carrera 10B,4.845218,-75.669057,estimated
+e0448,Calle 15 - La Macarena,4.827545,-75.691996,estimated
+e0449,Barrio La Macarena,4.825174,-75.690483,estimated
+e0450,Calle 9 - Cola de Gurre,4.822777,-75.691112,estimated
+e0451,Calle 9 cerca de Transversal 5,4.823476,-75.693946,estimated
+e0452,Calle 9 cerca de Diagonal 12,4.824126,-75.696622,estimated
+e0453,Calle 9 - Vallarta,4.824474,-75.700698,estimated
+e0454,Calle 9 - Vallarta,4.824325,-75.703515,estimated
+e0455,Calle 9 - Las Vegas,4.823837,-75.706907,estimated
+e0456,Barrio El Prado,4.822580,-75.711137,estimated
+e0457,Barrio Byron Gaviria,4.821545,-75.714186,estimated
+e0458,Avenida de la Independencia con Calle 71,4.803584,-75.737230,estimated
+e0459,Calle 80 cerca de Carrera 44,4.790485,-75.729411,estimated
+e0460,Calle 80 B cerca de Carrera 44,4.791267,-75.729535,estimated
+e0461,Carrera 39 con Calle 74,4.796581,-75.730543,estimated
+e0462,Calle 74A con Carrera 36C,4.798220,-75.732553,estimated
+e0463,Calle 71 con Carrera 27 Bis,4.803434,-75.737533,estimated
+e0464,Avenida de la Independencia cerca de Carrera 34,4.805686,-75.732494,estimated
+e0465,Barrio Byron Gaviria,4.822117,-75.712879,estimated
+e0466,Carrera 10 Oeste - Las Vegas,4.823173,-75.710313,estimated
+e0467,Calle 9 - Las Vegas,4.824208,-75.708484,estimated
+e0468,Calle 9 - La Esperanza,4.823903,-75.705740,estimated
+e0469,Calle 9 - Vallarta,4.824255,-75.702741,estimated
+e0470,Calle 9 - Vallarta,4.824207,-75.699514,estimated
+e0471,Calle 9 cerca de Transversal 5,4.824045,-75.696364,estimated
+e0472,Calle 9 - Restaurante Golosos,4.823038,-75.692754,estimated
+e0473,Calle 9 - Cola de Gurre,4.823226,-75.690073,estimated
+e0474,Conjunto Residencial Teka,4.825797,-75.691205,estimated
+e0475,Calle 15 - Conjunto Residencial Zapan,4.827818,-75.690646,estimated
+e0476,Transversal 9 con Diagonal 27A,4.833752,-75.680278,estimated
+e0477,Avenida del Ferrocarril con Calle 31,4.836279,-75.677325,estimated
+e0478,Carrera 12 cerca de Carrera 13,4.846492,-75.666418,estimated
+e0479,Autopista del Café cerca de Calle 76,4.853018,-75.657121,estimated
+e0480,Barrio Camilo Mejía Duque,4.811850,-75.662051,estimated
+e0481,Calle 8 - Santiago Londoño,4.809963,-75.663520,estimated
+e0482,Calle 8 - Kennedy,4.810441,-75.668747,estimated
+e0483,Calle 8 - Kennedy,4.811136,-75.670667,estimated
+e0484,Calle 8 - San Gregorio,4.813452,-75.673058,estimated
+e0485,Calle 8 con Carrera 25,4.815966,-75.678055,estimated
+e0486,Calle 9 con Carrera 18,4.819253,-75.681301,estimated
+e0487,Calle 9 con Carrera 16B,4.821258,-75.683309,estimated
+e0488,Transversal 22 con Carrera 23,4.806666,-75.739287,estimated
+e0489,Carrera 26 con Calle 70,4.804755,-75.737726,estimated
+e0490,Calle 75C con Carrera 25C,4.800303,-75.740963,estimated
+e0491,Calle 86 cerca de Carrera 38A,4.791190,-75.736207,estimated
+e0492,Carrera 39 cerca de Carrera 40,4.788926,-75.735098,estimated
+e0493,Carrera 40 cerca de Variante Condina,4.786084,-75.734693,estimated
+e0494,Variante Condina - El Congolo,4.785574,-75.737378,estimated
+e0495,Variante Condina - Nuevo Sol,4.786883,-75.739866,estimated
+e0496,Calle 9 con Carrera 17,4.820288,-75.682424,estimated
+e0497,Calle 8 con Carrera 27,4.815442,-75.677546,estimated
+e0498,Calle 8 cerca de Carrera 30,4.814162,-75.674476,estimated
+e0499,Calle 8 - Kennedy,4.811800,-75.671927,estimated
+e0500,Calle 8 - Kennedy,4.810453,-75.668961,estimated
+e0501,Calle 8 - Santiago Londoño,4.809758,-75.663622,estimated
+e0502,Guardería,4.791469,-75.685319,estimated
+e0503,Barrio La Parcela,4.793438,-75.684228,estimated
+e0504,Barrio La Parcela,4.796107,-75.685036,estimated
+e0505,Pinares Alto,4.799387,-75.684014,estimated
+e0506,Primavera,4.801646,-75.684955,estimated
+e0507,Avenida Juan B. Gutiérrez con Calle 9,4.801928,-75.685928,estimated
+e0508,Carrera 23 con Calle 82B,4.802618,-75.747033,estimated
+e0509,Calle 78 con Avenida de las Américas,4.800613,-75.742819,estimated
+e0510,Calle 82 con Carrera 37,4.792795,-75.735040,estimated
+e0511,Carrera 23 con Calle 82B,4.802508,-75.746848,estimated
+e0512,Calle 3A con Calle 3,4.808512,-75.681405,estimated
+e0513,Avenida Juan B. Gutiérrez cerca de Calle 9,4.802117,-75.685800,estimated
+e0514,Primavera,4.801716,-75.685171,estimated
+e0515,Calle 3 - Pinares Alto,4.799613,-75.684049,estimated
+e0516,Barrio La Parcela,4.796146,-75.685097,estimated
+e0517,La Cielito Parque Residencial,4.793662,-75.684274,estimated
+e0518,Diagonal 25 cerca de Calle 35A,4.827757,-75.669095,estimated
+e0519,Barrio Frailes,4.812368,-75.661057,estimated
+e0520,Calle 8 - Frailes,4.811657,-75.660959,estimated
+e0521,Calle 9 con Carrera 16B,4.820851,-75.682907,estimated
+e0522,La Divisa,4.804506,-75.728176,estimated
+e0523,Calle 66a con Avenida de la Independencia,4.805796,-75.731236,estimated
+e0524,Calle 38 con Carrera 8,4.815948,-75.710138,estimated
+e0525,Carrera 5 con Calle 37,4.818066,-75.709211,estimated
+e0526,Carrera 5 con Calle 34,4.817745,-75.706331,estimated
+e0527,Carrera 3 con Calle 32 Bis,4.819284,-75.704818,estimated
+e0528,Carrera 3 con Calle 28,4.818906,-75.701461,estimated
+e0529,Calle 26 con Carrera 4 Bis,4.817593,-75.699849,estimated
+e0530,Carrera 5 con Calle 13,4.815774,-75.689081,estimated
+e0531,Calle 8 con Carrera 17,4.819468,-75.684304,estimated
+e0532,Calle 9 con Carrera 17A,4.819694,-75.681851,estimated
+e0533,Calle 8 - Frailes,4.811056,-75.661513,estimated
+e0534,Calle 43 con Carrera 22,4.834471,-75.665801,estimated
+e0535,Carrera 23 con Calle 42,4.833496,-75.666588,estimated
+e0536,Carrera 19a con Avenida Santa Mónica,4.824160,-75.679463,estimated
+e0537,Delicias El Portal,4.823834,-75.682268,estimated
+e0538,Carrera 18 con Calle 10,4.820051,-75.681147,estimated
+e0539,Calle 8 con Carrera 19A,4.818308,-75.681531,estimated
+e0540,Carrera 17 con Calle 8,4.819448,-75.684122,estimated
+e0541,Comuna Olímpica,4.805547,-75.754307,estimated
+e0542,Carrera 8 con Calle 42 Bis,4.816250,-75.714240,estimated
+e0543,Calle 41 con Carrera 9 Bis,4.814762,-75.712864,estimated
+e0544,Calle 37 con Carrera 22A,4.832599,-75.669123,estimated
+e0545,Diagonal 46 con Carrera 22,4.833668,-75.667047,estimated
+e0546,Calle 44 con Carrera 22,4.834781,-75.665341,estimated
+e0547,Vía a Villasantana - Kennedy,4.805822,-75.671335,estimated
+e0548,Calle 4 con Carrera 10,4.810611,-75.681946,estimated
+e0549,Calle 3 con Carrera 12 Bis,4.808381,-75.681219,estimated
+e0550,Carrera 11 cerca de Carrera 17B,4.813311,-75.716063,estimated
+e0551,Carrera 14 con Calle 13,4.807731,-75.689992,estimated
+e0552,Calle 3 con Carrera 10,4.810508,-75.681037,estimated
+e0553,Carrera 4 con Transversal 72,4.860812,-75.661185,estimated
+e0554,Transversal 10 cerca de Calle 80,4.857943,-75.657129,estimated
+e0555,Calle 41 con Carrera 12,4.838699,-75.672628,estimated
+e0556,Calle 41 con Carrera 15A,4.836246,-75.670419,estimated
+e0557,Calle 35 con Carrera 21,4.832093,-75.671407,estimated
+e0558,Barrio Los Heroes,4.815284,-75.674320,estimated
+e0559,Mirador de la Sultana,4.817105,-75.674438,estimated
+e0560,Barrio Sultana,4.818773,-75.674233,estimated
+e0561,Calle 23 con Calle 23 Bis,4.824292,-75.674468,estimated
+e0562,Calle 23 con Carrera 20,4.826668,-75.676838,estimated
+e0563,Calle 10 con Carrera 18,4.819814,-75.681050,estimated
+e0564,Calle 20 con Carrera 21,4.824458,-75.676918,estimated
+e0565,Carrera 21C con Calle 11A,4.820044,-75.679592,estimated
+e0566,Calle 9 con Carrera 16,4.821555,-75.683896,estimated
+e0567,Avenida la Pradera con Avenida Simón Bolívar,4.828184,-75.680401,estimated
+e0568,Avenida Simón Bolívar cerca de Carrera 21,4.831301,-75.676302,estimated
+e0569,Carrera 21 con Calle 32,4.831592,-75.673658,estimated
+e0570,Avenida Simón Bolívar con Calle 37,4.835155,-75.670595,estimated
+e0571,Transversal 8 con Diagonal 76,4.858520,-75.659027,estimated
+e0572,Calle 72 con Carrera 18,4.849243,-75.657173,estimated
+e0573,Calle 73 con Carrera 20,4.850300,-75.654273,estimated
+e0574,Calle 73 con Carrera 16H,4.850054,-75.655673,estimated
+e0575,Carrera 18 con Diagonal 17A,4.848666,-75.658347,estimated
+e0576,Carrera 19 con Calle 70,4.846298,-75.658511,estimated
+e0577,Carrera 18 con Diagonal 17B,4.848717,-75.657915,estimated
+e0578,Calle 9 - San Angel Plaza Comercial,4.823515,-75.688226,estimated
+e0579,Antigua entrada Parque industrial con Calle 2,4.821550,-75.715771,estimated
+e0580,Antigua entrada Parque industrial cerca de Vía nueva Parque industrial,4.820908,-75.718517,estimated
+e0581,Antigua entrada Parque industrial cerca de Vía nueva Parque industrial,4.820855,-75.721168,estimated
+e0582,Antigua entrada Parque industrial cerca de Variante Romelia - El Pollo,4.822537,-75.722336,estimated
+e0583,Calle 59 con Carrera 5,4.821443,-75.727148,estimated
+e0584,Vía nueva Parque industrial,4.819469,-75.722241,estimated
+e0585,Vía nueva Parque industrial con Carrera 2,4.819447,-75.716550,estimated
+e0586,Avenida del Ferrocarril con Diagonal 25,4.831676,-75.680530,estimated
+e0587,Carrera 18 con Calle 72,4.849034,-75.656922,estimated
+e0588,Carrera 19 con Calle 73B,4.850886,-75.655113,estimated
+e0589,Calle 73 con Avenida Simón Bolívar,4.850495,-75.658477,estimated
+e0590,Transversal 8 con Diagonal 76,4.858616,-75.658822,estimated
+e0591,Vía Gaitán - Tienda Gaitán,4.799039,-75.655092,estimated
+e0592,Carrera 12 - Gaitán,4.799352,-75.657077,estimated
+e0593,Carrera 12 con Calle 18,4.801329,-75.661166,estimated
+e0594,Barrio Kennedy,4.806281,-75.668056,estimated
+e0595,Carrera 9 con Calle 5,4.811703,-75.682528,estimated
+e0596,Carrera 9 con Calle 13,4.812432,-75.689250,estimated
+e0597,Calle 71 con Carrera 27,4.803789,-75.737704,estimated
+e0598,Avenida Santander con Calle 8E,4.807610,-75.672282,estimated
+e0599,Barrio Kennedy,4.805845,-75.667004,estimated
+e0600,Carrera 12 - La Angarilla,4.802746,-75.663304,estimated
+e0601,Carrera 12 con Calle 18,4.801129,-75.660794,estimated
+e0602,Carrera 12 - Altos del Otún,4.799391,-75.657302,estimated
+e0603,Avenida la Pradera con Carrera 21A,4.824050,-75.675698,estimated
+e0604,Barrio El Balso,4.813650,-75.680237,estimated
+e0605,Calle 1 con Carrera 8,4.811781,-75.677997,estimated
+e0606,Carrera 17 con Calle 11,4.804874,-75.689332,estimated
+e0607,Calle 9 con Carrera 18,4.803583,-75.686256,estimated
+e0608,Calle 11 - Pinares de San Martín,4.800046,-75.688722,estimated
+e0609,Carrera 17 con Calle 8,4.804129,-75.685368,estimated
+e0610,Carrera 17 con Calle 11,4.804910,-75.689050,estimated
+e0611,Calle 2E con Carrera 7B,4.810918,-75.676871,estimated
+e0612,Carrera 7B con Calle 2,4.812725,-75.678407,estimated
+e0613,Carrera 5 con Calle 3B,4.813948,-75.680517,estimated
+e0614,Carrera 19 con Calle 70C,4.846688,-75.657971,estimated
+e0615,Carrera 19 con Calle 72A,4.848374,-75.655383,estimated
+e0616,Carrera 16G con Calle 72,4.849201,-75.656759,estimated
+e0617,Barrio Frailes,4.812068,-75.661230,estimated
+e0618,La Playita,4.812280,-75.656884,estimated
+e0619,La Playita,4.812528,-75.657134,estimated
+e0620,Calle 18 con Avenida Simón Bolívar,4.826148,-75.681946,estimated
+e0621,Calle 26 con Carrera 7,4.815442,-75.700090,estimated
+e0622,Calle 25 Bis con Carrera 15,4.808603,-75.700246,estimated
+e0623,Carrera 15 Bis con Calle 28,4.808058,-75.702479,estimated
+e0624,Carrera 15 con Calle 28,4.808298,-75.702703,estimated
+e0625,Calle 25 Bis con Carrera 15 Bis,4.807943,-75.700521,estimated
+e0626,Avenida de las Américas con Avenida 10,4.808207,-75.709506,estimated
+e0627,San Nicolás,4.804379,-75.702732,estimated
+e0628,Calle 20 con Carrera 20,4.803762,-75.696309,estimated
+e0629,Carrera 15 con Calle 22,4.808196,-75.697408,estimated
+e0630,Calle 25 con Carrera 14,4.809288,-75.699939,estimated
+e0631,Calle 25 con Carrera 11,4.811777,-75.699591,estimated
+e0632,Calle 25 con Carrera 7,4.815159,-75.699208,estimated
+e0633,La Playita,4.812621,-75.657342,estimated
+e0634,Carrera 17 cerca de Calle 20E,4.800165,-75.664494,estimated
+e0635,Carrera 10A con Calle 34,4.837544,-75.675113,estimated
+e0636,Carrera 17 con Calle 17 Bis Este,4.802073,-75.666762,estimated
+e0637,Calle 33 con Carrera 33,4.795118,-75.710301,estimated
+e0638,Barrio Puerta de Abacanto,4.793769,-75.701276,estimated
+e0639,El Rocío,4.786692,-75.699226,estimated
+e0640,El Rocío,4.780929,-75.695666,estimated
+e0641,Calle 8 - El Columpio Parrilla,4.821026,-75.688032,estimated
+e0642,Calle 9 - Cola de Gurre,4.823225,-75.689635,estimated
+e0643,Barrio La Graciela,4.829909,-75.696253,estimated
+e0644,Vía El Estanquillo cerca de Variante Romelia - El Pollo,4.832452,-75.698433,estimated
+e0645,La Graciela,4.828520,-75.696554,estimated
+e0646,Calle 17 con Carrera 21 Bis,4.802153,-75.695967,estimated
+e0647,Vía Pereira Armenia - Motel Atlantis,4.782516,-75.695609,estimated
+e0648,El Rocío,4.782237,-75.696563,estimated
+e0649,El Rocío,4.790767,-75.700374,estimated
+e0650,Boston,4.797290,-75.703280,estimated
+e0651,Calle 34 con Carrera 36A,4.793211,-75.711949,estimated
+e0652,Carrera 23 con Calle 18 Bis,4.799304,-75.696349,estimated
+e0653,Vía Pereira Armenia con Calle 17,4.800557,-75.694248,estimated
+e0654,Calle 27 con Carrera 12,4.811139,-75.701343,estimated
+e0655,Carrera 21 con Calle 21 Bis,4.802962,-75.697628,estimated
+e0656,Vía Combia con Calle 63 bis,4.822243,-75.732153,estimated
+e0657,Barrio Byron Gaviria,4.819016,-75.715054,estimated
+e0658,Carrera 10 con Calle 7,4.810981,-75.684522,estimated
+e0659,Carrera 10 con Calle 3,4.810597,-75.681172,estimated
+e0660,Carrera 17 con Calle 17 Bis Este,4.802026,-75.666539,estimated
+e0661,Carrera 9 con Carrera 6 Bis,4.812216,-75.686796,estimated
+e0662,Carrera 12 con Calle 30 Bis,4.811798,-75.704177,estimated
+e0663,Carrera 12 con Calle 33 Bis,4.812910,-75.706606,estimated
+e0664,Carrera 3 con Calle 59,4.823998,-75.726557,estimated
+e0665,Calle 16 Bis con Carrera 27,4.797351,-75.693151,estimated
+e0666,El meson Español,4.797695,-75.692308,estimated
+e0667,Calle 14 cerca de Carrera 27,4.797578,-75.691857,estimated
+e0668,Carrera 9 cerca de Calle 17,4.826748,-75.685457,estimated
+e0669,Calle 17 cerca de Carrera 3,4.828762,-75.687147,estimated
+e0670,Carrera 4A con Calle 17,4.830324,-75.689059,estimated
+e0671,Calle 32 con Carrera 7,4.837661,-75.677530,estimated
+e0672,Polideportivo El Bohío,4.834474,-75.684375,estimated
+e0673,Carrera 4A con Calle 17,4.830246,-75.689058,estimated
+e0674,Calle 17 cerca de Carrera 3,4.828766,-75.687373,estimated
+e0675,Avenida del Ferrocarril con Avenida Simón Bolívar,4.821570,-75.685472,estimated
+e0676,Avenida Simón Bolívar con Calle 4,4.818257,-75.686001,estimated
+e0677,Avenida del Ferrocarril con Carrera 5,4.815574,-75.686928,estimated
+e0678,Carrera 7 con Calle 14,4.814207,-75.689920,estimated
+e0679,Calle 14 con Carrera 14,4.807972,-75.690773,estimated
+e0680,Calle 14 con Carrera 18,4.804594,-75.691181,estimated
+e0681,Calle 17 cerca de Carrera 23,4.800046,-75.693913,estimated
+e0682,Calle 12 cerca de Calle 11,4.796694,-75.690385,estimated
+e0683,Calle 14 cerca de Calle 13,4.800872,-75.691635,estimated
+e0684,Calle 60 con Carrera 3,4.823686,-75.728493,estimated
+e0685,Avenida del Río con Carrera 5,4.817900,-75.715450,estimated
+e0686,Carrera 11 con Calle 6,4.810082,-75.683558,estimated
+e0687,Avenida 10 Juegos con Avenida 10,4.809903,-75.712281,estimated
+e0688,Calle 8 con Carrera 12,4.809522,-75.685473,estimated
+e0689,Carrera 12 con Calle 5,4.809087,-75.683042,estimated
+e0690,Avenida la Pradera con Calle 20,4.823337,-75.675177,estimated
+e0691,Calle 21 cerca de Carrera 24,4.822624,-75.672675,estimated
+e0692,Calle 21 cerca de Carrera 28a,4.819847,-75.671154,estimated
+e0693,Calle 21 - Mirador De La Pradera,4.817987,-75.668753,estimated
+e0694,Calle 21 - Saturno,4.817263,-75.665144,estimated
+e0695,Calle 21 - Lara Bonilla,4.816310,-75.661661,estimated
+e0696,Calle 21 - Restaurante Las Cardonas,4.817160,-75.664416,estimated
+e0697,Calle 21 - Olaya Herrera,4.817957,-75.668527,estimated
+e0698,Calle 21 - Lara Bonilla,4.816653,-75.662384,estimated
+e0699,Calle 21 - Saturno,4.817647,-75.667587,estimated
+e0700,Calle 21 - Conjunto Residencial La Castilla,4.819114,-75.670587,estimated
+e0701,Calle 21 cerca de Transversal 24A,4.822036,-75.672243,estimated
+e0702,Calle 21 con Carrera 11,4.811398,-75.696246,estimated
+e0703,Calle 27 con Carrera 3A Bis,4.818298,-75.700536,estimated
+e0704,Calle 25 con Carrera 2,4.819378,-75.698719,estimated
+e0705,Carrera 2 con Calle 29,4.819883,-75.701978,estimated
+e0706,Calle 31 con Avenida del Río,4.821481,-75.703594,estimated
+e0707,Calle 9 cerca de Diagonal 9,4.824115,-75.698021,estimated
+e0708,Barrio Byron Gaviria,4.820833,-75.711623,estimated
+e0709,Calle 34 con Carrera 2,4.820460,-75.706309,estimated
+e0710,Carrera 19 con Calle 24,4.805004,-75.699799,estimated
+e0711,Carrera 12 - Gaitán,4.800449,-75.658878,estimated
+e0712,Carrera 4 con Avenida del Río,4.819239,-75.711086,estimated
+e0713,Carrera 5 con Calle 59,4.821351,-75.727018,estimated
+e0714,Carrera 4 cerca de Calle 63,4.823204,-75.730583,estimated
+e0715,Calle 60 con Carrera 4,4.823043,-75.728676,estimated
+e0716,Calle 63 con Carrera 4,4.823756,-75.731497,estimated
+e0717,Barrio Byron Gaviria,4.819534,-75.713098,estimated
+e0718,Avenida del Río con Carrera 3 Bis,4.820029,-75.710414,estimated
+e0719,Carrera 3 con Calle 36,4.819646,-75.708181,estimated
+e0720,Barrio El Limonar,4.831735,-75.691783,estimated
+e0721,Vía nueva Parque industrial con Carrera 3,4.819348,-75.716341,estimated
+e0722,Vía nueva Parque industrial cerca de Antigua entrada Parque industrial,4.819691,-75.722315,estimated
+e0723,Carrera 4 con Calle 60,4.822910,-75.728772,estimated
+e0724,Carrera 21 con Calle 25,4.826308,-75.675201,estimated
+e0725,Avenida del Ferrocarril cerca de Calle 22A,4.829964,-75.682001,estimated
+e0726,Calle 20 con Carrera 8A,4.829663,-75.684125,estimated
+e0727,Calle 20 con Carrera 5,4.831500,-75.686475,estimated
+e0728,Carrera 2C con Calle 19B,4.833184,-75.688490,estimated
+e0729,Carrera 2 con Calle 18,4.833095,-75.690432,estimated
+e0730,Calle 3E con Avenida Santander,4.809088,-75.677441,estimated
+e0731,Carrera 8B con Calle 2,4.811848,-75.678748,estimated
+e0732,Carrera 5 con Carrera 21,4.814622,-75.682836,estimated
+e0733,Calle 28 con Carrera 7,4.815643,-75.701766,estimated
+e0734,Calle 28 con Carrera 10 Bis,4.812681,-75.702107,estimated
+e0735,Vía Pereira - Marsella cerca de Carrera 5,4.816669,-75.718391,estimated
+e0736,Vía Pereira - Marsella cerca de Calle 50,4.817164,-75.721388,estimated
+e0737,Vía Pereira - Marsella - Rincón Del Café,4.816894,-75.724531,estimated
+e0738,Vía Pereira - Marsella - Rincón Del Café,4.817060,-75.727531,estimated
+e0739,Vía Pereira - Marsella - Rincón Del Café,4.816881,-75.730416,estimated
+e0740,Vía Pereira - Marsella - Rincón Del Café,4.817450,-75.733482,estimated
+e0741,Vía Pereira - Marsella - Comuna del Café,4.818498,-75.736306,estimated
+e0742,Variante Romelia - El Pollo cerca de Vía Pereira - Marsella,4.819527,-75.739053,estimated
+e0743,Variante Romelia - El Pollo con Vía Pereira - Marsella,4.819655,-75.738679,estimated
+e0744,Vía Pereira - Marsella - Comuna del Café,4.818234,-75.736007,estimated
+e0745,Vía Pereira - Marsella - Rincón Del Café,4.817391,-75.733116,estimated
+e0746,Vía Pereira - Marsella cerca de Avenida 30 de Agosto,4.816672,-75.730071,estimated
+e0747,Vía Pereira - Marsella cerca de Avenida 30 de Agosto,4.816944,-75.727160,estimated
+e0748,Vía Pereira - Marsella - Rincón Del Café,4.816844,-75.724136,estimated
+e0749,Vía Pereira - Marsella con Calle 50,4.817116,-75.720995,estimated
+e0750,Vía Pereira - Marsella cerca de Carrera 5,4.816375,-75.718125,estimated
+e0751,Vía El Estanquillo - El Estanquillo,4.833968,-75.698521,estimated
+e0752,Avenida del Ferrocarril con Calle 19A,4.828239,-75.683195,estimated
+e0753,Avenida 30 de Agosto - Rincón Del Café,4.814010,-75.731324,estimated
+e0754,Avenida 30 de Agosto con Calle 43,4.814585,-75.714719,estimated
+e0755,Avenida 30 de Agosto cerca de Carrera 12,4.815537,-75.717557,estimated
+e0756,Avenida 10 con Calle 36A,4.808744,-75.710601,estimated
+e0757,Carrera 14 con Calle 12,4.807704,-75.689137,estimated
+e0758,Barrio Cola de Gurre,4.820543,-75.686480,estimated
+e0759,Avenida del Ferrocarril con Carrera 11,4.810542,-75.688736,estimated
+e0760,Calle 8 con Carrera 11,4.810362,-75.685373,estimated
+e0761,Avenida del Ferrocarril con Calle 11,4.814916,-75.687001,estimated
+e0762,Avenida Simón Bolívar con Calle 4,4.818162,-75.685865,estimated
+e0763,Calle 32 con Avenida del Ferrocarril,4.837095,-75.676738,estimated
+e0764,Carrera 7 con Transversal 7,4.836977,-75.678249,estimated
+e0765,Carrera 29 cerca de Calle 18 Bis,4.797248,-75.696824,estimated
+e0766,Barrio Puerta de Abacanto,4.797198,-75.696944,estimated
+e0767,Avenida del Ferrocarril cerca de Transversal 9,4.832860,-75.679782,estimated
+e0768,Calle 63 con Carrera 5,4.822261,-75.731760,estimated
+e0769,Calle 31 con Carrera 1,4.821011,-75.703693,estimated
+e0770,Carrera 2 con Calle 34,4.820371,-75.706168,estimated
+e0771,Calle 14 con Carrera 15 Bis,4.807081,-75.690895,estimated
+e0772,Barrio Byron Gaviria,4.819589,-75.712877,estimated
+e0773,Mundo Nuevo,4.790073,-75.686526,estimated
+e0774,Carrera 30 cerca de Calle 12,4.793617,-75.690868,estimated
+e0775,Barrio Vallarta,4.824609,-75.699977,estimated
+e0776,Calle 2 - Byron Gaviria,4.821214,-75.712641,estimated
+e0777,Carrera 2 con Calle 37,4.820653,-75.708961,estimated
+e0778,Carrera 29 con Calle 12,4.794606,-75.692135,estimated
+e0779,Avenida 30 de Agosto cerca de Calle 63,4.813489,-75.732706,estimated
+e0780,Barrio Rincón Del Café,4.816254,-75.731040,estimated
+e0781,Barrio Rincón Del Café,4.815959,-75.734126,estimated
+e0782,Comuna del Café,4.816448,-75.736399,estimated
+e0783,"Banco de bogota, Servibanca ATM",4.816183,-75.736742,estimated
+e0784,Barrio Rincón Del Café,4.816003,-75.730113,estimated
+e0785,Calle 17 con Calle 16,4.802476,-75.693930,estimated
+e0786,Barrio Rincón Del Café,4.816035,-75.729435,estimated
+e0787,Barrio Rincón Del Café,4.815796,-75.733253,estimated
+e0788,Barrio Rincón Del Café,4.815828,-75.729705,estimated
+o10287759987,Avenida Circunvalar con Calle 13,4.808462,-75.689642,osm
+o10289522396,Avenida Circunvalar con Calle 6,4.806593,-75.684082,osm
+o10289545844,Avenida Circunvalar con Avenida Juan B. Gutiérrez,4.806448,-75.682337,osm
+o1947974056,Avenida Circunvalar con Calle 3 Bis,4.807130,-75.681339,osm
+o1947984615,Avenida Circunvalar con Calle 3,4.807922,-75.680902,osm
+o5364207532,Vía Pereira Armenia con Calle 18,4.795426,-75.695334,osm
+o5376162379,Carrera 12 con Calle 17,4.810308,-75.693317,osm
+o5432436298,Vía Pereira Armenia con Vía Los Bohios - La Curva,4.756604,-75.677484,osm
+o5432436299,Vía Pereira Armenia - Control Terminal Pereira,4.755196,-75.676129,osm

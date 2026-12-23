@@ -1,0 +1,5 @@
+pattern_id,service_id,departure_time
+tpc-26A,weekday,06:15:00
+tpc-26A,weekday,07:15:00
+tpc-26A,weekday,17:18:00
+tpc-26A,weekday,18:15:00

@@ -1,29 +1,38 @@
 # GTFS Pereira
 
-ColombiaTransit research for public transport in Pereira, Dosquebradas and La Virginia (Área Metropolitana Centro Occidente, AMCO), Risaralda, Colombia.
+GTFS feed for public transport in Pereira, Dosquebradas and La Virginia in Risaralda, Colombia: Megabús with its feeders, the Megacable and the city buses (*transporte público colectivo*).
 
-## Scope
+**Download:** https://github.com/ColombiaTransit/gtfs-pereira/releases/latest/download/gtfs-pereira.zip
 
-1. Megabús trunk buses and feeders (Cuba, Dosquebradas and associated services).
-2. Megacable aerial gondola (GTFS route_type 6).
-3. Conventional urban/metropolitan collective buses (TPC), with separately verified operator/route allocations.
+This feed is unofficial. Megabús is shown as it runs now, after the earthquake of 10 August 2026. The city buses follow the itineraries and headways authorised by the AMCO. All passing times are estimates. The [release notes](https://github.com/ColombiaTransit/gtfs-pereira/releases/latest) list all routes and assumptions.
 
-The official Megabús catalogue lists 43 entries including three trunk services and Megacable. The count is a website inventory, not evidence that every service currently operates. Operations have changed following the August 10, 2026 earthquake. Keep nominal routes and effective service/recovery status separate; do not generate or publish a current passenger timetable from historical geometry alone.
+## Sources
 
-## Initial sources
+- **Busae**, the passenger information system of Megabús: stops of Megabús, the feeders and the Megacable. Used with permission.
+- **Área Metropolitana Centro Occidente (AMCO):** itineraries and headways of the city buses, from resolutions of 2021 to 2025.
+- **OpenStreetMap:** streets, crossings and place names. © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright).
 
-- Official catalogue: https://megabus.gov.co/rutas/
-- Older route descriptions: https://archivo.megabus.gov.co/index.php/servicios/rutas
-- UPIT transport GIS: https://gis.upit.gov.co/wa_server/rest/services/Transporte/Masivo/MapServer (Pereira layers 72 stations, 73 routes).
-- Conventional services: AMCO route authorizations and operator information.
+## Building and releasing
 
-Timezone America/Bogota. A validated 39-feeder research draft is available as CI artifact. The new nominal full-system workflow adds three troncales and Megacable (43 routes total); current operational service and source redistribution permission remain unverified. Estimated schedules and source geometry are documented, not a public passenger timetable.
+```sh
+pip install 'holidays>=0.60,<1'
+python scripts/build_gtfs.py
+```
 
-Research started 2026-12-12.
+This writes `build/gtfs-pereira.zip` from the tables in `data/`. The calendar covers three months from the build date; use `--start` for another date. [PROVENANCE.md](data/PROVENANCE.md) describes every table and how it was made.
 
-## Public TPC GTFS release
+*Build and validate GTFS* does the same with tests and the MobilityData validator. *Release GTFS* publishes the feed when the data or scripts change on `main`, and every month to extend the calendar. The download address stays the same.
 
-- [Pereira TPC release 2026-12-13](https://github.com/ColombiaTransit/gtfs-pereira/releases/tag/tpc-2026-12-13)
-- [GTFS ZIP](https://github.com/ColombiaTransit/gtfs-pereira/releases/download/tpc-2026-12-13/gtfs-pereira-tpc.zip)
+## Research
 
-Community-produced TPC dataset: 41 routes, 42 scheduled shapes, 203 stops, 7 operators, valid 2026-12-13 to 2027-03-12. Zero MobilityData v8.0.1 errors and warnings. The project maintainer authorizes publication; this does not establish that the estimates are actual operator schedules. See [source attribution and limitations](research/tpc-release-2026-12-13.md). Megabús and Megacable are separate from this release.
+- [Itineraries of the city buses](research/amco_itineraries.csv), read from the resolutions
+- [Headways of the city buses](research/amco_headways.csv), with the resolution
+
+The full research of December 2026 is in the [history](https://github.com/ColombiaTransit/gtfs-pereira/tree/b6b6954).
+
+## Next steps
+
+- Put Ruta 2 and the normal Ruta 3 back when Megabús reopens them.
+- Replace the provisional headways of Megabús and the feeders by a count of the buses.
+- Find the detours of the city buses in the centre.
+- Add the variants of the city buses with fixed departure times.
