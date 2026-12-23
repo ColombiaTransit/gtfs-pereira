@@ -1,0 +1,44 @@
+pattern_id,route,from,to,resolution
+tpc-2-monserrate,2,Monserrate,Playa Rica,179 de 2024
+tpc-8-monserrate,8,Monserrate,Jardín II,2209 de 2022
+tpc-25-monserrate,25,Monserrate,Montelíbano,2209 de 2022
+tpc-36-remanso,36,Comuna del Café,El Remanso,2209 de 2022
+tpc-3A,3A,La Romelia - El Pollo,Ciudadela Gonzalo Vallejo,179 de 2024
+tpc-17A,17A,Molivento,UTP,227 de 2024
+tpc-39A,39A,El Bosque,Montelíbano,451 de 2024
+tpc-6-llano-grande,6,Altos de Llano Grande,Franciscanas,159 de 2021
+tpc-15-llano-grande,15,Gaitán Bajo,Altos de Llano Grande,159 de 2021
+tpc-29-llano-grande,29,Mercasa,Altos de Llano Grande,159 de 2021
+tpc-32-llano-grande,32,Quintas del Campestre,Altos de Llano Grande,159 de 2021
+tpc-13-aeropuerto,13,El Estanquillo,Gilberto Peláez,179 de 2024
+tpc-42-pinares,42,Gaitán Bajo,Montelíbano,159 de 2021
+tpc-38A,38A,Los Pinos,UTP,227 de 2024
+tpc-44-san-jose,44,Los Molinos,San José de las Villas,266 de 2024
+tpc-4-centro,4,Samaria I,Centro,159 de 2021
+tpc-23-centro,23,Samaria I,Centro,227 de 2024
+tpc-31-esperanza-galicia,31,Samaria I,Esperanza Galicia,159 de 2021
+tpc-37-esperanza-galicia,37,Playa Rica,Esperanza Galicia,227 de 2024
+tpc-27-azufral,27,La Virginia,Azufral,227 de 2022
+tpc-16A,16A,Los Pinos,Frailes,179 de 2024
+tpc-43A,43A,Frailes,El Cóngolo,179 de 2024
+tpc-6-julita,6,Altos de Llano Grande,La Julita,159 de 2021
+tpc-13-hospital-mental,13,El Estanquillo,Hospital Mental,179 de 2024
+tpc-14-el-manzano,14,Villa Carola,El Manzano,227 de 2024
+tpc-14-alegrias,14,Los Pinos,Alegrías,227 de 2024
+tpc-14-montelargo,14,Los Pinos,Montelargo,227 de 2024
+tpc-24-combia,24,Los Pinos,Crucero de Combia,159 de 2021
+tpc-24-campestre,24,Los Pinos,Altos de Llano Grande,159 de 2021
+tpc-28-gaitan,28,La Romelia,Gaitán Bajo,227 de 2024
+tpc-33-guacari,33,La Romelia,Guacarí,159 de 2021
+tpc-31-jordan,31,El Jordán,Parque Consotá,159 de 2021
+tpc-35-el-retiro,35,El Remanso,El Retiro,560 de 2025
+tpc-35-el-gurrio,35,El Remanso,El Gurrio,560 de 2025
+tpc-35-tres-puertas,35,El Remanso,Tres Puertas,560 de 2025
+tpc-35-la-palmilla,35,El Remanso,La Palmilla,560 de 2025
+tpc-37-estacion-villegas,37,Playa Rica,Estación Villegas,227 de 2024
+tpc-39-montelargo,39,El Bosque,Montelargo,451 de 2024
+tpc-44-caimalito,44,Los Molinos,La Virginia,266 de 2024
+tpc-44-caimalito-r,44,La Virginia,Los Molinos,266 de 2024
+tpc-32-san-marino,32,San Marino,El Limonar,159 de 2021
+tpc-32-la-bodega,32,La Bodega,El Limonar,159 de 2021
+tpc-27-el-cairo,27,UTP,El Cairo,227 de 2022

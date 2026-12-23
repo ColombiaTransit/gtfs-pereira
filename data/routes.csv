@@ -39,7 +39,13 @@ tpc-38,transperla,38,Los Pinos - La Julita,3,,tpc,"AMCO, Resolución 560 de 2025
 tpc-39,servilujo,39,El Bosque - Montelíbano,3,,tpc,"AMCO, Resolución 451 de 2024"
 tpc-42,superbuses,42,Gaitán Bajo - Montelíbano,3,,tpc,"AMCO, Resolución 159 de 2021"
 tpc-43,canarte,43,Frailes - Villanova,3,,tpc,"AMCO, Resolución 179 de 2024"
-tpc-44,pereiranas,44,Los Molinos - Expofuturo,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-44,pereiranas,44,Los Molinos - Expofuturo,3,,tpc,"AMCO, Resolución 266 de 2024"
+tpc-3A,canarte,3A,El Estanquillo - Ciudadela Gonzalo Vallejo,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-17A,canarte,17A,Molivento - San Nicolás - UTP,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-39A,servilujo,39A,El Bosque - Batará - Montelíbano,3,,tpc,"AMCO, Resolución 451 de 2024"
+tpc-38A,transperla,38A,Los Pinos - Avenida del Ferrocarril - UTP,3,,tpc,"AMCO, Resolución 227 de 2024"
+tpc-16A,pereiranas,16A,Los Pinos - Santa Isabel - Frailes - Montebonito,3,,tpc,"AMCO, Resolución 179 de 2024"
+tpc-43A,canarte,43A,Frailes - El Cóngolo,3,,tpc,"AMCO, Resolución 179 de 2024"
 mb-r1,megabus,R1,Ruta 1: Cuba - Dosquebradas,3,D7262B,trunk,Busae
 mb-r3,megabus,R3,Ruta 3: Cuba - Parque Olaya,3,F39200,trunk,Busae
 mb-centro,megabus,RC,Ruta Centro: Parque Olaya - Centro,3,6A3D9A,trunk,Busae
