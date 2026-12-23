@@ -1,0 +1,33 @@
+name: Temporary source export
+on:
+  push:
+    branches: [add-route-variants]
+    paths: ['.github/workflows/tmp-export.yml']
+permissions:
+  contents: read
+jobs:
+  osm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - env:
+          OVERPASS_URL: ${{ vars.OVERPASS_URL || vars.API_OVERPASS }}
+        run: |
+          url="${OVERPASS_URL%/}"; case "$url" in */interpreter) ;; *) url="$url/interpreter";; esac
+          b='4.65,-75.96,4.97,-75.55'
+          printf '[out:json][timeout:170];way["highway"~"^(motorway|trunk|primary|secondary|tertiary|unclassified|residential|living_street|service|road|track|pedestrian|busway|motorway_link|trunk_link|primary_link|secondary_link|tertiary_link)$"](%s);out geom;' "$b" > q1
+          printf '[out:json][timeout:120];(nwr["place"]["name"](%s);nwr["highway"="bus_stop"](%s);nwr["public_transport"](%s);nwr["aerialway"](%s);nwr["name"]["amenity"](%s);nwr["name"]["shop"~"mall|supermarket"](%s);nwr["name"]["leisure"~"stadium|park|sports_centre"](%s);nwr["name"]["landuse"="residential"](%s););out center;' "$b" "$b" "$b" "$b" "$b" "$b" "$b" "$b" > q2
+          printf '[out:json][timeout:120];(relation["route"~"bus|aerialway"](%s);way["aerialway"](%s););out geom;' "$b" "$b" > q3
+          for i in 1 2 3; do curl -sS --fail-with-body --retry 3 --max-time 200 --data-urlencode "data@q$i" "$url" -o o$i.json; done
+          python3 - <<'PY'
+          import json,lzma,base64
+          a,b,c=(json.load(open(f'o{i}.json')) for i in (1,2,3));assert not a.get('remark');r=[]
+          for e in a['elements']:
+              t=e['tags'];h=t['highway'];o=t.get('oneway','');o=-1 if o=='-1' else 1 if o in('yes','1','true') or t.get('junction')=='roundabout' or h=='motorway' else 0
+              g=[[round(p['lat']*1e5),round(p['lon']*1e5)] for p in e['geometry']];d=[g[0]]+[[y[0]-x[0],y[1]-x[1]] for x,y in zip(g,g[1:])]
+              r.append([h,o,t.get('name',''),t.get('ref',''),t.get('oneway:bus',t.get('oneway:psv','')),[x for p in d for x in p]])
+          s=[[e['type'],e['id'],*[round(e.get('center',e)[k],6) for k in ('lat','lon')],{k:v for k,v in e['tags'].items() if k in('name','ref','highway','place','public_transport','amenity','shop','leisure','landuse','aerialway','operator','network')}] for e in b['elements'] if 'lat' in e or 'center' in e]
+          rr=[[e['type'],e['id'],e['tags'],[[m['role'],m['type'],m['ref'],[[p['lat'],p['lon']] for p in m.get('geometry',[]) if p] or [[m.get('lat'),m.get('lon')]]] for m in e.get('members',[])],[[p['lat'],p['lon']] for p in e.get('geometry',[])]] for e in c['elements']]
+          t=base64.b64encode(lzma.compress(json.dumps([r,s,rr],separators=(',',':')).encode(),preset=9)).decode();print('LEN',len(r),len(s),len(rr),len(t))
+          for i in range(0,len(t),4000):print('B64:'+t[i:i+4000])
+          PY
