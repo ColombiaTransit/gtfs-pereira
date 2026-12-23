@@ -29,14 +29,14 @@ jobs:
                   if m:out.append((html.unescape(m[-1][0]),re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',it)))))
               return t,out
           B='https://www.amco.gov.co/documentos/'
-          want=[('2021:159',[B+'226/10-octubre-2021/',B+'226/10-octubre-2021/?genPagDocs=2',B+'226/10-octubre-2021/?genPagDocs=3'],r'\b159\b',(11,56)),
+          want=[('2021:159',[B+'226/10-octubre-2021/',B+'226/10-octubre-2021/?genPagDocs=2',B+'226/10-octubre-2021/?genPagDocs=3'],r'\b159\b|No\.? 33 ',(11,56)),
                 ('2024:179',[B+'503/4abril/'],r'\b179\b',(14,38)),('2024:227',[B+'504/5mayo/'],r'\b227\b',(8,23)),
                 ('2024:451',[B+'509/10octubre/',B+'509/10octubre/?genPagDocs=2'],r'\b451\b',(16,19)),('2025:560',[B+'678/11noviembre/',B+'678/11noviembre/?genPagDocs=2'],r'\b560\b',(6,13))]
           t=get(B+'266/gacetas-metropolitanas-2022/').decode('utf-8','ignore')
           sub=sorted(set(re.findall(r'https://www.amco.gov.co/documentos/\d+/[a-z0-9-]*2022/?',t)));print(sub,flush=True)
           sub=[x+q for x in sub if '266/' not in x for q in('','?genPagDocs=2')]
           want+=[('2022:227',sub,r'\b227\b',(8,24)),('2022:2209',sub,r'\b2209\b',(8,24))]
-          cache={}
+          cache={};z0=1
           for act,pages,rx,(a,b) in want:
               n=0
               for u in pages:
@@ -45,7 +45,14 @@ jobs:
                       if re.search(rx,txt) and n<2 and link not in cache:
                           cache[link]=1;n+=1;print('=DOC',act,u,txt[:300],flush=True)
                           d=get(urllib.parse.urljoin(B,link));open('d.pdf','wb').write(d);print(len(d),d[:5],flush=True)
-                          if d[:4]!=b'%PDF':continue
+                          if d[:4]!=b'%PDF':
+                              h=d.decode('utf-8','ignore');cand=[html.unescape(x) for x in re.findall(r'(?:src|href|data|file|url)["\' ]*[=:]["\' ]*([^"\'<> ]+)',h) if re.search('pdf|descarg|loader',x,re.I)]
+                              if z0:print(h[:3000]);z0=0
+                              print('CAND',cand[:12],flush=True)
+                              for c in cand+[link.replace('visorpdf','descargar').replace('&pdf=1','')]:
+                                  d=get(urllib.parse.urljoin('https://www.amco.gov.co/',c))
+                                  if d[:4]==b'%PDF':open('d.pdf','wb').write(d);print('PDF via',c);break
+                              else:continue
                           for f in glob.glob('p-*'):os.remove(f)
                           subprocess.run(['pdftoppm','-r','200','-gray','-f',str(a),'-l',str(b),'d.pdf','p'])
                           fs=sorted(glob.glob('p-*'))
