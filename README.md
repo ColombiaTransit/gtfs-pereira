@@ -35,4 +35,4 @@ The full research of December 2026 is in the [history](https://github.com/Colomb
 - Put Ruta 2 and the normal Ruta 3 back when Megabús reopens them.
 - Replace the provisional headways of Megabús and the feeders by a count of the buses.
 - Find the detours of the city buses in the centre.
-- Add the variants of the city buses with fixed departure times.
+- Find El Gurrio, Río Barbas and La Suecia on the map, and the outward times to San Marino and La Bodega.

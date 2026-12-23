@@ -23,6 +23,7 @@ a137,Calle 25 con Carrera 21,4.802887,-75.699655,amco
 a148,Avenida 30 de Agosto cerca de Vía Pereira - Marsella,4.815626,-75.729527,amco
 a15,Carrera 9 con Calle 8,4.811967,-75.684832,amco
 a158,Vía Cerritos la Virginia,4.879149,-75.870586,amco
+a159,Paradero,4.882517,-75.870177,amco
 a162,Calle 8 con Carrera 9,4.895546,-75.881704,amco
 a175,Avenida de las Américas con Calle 68,4.806820,-75.736777,amco
 a178,Avenida Santander con Carrera 12,4.807951,-75.674755,amco
@@ -1801,6 +1802,299 @@ e0785,Calle 17 con Calle 16,4.802476,-75.693930,estimated
 e0786,Barrio Rincón Del Café,4.816035,-75.729435,estimated
 e0787,Barrio Rincón Del Café,4.815796,-75.733253,estimated
 e0788,Barrio Rincón Del Café,4.815828,-75.729705,estimated
+e0789,Barrio Pinares de San Martín,4.800732,-75.686378,estimated
+e0790,Calle 19 con Carrera 12A,4.904815,-75.879381,estimated
+e0791,La Virginia,4.906554,-75.877412,estimated
+e0792,Coconí,4.908939,-75.875274,estimated
+e0793,Coconí,4.910299,-75.872316,estimated
+e0794,Coconí,4.911876,-75.870174,estimated
+e0795,Coconí,4.915294,-75.868383,estimated
+e0796,Variante de La Virginia - Coconí,4.918126,-75.867097,estimated
+e0797,Coconí,4.921896,-75.865731,estimated
+e0798,Paradero,4.924457,-75.864853,estimated
+e0799,Paradero,4.927604,-75.863930,estimated
+e0800,Paradero,4.930876,-75.863004,estimated
+e0801,El Cairo,4.933496,-75.862240,estimated
+e0802,El Cairo,4.935420,-75.860020,estimated
+e0803,El Cairo,4.934333,-75.857165,estimated
+e0804,El Cairo,4.934027,-75.854478,estimated
+e0805,El Cairo,4.934447,-75.852088,estimated
+e0806,El Cairo,4.934928,-75.849034,estimated
+e0807,El Cairo,4.934527,-75.852087,estimated
+e0808,El Cairo,4.934108,-75.854467,estimated
+e0809,El Cairo,4.934384,-75.857103,estimated
+e0810,El Cairo,4.935492,-75.859986,estimated
+e0811,El Cairo,4.933724,-75.862247,estimated
+e0812,Paradero,4.931384,-75.862935,estimated
+e0813,Paradero,4.928109,-75.863857,estimated
+e0814,Paradero,4.924962,-75.864780,estimated
+e0815,Coconí,4.922124,-75.865725,estimated
+e0816,Variante de La Virginia - Coconí,4.918354,-75.867099,estimated
+e0817,Coconí,4.915763,-75.868184,estimated
+e0818,Coconí,4.912979,-75.869886,estimated
+e0819,Coconí,4.910556,-75.872038,estimated
+e0820,Coconí,4.909165,-75.874969,estimated
+e0821,Coconí,4.906908,-75.877275,estimated
+e0822,Calle 19 cerca de Carrera 12A,4.904835,-75.878939,estimated
+e0823,Calle 19 con Carrera 9A,4.905195,-75.882529,estimated
+e0824,Variante Condina - La Granja,4.744678,-75.670899,estimated
+e0825,Variante Condina,4.746954,-75.680120,estimated
+e0826,Variante Condina,4.748016,-75.687922,estimated
+e0827,Variante Condina,4.751928,-75.696568,estimated
+e0828,Variante Condina,4.758626,-75.703035,estimated
+e0829,Variante Condina,4.765329,-75.706971,estimated
+e0830,Variante Condina - Cañaveral,4.773066,-75.711465,estimated
+e0831,Variante Condina - Cañaveral,4.779570,-75.717046,estimated
+e0832,Rancho Familiar,4.758340,-75.717455,estimated
+e0833,Rancho Familiar,4.758177,-75.717541,estimated
+e0834,Cañaveral,4.770436,-75.718081,estimated
+e0835,Variante Condina - Cañaveral,4.780656,-75.718374,estimated
+e0836,Variante Condina - Cañaveral,4.774077,-75.712194,estimated
+e0837,Variante Condina,4.765509,-75.707111,estimated
+e0838,Variante Condina,4.758815,-75.703164,estimated
+e0839,Variante Condina,4.751708,-75.696392,estimated
+e0840,Variante Condina,4.747944,-75.688138,estimated
+e0841,Variante Condina - Alegrias,4.746601,-75.678890,estimated
+e0842,Variante Condina - La Granja,4.744511,-75.669932,estimated
+e0843,Transversal 10 cerca de Calle 70,4.855493,-75.661772,estimated
+e0844,Barrio La Floresta,4.861466,-75.655823,estimated
+e0845,Barrio Galaxia,4.859214,-75.656867,estimated
+e0846,Autopista del Café - El Rocío,4.737568,-75.653654,estimated
+e0847,Autopista del Café,4.736221,-75.645213,estimated
+e0848,Autopista del Café - Laguneta,4.731564,-75.638178,estimated
+e0849,Autopista del Café - Laguneta,4.726784,-75.632439,estimated
+e0850,Autopista del Café,4.722248,-75.624708,estimated
+e0851,Autopista del Café,4.716137,-75.620710,estimated
+e0852,Autopista del Café - El Manzano,4.712158,-75.614810,estimated
+e0853,Autopista del Café cerca de Vía El Manzano - La Florida,4.710237,-75.608219,estimated
+e0854,Autopista del Café - El Manzano,4.707715,-75.604083,estimated
+e0855,Autopista del Café - El Manzano,4.709258,-75.610227,estimated
+e0856,Autopista del Café - El Manzano,4.714665,-75.614754,estimated
+e0857,Autopista del Café,4.716988,-75.622659,estimated
+e0858,Autopista del Café,4.723935,-75.626873,estimated
+e0859,Autopista del Café - Laguneta,4.727428,-75.634484,estimated
+e0860,Autopista del Café - Laguneta,4.733131,-75.639787,estimated
+e0861,Autopista del Café,4.737171,-75.647045,estimated
+e0862,Autopista del Café con Calle 70,4.852002,-75.661176,estimated
+e0863,Transversal 10 cerca de Diagonal 72,4.855889,-75.660943,estimated
+e0864,Barrio La Floresta,4.859676,-75.657063,estimated
+e0865,Autopista del Café - Vereda El Jordan,4.738236,-75.655111,estimated
+e0866,Autopista del Café - El Rocío,4.738167,-75.655474,estimated
+e0867,Avenida de las Américas cerca de Glorieta Corales,4.799668,-75.743806,estimated
+e0868,Vía a Galicia,4.811520,-75.789400,estimated
+e0869,Carrera 11 con Calle 41,4.812747,-75.713473,estimated
+e0870,Avenida de las Américas con Calle 70 Bis,4.805357,-75.738611,estimated
+e0871,Montelíbano,4.789094,-75.727167,estimated
+e0872,Barrio Villa del Carmen,4.787345,-75.726104,estimated
+e0873,Calle 86 - Villa del Carmen,4.783621,-75.723313,estimated
+e0874,Calle 86 con Variante Condina,4.781930,-75.720250,estimated
+e0875,Variante Condina cerca de Calle 86,4.781498,-75.721292,estimated
+e0876,Variante Condina con Calle 86,4.781577,-75.720235,estimated
+e0877,Barrio Villa del Carmen,4.787216,-75.725566,estimated
+e0878,Barrio Villa del Carmen,4.789546,-75.726923,estimated
+e0879,Avenida de la Independencia con Calle 70,4.803120,-75.737144,estimated
+e0880,Variante Condina con Vía La Graminea,4.746344,-75.677217,estimated
+e0881,Vía Pereira Armenia - Restaurante y Panadería,4.749309,-75.666207,estimated
+e0882,Vía Pereira Armenia - Jardín Escolar Sagrados Corazones Pereira,4.749717,-75.667374,estimated
+e0883,La Granja,4.747699,-75.665932,estimated
+e0884,La Granja,4.745583,-75.668230,estimated
+e0885,La Mina,4.790161,-75.671888,estimated
+e0886,Avenida de las Américas con Calle 72b,4.803872,-75.740109,estimated
+e0887,Vía Pereira Alcalá - Morelia,4.771108,-75.764483,estimated
+e0888,Vía Pereira Alcalá,4.766819,-75.767897,estimated
+e0889,Vía Pereira Alcalá,4.762779,-75.771703,estimated
+e0890,Vía Pereira Alcalá,4.755734,-75.769252,estimated
+e0891,Vía Pereira Alcalá - El Contento,4.751476,-75.775867,estimated
+e0892,Vía Pereira Alcalá - Vereda El Aguacate,4.746896,-75.782051,estimated
+e0893,Vía Pereira Alcalá - La Estrella,4.739440,-75.781254,estimated
+e0894,Vía Pereira Alcalá - La Estrella,4.737523,-75.788658,estimated
+e0895,Vía Pereira Alcalá - El Jardín,4.730162,-75.792466,estimated
+e0896,Vía Pereira Alcalá - El Jardín,4.732607,-75.790640,estimated
+e0897,Vía Pereira Alcalá - La Estrella,4.737819,-75.785279,estimated
+e0898,Vía Pereira Alcalá - La Estrella,4.743925,-75.781603,estimated
+e0899,Vía Pereira Alcalá - Discoteca Punto Azul,4.748525,-75.778846,estimated
+e0900,Vía Pereira Alcalá - El Contento,4.751480,-75.771114,estimated
+e0901,Vía Pereira Alcalá,4.759172,-75.769777,estimated
+e0902,Vía Pereira Alcalá,4.764494,-75.768730,estimated
+e0903,Vía Pereira Alcalá - Morelia,4.767658,-75.765462,estimated
+e0904,Vía Pereira Alcalá - Morelia,4.772342,-75.763043,estimated
+e0905,Vía Pereira Alcalá - Morelia,4.775702,-75.756389,estimated
+e0906,Vía Pereira Alcalá - Nuevo Sol,4.784391,-75.747935,estimated
+e0907,Avenida del Ferrocarril con Calle 42A,4.841151,-75.673745,estimated
+e0908,Calle 42B con Avenida del Ferrocarril,4.841179,-75.673334,estimated
+e0909,Estación Villegas,4.800825,-75.828512,estimated
+e0910,Carrera 12 con Carrera 9 Bis,4.815417,-75.716750,estimated
+e0911,Carrera 10 con Calle 26,4.812777,-75.700062,estimated
+e0912,Barrio Esperanza Galicia,4.805348,-75.805568,estimated
+e0913,Vía El Retiro - Calle Larga,4.765330,-75.753283,estimated
+e0914,Vía Doña Sofia - El Retiro,4.760510,-75.741909,estimated
+e0915,Vía El Retiro - Calle Larga,4.764090,-75.751991,estimated
+e0916,Morelia,4.770334,-75.757015,estimated
+e0917,Calle 19B con Carrera 2C,4.833127,-75.688692,estimated
+e0918,Calle 20 con Carrera 5A,4.831100,-75.686270,estimated
+e0919,Calle 19C con Carrera 9,4.828946,-75.683338,estimated
+e0920,Variante Condina - Mirador de Batará,4.793274,-75.747522,estimated
+e0921,Calle 70B con Avenida de las Américas,4.805078,-75.738464,estimated
+e0922,Carrera 4 con Calle 20,4.831960,-75.687147,estimated
+e0923,La Virginia,4.908016,-75.890149,estimated
+e0924,La Virginia,4.902540,-75.884132,estimated
+e0925,La Virginia,4.903746,-75.884077,estimated
+e0926,Carrera 22 con Carrera 20A,4.887028,-75.869669,estimated
+e0927,Paradero,4.884112,-75.869889,estimated
+e0928,Caimalito,4.882136,-75.871631,estimated
+e0929,Caimalito,4.883592,-75.874167,estimated
+e0930,Caimalito,4.885621,-75.876739,estimated
+e0931,Caimalito,4.887625,-75.879330,estimated
+e0932,Caimalito,4.888885,-75.882406,estimated
+e0933,Caimalito,4.888055,-75.880444,estimated
+e0934,Caimalito,4.885707,-75.877331,estimated
+e0935,Caimalito,4.883671,-75.874765,estimated
+e0936,Caimalito,4.881055,-75.873092,estimated
+e0937,Paradero,4.856724,-75.862449,estimated
+e0938,Paradero,4.858239,-75.856408,estimated
+e0939,Paradero,4.852509,-75.850745,estimated
+e0940,Paradero,4.848137,-75.843955,estimated
+e0941,Paradero,4.844885,-75.836595,estimated
+e0942,Paradero,4.838508,-75.831388,estimated
+e0943,Paradero,4.836343,-75.824054,estimated
+e0944,Chambery,4.832483,-75.816401,estimated
+e0945,Paradero,4.825408,-75.813261,estimated
+e0946,Paradero,4.818235,-75.809380,estimated
+e0947,Carrera 9 con Calle 11,4.898189,-75.881264,estimated
+e0948,Esperanza Galicia,4.816376,-75.808005,estimated
+e0949,Paradero,4.825092,-75.812949,estimated
+e0950,Chambery,4.832377,-75.816199,estimated
+e0951,Paradero,4.836475,-75.823000,estimated
+e0952,Paradero,4.837989,-75.830907,estimated
+e0953,Paradero,4.843784,-75.835687,estimated
+e0954,Paradero,4.847923,-75.843545,estimated
+e0955,Paradero,4.852383,-75.850618,estimated
+e0956,Paradero,4.858274,-75.856203,estimated
+e0957,Paradero,4.856818,-75.862386,estimated
+e0958,Caimalito,4.880953,-75.872970,estimated
+e0959,Caimalito,4.883585,-75.874538,estimated
+e0960,Caimalito,4.885565,-75.877034,estimated
+e0961,Caimalito,4.888014,-75.880222,estimated
+e0962,Caimalito,4.886475,-75.877960,estimated
+e0963,Caimalito,4.884497,-75.875426,estimated
+e0964,Caimalito,4.882384,-75.873073,estimated
+e0965,Calle 12 con Carrera 7,4.898945,-75.883531,estimated
+e0966,Variante Condina - El Congolo,4.785211,-75.736760,estimated
+e0967,Vía Congolo - El Retiro - El Congolo,4.784219,-75.733226,estimated
+e0968,Variante Condina - El Congolo,4.784502,-75.728623,estimated
+e0969,Variante Condina - Villa del Carmen,4.784116,-75.727330,estimated
+e0970,Carrera 40 cerca de Variante Condina,4.785776,-75.734716,estimated
+e0971,Carrera 19A con Calle 8,4.818453,-75.681625,estimated
+e0972,Nuevo Sol,4.788239,-75.743869,estimated
+e0973,Nuevo Sol,4.787616,-75.747742,estimated
+e0974,Nuevo Sol,4.787935,-75.750066,estimated
+e0975,Nuevo Sol,4.788549,-75.753168,estimated
+e0976,Nueva Siria,4.788009,-75.755838,estimated
+e0977,Nueva Siria,4.787820,-75.758498,estimated
+e0978,Barrio Sabanitas condominio,4.788012,-75.761092,estimated
+e0979,Barrio Sabanitas condominio,4.788494,-75.764095,estimated
+e0980,Barrio Sabanitas condominio,4.789606,-75.767855,estimated
+e0981,Tres Puertas,4.789440,-75.769078,estimated
+e0982,Barrio Sabanitas condominio,4.789250,-75.765938,estimated
+e0983,Barrio Sabanitas condominio,4.788280,-75.763058,estimated
+e0984,Barrio Sabanitas condominio,4.787680,-75.760082,estimated
+e0985,Nueva Siria,4.787993,-75.757318,estimated
+e0986,Nueva Siria,4.787678,-75.754600,estimated
+e0987,Eca Aaico,4.788094,-75.751658,estimated
+e0988,Nuevo Sol,4.787494,-75.749104,estimated
+e0989,Nuevo Sol,4.787688,-75.746219,estimated
+e0990,Avenida Juan B. Gutiérrez - UTP,4.800181,-75.686914,estimated
+e0991,Parque recreodeportivo Altavista,4.794576,-75.744789,estimated
+e0992,Calle 86 - Guadalcanal,4.786719,-75.727830,estimated
+e0993,Calle 86 - Villa del Carmen,4.783168,-75.721555,estimated
+e0994,Calle 86 - Guadacanal,4.788034,-75.729696,estimated
+e0995,Carrera 39 con Calle 86,4.790562,-75.734635,estimated
+e0996,Restaurante Anyeluna,4.794576,-75.743412,estimated
+e0997,Calle 76 con Avenida de la Independencia,4.799181,-75.741900,estimated
+e0998,Avenida Juan B. Gutiérrez - UTP,4.799600,-75.686795,estimated
+e0999,Glorieta Condina con Avenida de las Américas,4.800555,-75.758734,estimated
+e1000,Avenida Los Colibríes - Parroquia Inmaculado Corazón De Maria,4.800196,-75.761082,estimated
+e1001,Barrio San José de las Villas I,4.801360,-75.764348,estimated
+e1002,Barrio San José de las Villas I,4.800281,-75.765254,estimated
+e1003,Barrio San José de las Villas I,4.798861,-75.768599,estimated
+e1004,Barrio San José de las Villas I,4.797150,-75.770335,estimated
+e1005,Barrio San José de las Villas III,4.795896,-75.772811,estimated
+e1006,Barrio San José de las Villas I,4.796976,-75.770349,estimated
+e1007,Barrio San José de las Villas I,4.799009,-75.768091,estimated
+e1008,Barrio San José de las Villas I,4.800151,-75.765441,estimated
+e1009,Avenida Los Colibríes - San José de las Villas I,4.800228,-75.762623,estimated
+e1010,Comuna Olímpica,4.803802,-75.758009,estimated
+e1011,Vía Combia con Vía Pereira - Marsella,4.821268,-75.740838,estimated
+e1012,Vía Pereira - Marsella con Vía Condomino Verde Oriente,4.818893,-75.747395,estimated
+e1013,Vía Pereira - Marsella con Vía la Siria,4.823002,-75.756149,estimated
+e1014,Vía Pereira - Marsella - Crucero de Combia,4.824512,-75.757033,estimated
+e1015,Vía Pereira - Marsella,4.819740,-75.749795,estimated
+e1016,Vía Pereira - Marsella,4.820275,-75.742264,estimated
+e1017,Carrera 2 cerca de Vía nueva Parque industrial,4.819343,-75.715153,estimated
+e1018,Transversal 8 con Diagonal 72,4.858146,-75.661111,estimated
+e1019,Avenida los 2500 con Carrera 43,4.793670,-75.728513,estimated
+e1020,Barrio Nuevo,4.833703,-75.682820,estimated
+e1021,Carrera 4 con Diagonal 12,4.825904,-75.696009,estimated
+e1022,Carrera 4 con Diagonal 11,4.826255,-75.696230,estimated
+e1023,Carrera 6 Bis con Calle 6,4.813663,-75.683562,estimated
+e1024,Carrera 6 Bis cerca de Calle 3B,4.813109,-75.681364,estimated
+e1025,Carrera 9 con Calle 1,4.811125,-75.678770,estimated
+e1026,Carrera 12 Bis con Calle 4,4.808069,-75.682119,estimated
+e1027,Carrera 18 con Calle 9,4.803453,-75.686353,estimated
+e1028,Carrera 12 con Carrera 10B,4.844994,-75.669949,estimated
+e1029,Calle 50 con Carrera 10,4.842848,-75.669928,estimated
+e1030,Calle 49 con Carrera 14,4.840638,-75.668678,estimated
+e1031,Calle 40 con Carrera 10B,4.838847,-75.673248,estimated
+e1032,Calle 24 con Carrera 19,4.827895,-75.677639,estimated
+e1033,Calle 25 con Carrera 20,4.827211,-75.676406,estimated
+e1034,Comuna del Café,4.820548,-75.738406,estimated
+e1035,Comuna del Café,4.817747,-75.741273,estimated
+e1036,Carrera 11 - Gamma IV,4.813946,-75.742220,estimated
+e1037,Carrera 11 - Gamma IV,4.812178,-75.744509,estimated
+e1038,Barrio Pinar de Gamma,4.811410,-75.747318,estimated
+e1039,Carrera 11 cerca de Avenida 30 de Agosto,4.810191,-75.749889,estimated
+e1040,Calle 83 con Carrera 14,4.807595,-75.748066,estimated
+e1041,Barrio Pinar de Gamma,4.811296,-75.747427,estimated
+e1042,Carrera 11 - Gamma IV,4.812074,-75.744550,estimated
+e1043,Carrera 11 - Gamma IV,4.813862,-75.742216,estimated
+e1044,Comuna del Café,4.817516,-75.741271,estimated
+e1045,Vía Pereira - Marsella con Variante Romelia - El Pollo,4.820522,-75.738548,estimated
+e1046,Luis Alberto Duque,4.822620,-75.737010,estimated
+e1047,Carrera 26 con Calle 14 Este,4.791487,-75.671557,estimated
+e1048,Carrera 19 con Calle 35B,4.833294,-75.671343,estimated
+e1049,Carrera 15 con Avenida Belalcázar,4.808346,-75.699271,estimated
+e1050,A Comer Pues,4.811438,-75.662949,estimated
+e1051,Avenida 30 de Agosto cerca de Carrera 11,4.809156,-75.749639,estimated
+e1052,Calle 94 con Carrera 19,4.805975,-75.757043,estimated
+e1053,Calle 94 - Birikaira,4.809146,-75.755301,estimated
+e1054,Central Mayorista de Alimentos Mercasa,4.806473,-75.765917,estimated
+e1055,Calle 35 con Carrera 3,4.819682,-75.707243,estimated
+e1056,Calle 11 - Hospital Universitario Clínica San Rafael,4.798686,-75.689192,estimated
+e1057,Calle 14 - Liceo La Gran Aventura,4.798812,-75.691875,estimated
+e1058,Calle 37 con Carrera 2 Bis,4.820120,-75.708849,estimated
+e1059,Calle 59 con Carrera 1,4.824943,-75.726545,estimated
+e1060,Avenida Santander cerca de Calle 3E,4.808732,-75.676943,estimated
+e1061,Vía Combia con Calle 63 bis,4.822175,-75.732178,estimated
+e1062,Calle 63 bis con Vía Combia,4.822313,-75.732157,estimated
+e1063,Avenida del Río con Calle 34,4.821989,-75.706479,estimated
+e1064,Calle 20 con Carrera 6,4.830864,-75.685862,estimated
+e1065,San Marino,4.848753,-75.786311,estimated
+e1066,Calle 14 cerca de Carrera 2,4.831101,-75.691925,estimated
+e1067,San Marino,4.841573,-75.785476,estimated
+e1068,Santander,4.839962,-75.778310,estimated
+e1069,Santander,4.839044,-75.772158,estimated
+e1070,Crucero de Combia,4.836817,-75.764151,estimated
+e1071,Crucero de Combia,4.832315,-75.758235,estimated
+e1072,Comuna del Café,4.816359,-75.735658,estimated
+e1073,Calle 14 con Avenida Belalcázar,4.805845,-75.691186,estimated
+e1074,Caimalito,4.882706,-75.886761,estimated
+e1075,Estación Azufral,4.881008,-75.891763,estimated
+e1076,Caimalito,4.884747,-75.883784,estimated
+e1077,Vía Rural La Bodega - La Bodega,4.856952,-75.758045,estimated
+e1078,La Bodega,4.849702,-75.761663,estimated
+e1079,Vía Pereira - Marsella,4.842147,-75.758819,estimated
+e1080,Vía Pereira - Marsella - Crucero de Combia,4.833218,-75.757006,estimated
+e1081,Calle 26 con Avenida Paralela,4.809522,-75.700281,estimated
 o10287759987,Avenida Circunvalar con Calle 13,4.808462,-75.689642,osm
 o10289522396,Avenida Circunvalar con Calle 6,4.806593,-75.684082,osm
 o10289545844,Avenida Circunvalar con Avenida Juan B. Gutiérrez,4.806448,-75.682337,osm
@@ -1810,3 +2104,5 @@ o5364207532,Vía Pereira Armenia con Calle 18,4.795426,-75.695334,osm
 o5376162379,Carrera 12 con Calle 17,4.810308,-75.693317,osm
 o5432436298,Vía Pereira Armenia con Vía Los Bohios - La Curva,4.756604,-75.677484,osm
 o5432436299,Vía Pereira Armenia - Control Terminal Pereira,4.755196,-75.676129,osm
+o627196714,Paradero de Bus,4.762786,-75.744914,osm
+o6513479473,Bahía de Descenso Alimentadores,4.804082,-75.738862,osm

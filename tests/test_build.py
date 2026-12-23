@@ -33,7 +33,7 @@ class FeedTests(unittest.TestCase):
         count = defaultdict(int)
         for kind in self.kind.values():
             count[kind] += 1
-        self.assertEqual(dict(count), {"tpc": 41, "feeder": 46, "trunk": 3, "cable": 1})
+        self.assertEqual(dict(count), {"tpc": 47, "feeder": 46, "trunk": 3, "cable": 1})
         self.assertEqual({s["stop_id"] for s in self.t["stop_times"]}, set(self.stops))
         self.assertEqual({t["route_id"] for t in self.t["trips"]}, set(self.kind))
         # Ruta 2 has been suspended since the earthquake.
@@ -43,10 +43,25 @@ class FeedTests(unittest.TestCase):
         with (ROOT / "research/amco_headways.csv").open(encoding="utf-8", newline="") as f:
             for r in csv.DictReader(f):
                 used = {int(x["headway_secs"]) // 60 for x in self.t["frequencies"] if x["trip_id"] == f"tpc-{r['route']}-weekday"}
+                share = 2 if r["shared_with_variant"] else 1  # Every other bus runs the variant.
                 if r["peak_min"]:
-                    self.assertEqual(used, {int(r["peak_min"]), int(r["offpeak_min"])}, r["route"])
-        times = sorted(s["departure_time"] for s in self.t["stop_times"] if s["trip_id"].startswith("tpc-26A") and s["stop_sequence"] == 1)
-        self.assertEqual(times, ["06:15:00", "07:15:00", "17:18:00", "18:15:00"])
+                    self.assertEqual(used, {share * int(r["peak_min"]), share * int(r["offpeak_min"])}, r["route"])
+
+    def test_fixed_departures(self):
+        first = {t["trip_id"]: "" for t in self.t["trips"]}
+        for s in self.t["stop_times"]:
+            if s["stop_sequence"] == 1:
+                first[s["trip_id"]] = s["departure_time"][:5]
+        times = lambda pid, day: sorted(first[t["trip_id"]] for t in self.t["trips"] if t["shape_id"] == pid and t["service_id"] == day)
+        self.assertEqual(times("tpc-26A", "weekday"), ["06:15", "07:15", "17:18", "18:15"])
+        self.assertEqual(times("tpc-35-tres-puertas-regreso", "weekday"), ["06:10", "07:00", "08:00", "12:06", "13:40", "17:15", "18:15", "19:20"])
+        self.assertEqual(times("tpc-44-caimalito", "saturday"), ["05:00", "07:00", "09:00", "11:00", "13:00", "15:00", "16:00", "17:00"])
+        self.assertEqual(times("tpc-14-montelargo-regreso", "sunday"), ["06:40", "13:30", "19:30"])
+
+    def test_variants(self):
+        names = {r["pattern_id"] for r in b.read("patterns")}
+        for r in b.read("variants"):
+            self.assertTrue({r["pattern_id"], r["pattern_id"] + "-regreso"} & names, r["pattern_id"])
 
     def beside(self, pid):
         line, i = self.lines[pid], 1
@@ -79,13 +94,15 @@ class FeedTests(unittest.TestCase):
                 self.assertNotEqual(a, c, (pid, a))
                 self.assertGreater(y - x, 0, (pid, a, c))
                 if pid.startswith("tpc"):
-                    self.assertLess(y - x, 1700, (pid, a, c))
+                    self.assertLess(y - x, 2700, (pid, a, c))
 
     def test_loops_change_their_destination_once(self):
         for pid, rows in self.rows.items():
             signs = [r["headsign"] for r in rows]
             changes = sum(x != y for x, y in zip(signs, signs[1:]))
-            self.assertEqual(changes, 1 if self.kind[rows[0]["route_id"]] in ("tpc", "feeder") else 0, pid)
+            one_way = self.kind[rows[0]["route_id"]] in ("trunk", "cable") or pid.endswith(("-ida", "-regreso")) or pid in (
+                "tpc-44-caimalito", "tpc-44-caimalito-r", "tpc-32-san-marino", "tpc-32-la-bodega")
+            self.assertEqual(changes, 0 if one_way else 1, pid)
 
     def test_city_buses_share_stops_with_feeders(self):
         by = lambda kinds: {s for pid, x in self.patterns.items() if self.kind[self.rows[pid][0]["route_id"]] in kinds for s, _ in x}
