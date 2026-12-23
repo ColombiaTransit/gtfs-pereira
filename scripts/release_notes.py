@@ -60,7 +60,7 @@ Valid from {day(info['feed_start_date'])} to {day(info['feed_end_date'])}. {len(
 
 ## Assumptions
 
-- **Headways of Megabús and the feeders:** counted, not published. See below.
+- **Headways of Megabús and the feeders:** provisional estimates. See below.
 - **Hours of Megabús:** 05:00-22:00, and from 05:30 on Sundays and public holidays. These are the normal hours. C24 only runs in the morning and the afternoon.
 - **Megacable:** a cabin every minute from 05:00 to 20:00. The feed cannot show that boarding is continuous.
 - **Hours of the city buses:** 05:00-22:00. The resolutions give no hours for most routes.

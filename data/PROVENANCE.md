@@ -2,7 +2,7 @@
 
 Made on 23 December 2026 from:
 
-- **Busae**, the passenger information system of Megabús, read on 23 December 2026: routes, stops in order, coordinates and rough lines of Megabús, the feeders and the Megacable, and the position of the buses during the day. Used with permission.
+- **Busae**, the passenger information system of Megabús, read on 23 December 2026: routes, stops in order, coordinates and rough lines of Megabús, the feeders and the Megacable. Used with permission.
 - **AMCO resolutions:** itineraries and headways of the city buses. The latest one per route counts: 159 of 2021, 227 and 2209 of 2022, 179, 227 and 451 of 2024 and 560 of 2025. They are scans, read with OCR. The result is in [amco_itineraries.csv](../research/amco_itineraries.csv) and [amco_headways.csv](../research/amco_headways.csv).
 - **AMCO stop inventory of 2021:** coordinates of stops, without names or direction.
 - **Municipal map of 2016** (POT Pereira): old lines of the city buses, used to choose between streets with the same name.

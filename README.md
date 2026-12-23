@@ -27,13 +27,12 @@ This writes `build/gtfs-pereira.zip` from the tables in `data/`. The calendar co
 
 - [Itineraries of the city buses](research/amco_itineraries.csv), read from the resolutions
 - [Headways of the city buses](research/amco_headways.csv), with the resolution
-- [Counts of Megabús buses](research/megabus_counts.csv) of 23 December 2026
 
 The full research of December 2026 is in the [history](https://github.com/ColombiaTransit/gtfs-pereira/tree/b6b6954).
 
 ## Next steps
 
 - Put Ruta 2 and the normal Ruta 3 back when Megabús reopens them.
-- Count the Megabús buses again on a normal weekday, a Saturday and a Sunday.
+- Replace the provisional headways of Megabús and the feeders by a count of the buses.
 - Find the detours of the city buses in the centre.
 - Add the variants of the city buses with fixed departure times.
