@@ -1,0 +1,66 @@
+name: Temporary bus count
+on:
+  push:
+    branches: [release/stable-feed]
+    paths: ['.github/workflows/tmp-count.yml']
+permissions:
+  contents: read
+jobs:
+  morning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env: {FROM: '09:58', TO: '15:35'}
+    steps: &steps
+      - run: |
+          cat > x.py <<'P'
+          import json,lzma,base64,time,os,datetime as d
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlencode
+          B='https://pereira.busae.com/service_v5/';N=lambda:d.datetime.now(d.timezone.utc)
+          def c(e,f):
+              time.sleep(.7)
+              try:
+                  with urlopen(Request(B+e,data=urlencode(f).encode(),headers={'User-Agent':'ColombiaTransit public transport research/1.0','Accept':'application/json'}),timeout=20) as r:return json.loads(r.read())
+              except Exception as x:return {'err':getattr(x,'code',type(x).__name__)}
+          def at(s):
+              h,m=map(int,s.split(':'));t=N().replace(hour=h,minute=m,second=0,microsecond=0);return t
+          start=N();a,z=at(os.environ['FROM']),at(os.environ['TO'])
+          if z<a:z+=d.timedelta(days=1)
+          while N()<a and (a-N()).total_seconds()<4*3600:time.sleep(20)
+          cat=c('line/get-nearby-lines',{'latitude':4.80435316,'longitude':-75.73949495,'lang':'es','company_id':''});P=[]
+          day=(N()-d.timedelta(hours=5)).date().isoformat()
+          for co in cat['data']:
+              if str(co['company_id'])=='4257':
+                  for l in co['lines']:
+                      for j in (c('line/get-line-timing',{'line_id':l['id'],'device_date':day,'lang':'es'}).get('data') or []):P.append((int(l['id']),int(j['journey_id'])))
+          print('PATRONEN',len(P),flush=True);O=[];ids={};bad=0
+          while N()<z:
+              t0=time.time();row=[N().strftime('%H:%M'),[]];tot=0;err=0
+              for l,j in P:
+                  r=c('line/synoptic-service',{'line_id':l,'journey_id':j});q=r.get('data')
+                  if 'err' in r:err+=1;row[1].append([j,'e']);continue
+                  if len(O)==0 and q and tot==0:print('VOORBEELD',sorted((q[0] if isinstance(q,list) else q).keys()),flush=True)
+                  b=[[ids.setdefault(str(x.get('bus_id')),len(ids)),x.get('stop_id')] for x in (q if isinstance(q,list) else [])];tot+=len(b)
+                  if b:row[1].append([j,b])
+              O.append(row);print(row[0],'bussen',tot,'fouten',err,flush=True)
+              bad=bad+1 if err>len(P)*.8 else 0
+              if bad>=3:print('GESTOPT na drie mislukte rondes');break
+              time.sleep(max(0,600-(time.time()-t0)))
+          b=base64.b64encode(lzma.compress(json.dumps(O).encode(),preset=9)).decode()
+          for i in range(0,len(b),4000):print('C64:'+b[i:i+4000])
+          P
+          python3 x.py
+  midday:
+    needs: morning
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env: {FROM: '15:36', TO: '21:15'}
+    steps: *steps
+  evening:
+    needs: midday
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env: {FROM: '21:16', TO: '03:05'}
+    steps: *steps
