@@ -4144,7 +4144,7 @@ tpc-2-monserrate,tpc-2,0,61,o1947984615,20245.0,4292,Monserrate
 tpc-2-monserrate,tpc-2,0,62,e0552,20545.0,4360,Monserrate
 tpc-2-monserrate,tpc-2,0,63,e0441,20885.0,4428,Monserrate
 tpc-2-monserrate,tpc-2,0,64,a178,21330.0,4528,Monserrate
-tpc-2-monserrate,tpc-2,0,65,b19664,22315.0,4701,Monserrate
+tpc-2-monserrate,tpc-2,0,65,b19666,22315.0,4701,Monserrate
 tpc-8-monserrate,tpc-8,0,1,b19664,0.0,0,Jardín II
 tpc-8-monserrate,tpc-8,0,2,e0547,530.1,89,Jardín II
 tpc-8-monserrate,tpc-8,0,3,a26,825.1,130,Jardín II
@@ -4201,7 +4201,7 @@ tpc-8-monserrate,tpc-8,0,53,e0689,17442.6,3750,Monserrate
 tpc-8-monserrate,tpc-8,0,54,e0552,17817.7,3834,Monserrate
 tpc-8-monserrate,tpc-8,0,55,e0441,18157.7,3902,Monserrate
 tpc-8-monserrate,tpc-8,0,56,a178,18602.8,4002,Monserrate
-tpc-8-monserrate,tpc-8,0,57,b19664,19587.9,4176,Monserrate
+tpc-8-monserrate,tpc-8,0,57,b19666,19587.9,4176,Monserrate
 tpc-25-monserrate,tpc-25,0,1,b19664,0.0,0,Montelíbano
 tpc-25-monserrate,tpc-25,0,2,e0547,530.0,89,Montelíbano
 tpc-25-monserrate,tpc-25,0,3,a26,825.1,130,Montelíbano
@@ -4217,7 +4217,7 @@ tpc-25-monserrate,tpc-25,0,12,e0421,3610.3,751,Montelíbano
 tpc-25-monserrate,tpc-25,0,13,e0771,3895.3,814,Montelíbano
 tpc-25-monserrate,tpc-25,0,14,e0422,4340.4,911,Montelíbano
 tpc-25-monserrate,tpc-25,0,15,e0094,4670.4,985,Montelíbano
-tpc-25-monserrate,tpc-25,0,16,e0001,5095.4,1081,Montelíbano
+tpc-25-monserrate,tpc-25,0,16,e0789,5045.4,1069,Montelíbano
 tpc-25-monserrate,tpc-25,0,17,e0608,5325.5,1132,Montelíbano
 tpc-25-monserrate,tpc-25,0,18,e0003,5770.5,1232,Montelíbano
 tpc-25-monserrate,tpc-25,0,19,b18525,6165.5,1321,Montelíbano
@@ -4266,7 +4266,7 @@ tpc-25-monserrate,tpc-25,0,61,e0403,18811.6,4106,Monserrate
 tpc-25-monserrate,tpc-25,0,62,e0404,19141.7,4180,Monserrate
 tpc-25-monserrate,tpc-25,0,63,e0405,19456.7,4251,Monserrate
 tpc-25-monserrate,tpc-25,0,64,e0428,19711.7,4309,Monserrate
-tpc-25-monserrate,tpc-25,0,65,e1015,19958.5,4364,Monserrate
+tpc-25-monserrate,tpc-25,0,65,e1019,19958.5,4364,Monserrate
 tpc-25-monserrate,tpc-25,0,66,e0429,20316.8,4445,Monserrate
 tpc-25-monserrate,tpc-25,0,67,e0406,20536.8,4494,Monserrate
 tpc-25-monserrate,tpc-25,0,68,b18817,20836.8,4562,Monserrate
@@ -4309,7 +4309,7 @@ tpc-25-monserrate,tpc-25,0,104,b18527,31352.7,6859,Monserrate
 tpc-25-monserrate,tpc-25,0,105,e0093,31747.8,6922,Monserrate
 tpc-25-monserrate,tpc-25,0,106,e0436,31967.8,6970,Monserrate
 tpc-25-monserrate,tpc-25,0,107,e0094,32217.8,7026,Monserrate
-tpc-25-monserrate,tpc-25,0,108,e0001,32647.8,7123,Monserrate
+tpc-25-monserrate,tpc-25,0,108,e0789,32592.8,7111,Monserrate
 tpc-25-monserrate,tpc-25,0,109,e0608,32877.9,7175,Monserrate
 tpc-25-monserrate,tpc-25,0,110,e0003,33322.9,7275,Monserrate
 tpc-25-monserrate,tpc-25,0,111,e0437,33747.9,7362,Monserrate
@@ -4324,7 +4324,7 @@ tpc-25-monserrate,tpc-25,0,119,e0439,36223.1,7880,Monserrate
 tpc-25-monserrate,tpc-25,0,120,e0440,36628.2,7969,Monserrate
 tpc-25-monserrate,tpc-25,0,121,e0441,36873.2,8018,Monserrate
 tpc-25-monserrate,tpc-25,0,122,a178,37318.2,8118,Monserrate
-tpc-25-monserrate,tpc-25,0,123,b19664,38303.3,8292,Monserrate
+tpc-25-monserrate,tpc-25,0,123,b19666,38303.3,8292,Monserrate
 tpc-36-remanso,tpc-36,0,1,e0656,0.0,0,El Remanso
 tpc-36-remanso,tpc-36,0,2,b19512,230.0,32,El Remanso
 tpc-36-remanso,tpc-36,0,3,b19514,680.1,94,El Remanso
@@ -4370,7 +4370,7 @@ tpc-36-remanso,tpc-36,0,42,e0442,14651.7,2878,El Remanso
 tpc-36-remanso,tpc-36,0,43,b19597,15106.8,2981,El Remanso
 tpc-36-remanso,tpc-36,0,44,b19619,15411.8,3034,El Remanso
 tpc-36-remanso,tpc-36,0,45,b19625,15986.9,3145,El Remanso
-tpc-36-remanso,tpc-36,0,46,e1043,16249.6,3204,El Remanso
+tpc-36-remanso,tpc-36,0,46,e1047,16249.6,3204,El Remanso
 tpc-36-remanso,tpc-36,0,47,e0417,16587.0,3280,Comuna del Café
 tpc-36-remanso,tpc-36,0,48,b19653,16857.0,3341,Comuna del Café
 tpc-36-remanso,tpc-36,0,49,b19631,17222.1,3406,Comuna del Café
@@ -4430,9 +4430,9 @@ tpc-3A,tpc-3A,0,10,e0310,2610.1,512,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,11,e0346,2835.1,563,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,12,e0307,3285.2,664,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,13,e0310,3520.2,717,Ciudadela Gonzalo Vallejo
-tpc-3A,tpc-3A,0,14,e0913,3795.5,779,Ciudadela Gonzalo Vallejo
-tpc-3A,tpc-3A,0,15,e0914,4261.1,883,Ciudadela Gonzalo Vallejo
-tpc-3A,tpc-3A,0,16,e0915,4663.7,974,Ciudadela Gonzalo Vallejo
+tpc-3A,tpc-3A,0,14,e0917,3795.5,779,Ciudadela Gonzalo Vallejo
+tpc-3A,tpc-3A,0,15,e0918,4261.1,883,Ciudadela Gonzalo Vallejo
+tpc-3A,tpc-3A,0,16,e0919,4663.7,974,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,17,e0316,5040.2,1053,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,18,e0357,5270.2,1099,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,19,e0578,5585.3,1162,Ciudadela Gonzalo Vallejo
@@ -4478,8 +4478,8 @@ tpc-3A,tpc-3A,0,58,b18535,19130.9,3958,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,59,e0117,19470.9,4026,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,60,e0118,19815.9,4095,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,61,e0119,20056.0,4143,Ciudadela Gonzalo Vallejo
-tpc-3A,tpc-3A,0,62,e0868,20356.0,4203,Ciudadela Gonzalo Vallejo
-tpc-3A,tpc-3A,0,63,e0883,20586.0,4249,Ciudadela Gonzalo Vallejo
+tpc-3A,tpc-3A,0,62,e0870,20356.0,4203,Ciudadela Gonzalo Vallejo
+tpc-3A,tpc-3A,0,63,e0886,20586.0,4249,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,64,b18432,20866.0,4305,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,65,e0370,21091.0,4350,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,66,b18644,21376.0,4407,Ciudadela Gonzalo Vallejo
@@ -4497,7 +4497,7 @@ tpc-3A,tpc-3A,0,77,b18832,25316.2,5123,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,78,b18833,26021.2,5205,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,79,b18834,26256.2,5258,Ciudadela Gonzalo Vallejo
 tpc-3A,tpc-3A,0,80,b18838,26511.3,5315,La Romelia - El Pollo
-tpc-3A,tpc-3A,0,81,e0916,26747.6,5369,La Romelia - El Pollo
+tpc-3A,tpc-3A,0,81,e0920,26747.6,5369,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,82,e0289,26981.3,5394,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,83,b18843,27841.3,5488,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,84,b18605,28051.3,5517,La Romelia - El Pollo
@@ -4507,8 +4507,8 @@ tpc-3A,tpc-3A,0,87,b18690,29071.4,5697,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,88,b18557,29266.4,5736,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,89,b18644,29616.4,5806,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,90,b18670,29981.4,5879,La Romelia - El Pollo
-tpc-3A,tpc-3A,0,91,e0877,30401.4,5965,La Romelia - El Pollo
-tpc-3A,tpc-3A,0,92,e0917,30686.4,6028,La Romelia - El Pollo
+tpc-3A,tpc-3A,0,91,e0879,30401.4,5965,La Romelia - El Pollo
+tpc-3A,tpc-3A,0,92,e0921,30686.4,6028,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,93,a175,30971.5,6085,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,94,e0141,31251.5,6141,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,95,e0142,31566.5,6204,La Romelia - El Pollo
@@ -4558,8 +4558,8 @@ tpc-3A,tpc-3A,0,138,e0670,44792.1,8982,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,139,e0309,45132.1,9058,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,140,e0345,45347.1,9107,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,141,e0310,45557.2,9154,La Romelia - El Pollo
-tpc-3A,tpc-3A,0,142,e0913,45833.5,9216,La Romelia - El Pollo
-tpc-3A,tpc-3A,0,143,e0918,46259.7,9312,La Romelia - El Pollo
+tpc-3A,tpc-3A,0,142,e0917,45833.5,9216,La Romelia - El Pollo
+tpc-3A,tpc-3A,0,143,e0922,46259.7,9312,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,144,e0728,46632.2,9396,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,145,e0729,46922.2,9461,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,146,e0307,47127.2,9507,La Romelia - El Pollo
@@ -4572,7 +4572,7 @@ tpc-3A,tpc-3A,0,152,e0343,48462.3,9807,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,153,e0347,48897.3,9897,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,154,e0348,49197.3,9927,La Romelia - El Pollo
 tpc-3A,tpc-3A,0,155,e0303,49597.4,9987,La Romelia - El Pollo
-tpc-17A,tpc-17A,0,1,e1044,0.0,0,UTP
+tpc-17A,tpc-17A,0,1,e1048,0.0,0,UTP
 tpc-17A,tpc-17A,0,2,b19810,200.0,45,UTP
 tpc-17A,tpc-17A,0,3,b19831,415.1,93,UTP
 tpc-17A,tpc-17A,0,4,e0165,780.1,176,UTP
@@ -4616,7 +4616,7 @@ tpc-17A,tpc-17A,0,41,e0630,13086.9,2905,UTP
 tpc-17A,tpc-17A,0,42,e0625,13311.9,2953,UTP
 tpc-17A,tpc-17A,0,43,e0623,13542.0,3005,UTP
 tpc-17A,tpc-17A,0,44,e0624,13957.0,3098,UTP
-tpc-17A,tpc-17A,0,45,e1045,14348.7,3187,UTP
+tpc-17A,tpc-17A,0,45,e1049,14348.7,3187,UTP
 tpc-17A,tpc-17A,0,46,e0297,14772.2,3277,UTP
 tpc-17A,tpc-17A,0,47,e0302,15197.2,3373,UTP
 tpc-17A,tpc-17A,0,48,e0785,15612.3,3459,UTP
@@ -4624,7 +4624,7 @@ tpc-17A,tpc-17A,0,49,b18527,15927.3,3503,UTP
 tpc-17A,tpc-17A,0,50,e0093,16322.4,3566,UTP
 tpc-17A,tpc-17A,0,51,e0436,16542.4,3614,UTP
 tpc-17A,tpc-17A,0,52,e0094,16792.5,3670,UTP
-tpc-17A,tpc-17A,0,53,e0001,17222.5,3767,UTP
+tpc-17A,tpc-17A,0,53,e0789,17167.5,3755,UTP
 tpc-17A,tpc-17A,0,54,e0608,17452.5,3819,UTP
 tpc-17A,tpc-17A,0,55,e0003,17897.6,3919,UTP
 tpc-17A,tpc-17A,0,56,b18525,18292.7,4007,Molivento
@@ -4642,7 +4642,7 @@ tpc-17A,tpc-17A,0,67,e0209,21618.2,4704,Molivento
 tpc-17A,tpc-17A,0,68,e0210,21998.2,4790,Molivento
 tpc-17A,tpc-17A,0,69,e0211,22328.3,4864,Molivento
 tpc-17A,tpc-17A,0,70,e0496,22728.3,4954,Molivento
-tpc-17A,tpc-17A,0,71,e0967,22998.4,5015,Molivento
+tpc-17A,tpc-17A,0,71,e0971,22998.4,5015,Molivento
 tpc-17A,tpc-17A,0,72,a132,23213.4,5063,Molivento
 tpc-17A,tpc-17A,0,73,e0497,23568.4,5143,Molivento
 tpc-17A,tpc-17A,0,74,e0498,23948.5,5229,Molivento
@@ -4650,7 +4650,7 @@ tpc-17A,tpc-17A,0,75,e0499,24343.6,5317,Molivento
 tpc-17A,tpc-17A,0,76,e0500,24713.6,5401,Molivento
 tpc-17A,tpc-17A,0,77,a130,25103.7,5488,Molivento
 tpc-17A,tpc-17A,0,78,e0501,25353.7,5545,Molivento
-tpc-17A,tpc-17A,0,79,e1046,25609.3,5602,Molivento
+tpc-17A,tpc-17A,0,79,e1050,25609.3,5602,Molivento
 tpc-17A,tpc-17A,0,80,e0617,25878.8,5663,Molivento
 tpc-17A,tpc-17A,0,81,e0385,26188.8,5733,Molivento
 tpc-17A,tpc-17A,0,82,e0633,26393.9,5779,Molivento
@@ -4667,13 +4667,13 @@ tpc-17A,tpc-17A,0,92,b19208,29594.3,6499,Molivento
 tpc-17A,tpc-17A,0,93,b19210,29839.4,6554,Molivento
 tpc-17A,tpc-17A,0,94,e0217,30199.4,6635,Molivento
 tpc-17A,tpc-17A,0,95,e0218,30554.5,6715,Molivento
-tpc-17A,tpc-17A,0,96,e1044,30804.5,6771,Molivento
+tpc-17A,tpc-17A,0,96,e1048,30804.5,6771,Molivento
 tpc-39A,tpc-39A,0,1,e0502,0.0,0,Montelíbano
 tpc-39A,tpc-39A,0,2,e0503,310.0,70,Montelíbano
 tpc-39A,tpc-39A,0,3,e0504,685.0,154,Montelíbano
 tpc-39A,tpc-39A,0,4,e0505,1085.0,244,Montelíbano
 tpc-39A,tpc-39A,0,5,e0506,1370.0,308,Montelíbano
-tpc-39A,tpc-39A,0,6,e0986,1750.0,394,Montelíbano
+tpc-39A,tpc-39A,0,6,e0990,1750.0,394,Montelíbano
 tpc-39A,tpc-39A,0,7,e0507,2160.1,486,Montelíbano
 tpc-39A,tpc-39A,0,8,a128,2515.1,564,Montelíbano
 tpc-39A,tpc-39A,0,9,o1947974056,2930.1,647,Montelíbano
@@ -4713,12 +4713,12 @@ tpc-39A,tpc-39A,0,42,b18535,13775.3,2850,Montelíbano
 tpc-39A,tpc-39A,0,43,e0117,14115.3,2918,Montelíbano
 tpc-39A,tpc-39A,0,44,e0118,14460.3,2987,Montelíbano
 tpc-39A,tpc-39A,0,45,e0119,14695.3,3034,Montelíbano
-tpc-39A,tpc-39A,0,46,e0868,14995.4,3094,Montelíbano
-tpc-39A,tpc-39A,0,47,e0883,15230.4,3141,Montelíbano
+tpc-39A,tpc-39A,0,46,e0870,14995.4,3094,Montelíbano
+tpc-39A,tpc-39A,0,47,e0886,15230.4,3141,Montelíbano
 tpc-39A,tpc-39A,0,48,b18432,15510.4,3197,Montelíbano
 tpc-39A,tpc-39A,0,49,b18588,15845.4,3264,Montelíbano
 tpc-39A,tpc-39A,0,50,b18855,16235.4,3351,Montelíbano
-tpc-39A,tpc-39A,0,51,e0987,16535.4,3419,Montelíbano
+tpc-39A,tpc-39A,0,51,e0991,16535.4,3419,Montelíbano
 tpc-39A,tpc-39A,0,52,b18687,16925.4,3506,Montelíbano
 tpc-39A,tpc-39A,0,53,b18689,17150.4,3557,Montelíbano
 tpc-39A,tpc-39A,0,54,b18542,17425.4,3612,Montelíbano
@@ -4729,13 +4729,13 @@ tpc-39A,tpc-39A,0,58,b18654,18485.4,3837,Montelíbano
 tpc-39A,tpc-39A,0,59,b18436,18900.4,3921,Montelíbano
 tpc-39A,tpc-39A,0,60,b18469,19365.5,4014,El Bosque
 tpc-39A,tpc-39A,0,61,e0369,19765.5,4102,El Bosque
-tpc-39A,tpc-39A,0,62,e0991,19970.5,4148,El Bosque
+tpc-39A,tpc-39A,0,62,e0995,19970.5,4148,El Bosque
 tpc-39A,tpc-39A,0,63,b18470,20255.5,4205,El Bosque
 tpc-39A,tpc-39A,0,64,b18846,20710.5,4296,El Bosque
 tpc-39A,tpc-39A,0,65,b18677,20940.5,4345,El Bosque
-tpc-39A,tpc-39A,0,66,e0992,21285.5,4423,El Bosque
+tpc-39A,tpc-39A,0,66,e0996,21285.5,4423,El Bosque
 tpc-39A,tpc-39A,0,67,b18867,21725.5,4522,El Bosque
-tpc-39A,tpc-39A,0,68,e0993,22040.5,4593,El Bosque
+tpc-39A,tpc-39A,0,68,e0997,22040.5,4593,El Bosque
 tpc-39A,tpc-39A,0,69,e0365,22240.5,4633,El Bosque
 tpc-39A,tpc-39A,0,70,b18747,22690.5,4725,El Bosque
 tpc-39A,tpc-39A,0,71,b18939,23005.5,4794,El Bosque
@@ -4772,14 +4772,14 @@ tpc-39A,tpc-39A,0,101,e0512,32670.8,6775,El Bosque
 tpc-39A,tpc-39A,0,102,o10289545844,33035.8,6857,El Bosque
 tpc-39A,tpc-39A,0,103,a128,33350.8,6921,El Bosque
 tpc-39A,tpc-39A,0,104,e0513,33680.8,6994,El Bosque
-tpc-39A,tpc-39A,0,105,e0986,33950.8,7055,El Bosque
+tpc-39A,tpc-39A,0,105,e0990,33950.8,7055,El Bosque
 tpc-39A,tpc-39A,0,106,e0507,34360.8,7147,El Bosque
 tpc-39A,tpc-39A,0,107,e0515,34755.8,7236,El Bosque
 tpc-39A,tpc-39A,0,108,e0516,35180.8,7331,El Bosque
 tpc-39A,tpc-39A,0,109,e0517,35530.8,7410,El Bosque
 tpc-39A,tpc-39A,0,110,e0502,35865.8,7485,El Bosque
 tpc-6-llano-grande,tpc-6,0,1,e0768,0.0,0,Franciscanas
-tpc-6-llano-grande,tpc-6,0,2,e1056,410.8,92,Franciscanas
+tpc-6-llano-grande,tpc-6,0,2,e1062,410.8,92,Franciscanas
 tpc-6-llano-grande,tpc-6,0,3,b19512,655.1,127,Franciscanas
 tpc-6-llano-grande,tpc-6,0,4,b19514,1105.2,190,Franciscanas
 tpc-6-llano-grande,tpc-6,0,5,b19525,1300.2,226,Franciscanas
@@ -4790,12 +4790,12 @@ tpc-6-llano-grande,tpc-6,0,9,b19531,2435.4,407,Franciscanas
 tpc-6-llano-grande,tpc-6,0,10,b19573,2725.5,465,Franciscanas
 tpc-6-llano-grande,tpc-6,0,11,e0584,3450.6,572,Franciscanas
 tpc-6-llano-grande,tpc-6,0,12,e0585,4175.7,672,Franciscanas
-tpc-6-llano-grande,tpc-6,0,13,e1013,4405.7,723,Franciscanas
+tpc-6-llano-grande,tpc-6,0,13,e1017,4405.7,723,Franciscanas
 tpc-6-llano-grande,tpc-6,0,14,e0717,4640.8,770,Franciscanas
 tpc-6-llano-grande,tpc-6,0,15,b19536,4925.8,827,Franciscanas
 tpc-6-llano-grande,tpc-6,0,16,a29,5130.9,868,Franciscanas
 tpc-6-llano-grande,tpc-6,0,17,a38,5320.9,906,Franciscanas
-tpc-6-llano-grande,tpc-6,0,18,e1057,5512.5,945,Franciscanas
+tpc-6-llano-grande,tpc-6,0,18,e1063,5512.5,945,Franciscanas
 tpc-6-llano-grande,tpc-6,0,19,e0769,5901.0,1024,Franciscanas
 tpc-6-llano-grande,tpc-6,0,20,e0770,6281.1,1110,Franciscanas
 tpc-6-llano-grande,tpc-6,0,21,e0527,6746.1,1214,Franciscanas
@@ -4815,7 +4815,7 @@ tpc-6-llano-grande,tpc-6,0,34,b18527,10671.8,2061,Franciscanas
 tpc-6-llano-grande,tpc-6,0,35,e0681,10941.8,2100,Franciscanas
 tpc-6-llano-grande,tpc-6,0,36,b18525,11256.9,2163,Franciscanas
 tpc-6-llano-grande,tpc-6,0,37,e0682,11662.0,2254,Franciscanas
-tpc-6-llano-grande,tpc-6,0,38,e1051,11922.0,2312,Franciscanas
+tpc-6-llano-grande,tpc-6,0,38,e1056,11922.0,2312,Franciscanas
 tpc-6-llano-grande,tpc-6,0,39,e0002,12132.0,2360,Franciscanas
 tpc-6-llano-grande,tpc-6,0,40,e0003,12507.1,2444,Franciscanas
 tpc-6-llano-grande,tpc-6,0,41,a44,12742.1,2494,Franciscanas
@@ -4824,7 +4824,7 @@ tpc-6-llano-grande,tpc-6,0,43,a40,13252.2,2604,Franciscanas
 tpc-6-llano-grande,tpc-6,0,44,b18520,13452.3,2649,Franciscanas
 tpc-6-llano-grande,tpc-6,0,45,e0774,14172.4,2811,Altos de Llano Grande
 tpc-6-llano-grande,tpc-6,0,46,e0682,14582.5,2903,Altos de Llano Grande
-tpc-6-llano-grande,tpc-6,0,47,e1051,14842.5,2961,Altos de Llano Grande
+tpc-6-llano-grande,tpc-6,0,47,e1056,14842.5,2961,Altos de Llano Grande
 tpc-6-llano-grande,tpc-6,0,48,e0002,15052.5,3009,Altos de Llano Grande
 tpc-6-llano-grande,tpc-6,0,49,e0003,15427.6,3093,Altos de Llano Grande
 tpc-6-llano-grande,tpc-6,0,50,b18525,15822.7,3181,Altos de Llano Grande
@@ -4853,7 +4853,7 @@ tpc-6-llano-grande,tpc-6,0,72,b19514,24504.1,4836,Altos de Llano Grande
 tpc-6-llano-grande,tpc-6,0,73,b19525,24699.2,4873,Altos de Llano Grande
 tpc-6-llano-grande,tpc-6,0,74,b19527,24959.2,4909,Altos de Llano Grande
 tpc-6-llano-grande,tpc-6,0,75,b19529,25164.2,4937,Altos de Llano Grande
-tpc-6-llano-grande,tpc-6,0,76,e0768,25444.3,4976,Altos de Llano Grande
+tpc-6-llano-grande,tpc-6,0,76,e1061,25444.3,4976,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,1,e0591,0.0,0,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,2,e0592,270.0,55,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,3,e0711,505.1,108,Altos de Llano Grande
@@ -4895,27 +4895,27 @@ tpc-15-llano-grande,tpc-15,0,38,b19510,11561.6,2514,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,39,b19560,11756.6,2553,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,40,b19512,12141.6,2615,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,41,b19528,12471.7,2661,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,42,e1030,12876.9,2750,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,42,e1034,12876.9,2750,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,43,e0742,13241.8,2811,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,44,e1031,13565.5,2876,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,44,e1035,13565.5,2876,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,45,b19436,13926.9,2949,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,46,e1032,14253.9,3023,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,47,e1033,14581.0,3096,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,48,e1034,14908.0,3170,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,49,e1035,15230.0,3242,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,46,e1036,14253.9,3023,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,47,e1037,14581.0,3096,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,48,e1038,14908.0,3170,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,49,e1039,15230.0,3242,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,50,b19274,15562.1,3317,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,51,e1036,15871.6,3382,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,51,e1040,15871.6,3382,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,52,e0238,16307.2,3480,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,53,e0239,16707.2,3570,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,54,b19435,16972.3,3630,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,55,e1037,17304.8,3705,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,56,e1038,17637.4,3780,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,57,e1039,17969.9,3854,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,55,e1041,17304.8,3705,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,56,e1042,17637.4,3780,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,57,e1043,17969.9,3854,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,58,b19436,18302.5,3929,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,59,e1040,18638.9,3997,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,59,e1044,18638.9,3997,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,60,e0743,19032.6,4076,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,61,e1041,19327.4,4124,Altos de Llano Grande
-tpc-15-llano-grande,tpc-15,0,62,e1042,19672.0,4198,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,61,e1045,19327.4,4124,Altos de Llano Grande
+tpc-15-llano-grande,tpc-15,0,62,e1046,19672.0,4198,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,63,b19529,20032.7,4256,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,64,b19514,20432.7,4311,Altos de Llano Grande
 tpc-15-llano-grande,tpc-15,0,65,b19525,20627.8,4348,Gaitán Bajo
@@ -5026,8 +5026,8 @@ tpc-29-llano-grande,tpc-29,0,70,b18535,23407.7,4534,Mercasa
 tpc-29-llano-grande,tpc-29,0,71,e0117,23747.8,4602,Mercasa
 tpc-29-llano-grande,tpc-29,0,72,e0118,24092.8,4671,Mercasa
 tpc-29-llano-grande,tpc-29,0,73,e0119,24327.8,4718,Mercasa
-tpc-29-llano-grande,tpc-29,0,74,e0868,24627.9,4778,Mercasa
-tpc-29-llano-grande,tpc-29,0,75,e0883,24862.9,4825,Mercasa
+tpc-29-llano-grande,tpc-29,0,74,e0870,24627.9,4778,Mercasa
+tpc-29-llano-grande,tpc-29,0,75,e0886,24862.9,4825,Mercasa
 tpc-29-llano-grande,tpc-29,0,76,b18432,25142.9,4881,Mercasa
 tpc-29-llano-grande,tpc-29,0,77,b18498,25603.0,4974,Mercasa
 tpc-29-llano-grande,tpc-29,0,78,b18826,26008.0,5055,Mercasa
@@ -5038,10 +5038,10 @@ tpc-29-llano-grande,tpc-29,0,82,b18482,27283.2,5310,Mercasa
 tpc-29-llano-grande,tpc-29,0,83,b18483,27823.2,5381,Mercasa
 tpc-29-llano-grande,tpc-29,0,84,b18485,28288.3,5428,Mercasa
 tpc-29-llano-grande,tpc-29,0,85,b18486,28698.3,5471,Mercasa
-tpc-29-llano-grande,tpc-29,0,86,b18489,28928.4,5503,Mercasa
-tpc-32-llano-grande,tpc-32,0,1,e0918,0.0,0,Altos de Llano Grande
-tpc-32-llano-grande,tpc-32,0,2,e0914,190.0,43,Altos de Llano Grande
-tpc-32-llano-grande,tpc-32,0,3,e0915,590.0,133,Altos de Llano Grande
+tpc-29-llano-grande,tpc-29,0,86,e1054,28928.4,5503,Mercasa
+tpc-32-llano-grande,tpc-32,0,1,e0922,0.0,0,Altos de Llano Grande
+tpc-32-llano-grande,tpc-32,0,2,e0918,190.0,43,Altos de Llano Grande
+tpc-32-llano-grande,tpc-32,0,3,e0919,590.0,133,Altos de Llano Grande
 tpc-32-llano-grande,tpc-32,0,4,e0316,970.1,212,Altos de Llano Grande
 tpc-32-llano-grande,tpc-32,0,5,e0357,1195.1,257,Altos de Llano Grande
 tpc-32-llano-grande,tpc-32,0,6,e0675,1560.1,330,Altos de Llano Grande
@@ -5065,19 +5065,19 @@ tpc-32-llano-grande,tpc-32,0,23,e0713,9210.6,1867,Altos de Llano Grande
 tpc-32-llano-grande,tpc-32,0,24,b19510,9445.6,1914,Altos de Llano Grande
 tpc-32-llano-grande,tpc-32,0,25,b19560,9640.6,1953,Altos de Llano Grande
 tpc-32-llano-grande,tpc-32,0,26,e0716,9925.6,2015,Altos de Llano Grande
-tpc-32-llano-grande,tpc-32,0,27,e1056,10165.7,2069,Altos de Llano Grande
+tpc-32-llano-grande,tpc-32,0,27,e1062,10165.7,2069,Altos de Llano Grande
 tpc-32-llano-grande,tpc-32,0,28,b19512,10410.7,2103,Altos de Llano Grande
 tpc-32-llano-grande,tpc-32,0,29,b19514,10855.7,2165,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,30,b19525,11055.7,2202,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,31,b19527,11310.7,2238,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,32,b19529,11515.7,2266,Quintas del Campestre
-tpc-32-llano-grande,tpc-32,0,33,e1058,11843.7,2313,Quintas del Campestre
+tpc-32-llano-grande,tpc-32,0,33,e1061,11795.8,2305,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,34,e0714,12170.8,2385,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,35,e0723,12375.8,2431,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,36,b19574,12825.8,2532,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,37,e0584,13525.9,2636,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,38,e0585,14245.9,2736,Quintas del Campestre
-tpc-32-llano-grande,tpc-32,0,39,e1013,14475.9,2787,Quintas del Campestre
+tpc-32-llano-grande,tpc-32,0,39,e1017,14475.9,2787,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,40,e0717,14716.0,2835,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,41,b19578,15011.0,2895,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,42,b19503,15261.0,2945,Quintas del Campestre
@@ -5105,13 +5105,13 @@ tpc-32-llano-grande,tpc-32,0,63,e0214,22356.5,4516,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,64,e0215,22626.5,4577,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,65,e0561,22856.5,4629,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,66,e0724,23176.5,4701,Quintas del Campestre
-tpc-32-llano-grande,tpc-32,0,67,e1028,23521.5,4779,Quintas del Campestre
+tpc-32-llano-grande,tpc-32,0,67,e1032,23521.5,4779,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,68,b19214,23711.5,4821,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,69,e0258,24126.6,4915,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,70,e0725,24466.6,4990,Quintas del Campestre
 tpc-32-llano-grande,tpc-32,0,71,e0726,24766.6,5055,Quintas del Campestre
-tpc-32-llano-grande,tpc-32,0,72,e1059,25006.6,5109,Quintas del Campestre
-tpc-32-llano-grande,tpc-32,0,73,e0918,25246.6,5163,Quintas del Campestre
+tpc-32-llano-grande,tpc-32,0,72,e1064,25006.6,5109,Quintas del Campestre
+tpc-32-llano-grande,tpc-32,0,73,e0922,25246.6,5163,Quintas del Campestre
 tpc-13-aeropuerto,tpc-13,0,1,e0303,0.0,0,Gilberto Peláez
 tpc-13-aeropuerto,tpc-13,0,2,e0304,375.0,58,Gilberto Peláez
 tpc-13-aeropuerto,tpc-13,0,3,e0305,755.0,96,Gilberto Peláez
@@ -5147,7 +5147,7 @@ tpc-13-aeropuerto,tpc-13,0,32,e0786,10835.1,2219,Gilberto Peláez
 tpc-13-aeropuerto,tpc-13,0,33,e0787,11270.1,2306,Gilberto Peláez
 tpc-13-aeropuerto,tpc-13,0,34,e0782,11640.1,2380,Gilberto Peláez
 tpc-13-aeropuerto,tpc-13,0,35,b19445,11860.1,2424,El Estanquillo
-tpc-13-aeropuerto,tpc-13,0,36,e1067,12152.6,2482,El Estanquillo
+tpc-13-aeropuerto,tpc-13,0,36,e1072,12152.6,2482,El Estanquillo
 tpc-13-aeropuerto,tpc-13,0,37,b19446,12445.1,2541,El Estanquillo
 tpc-13-aeropuerto,tpc-13,0,38,e0784,12790.1,2610,El Estanquillo
 tpc-13-aeropuerto,tpc-13,0,39,e0077,13060.1,2665,El Estanquillo
@@ -5199,13 +5199,13 @@ tpc-42-pinares,tpc-42,0,12,a181,3330.0,735,Montelíbano
 tpc-42-pinares,tpc-42,0,13,e0595,3545.0,778,Montelíbano
 tpc-42-pinares,tpc-42,0,14,a15,3800.0,829,Montelíbano
 tpc-42-pinares,tpc-42,0,15,e0206,4100.0,893,Montelíbano
-tpc-42-pinares,tpc-42,0,16,e1019,4417.5,965,Montelíbano
-tpc-42-pinares,tpc-42,0,17,e1020,4671.3,1022,Montelíbano
-tpc-42-pinares,tpc-42,0,18,e1021,5038.7,1105,Montelíbano
+tpc-42-pinares,tpc-42,0,16,e1023,4417.5,965,Montelíbano
+tpc-42-pinares,tpc-42,0,17,e1024,4671.3,1022,Montelíbano
+tpc-42-pinares,tpc-42,0,18,e1025,5038.7,1105,Montelíbano
 tpc-42-pinares,tpc-42,0,19,a181,5370.0,1171,Montelíbano
 tpc-42-pinares,tpc-42,0,20,e0548,5610.0,1222,Montelíbano
 tpc-42-pinares,tpc-42,0,21,e0420,5915.0,1290,Montelíbano
-tpc-42-pinares,tpc-42,0,22,e1022,6156.9,1345,Montelíbano
+tpc-42-pinares,tpc-42,0,22,e1026,6156.9,1345,Montelíbano
 tpc-42-pinares,tpc-42,0,23,o10289545844,6415.0,1403,Montelíbano
 tpc-42-pinares,tpc-42,0,24,a128,6725.0,1466,Montelíbano
 tpc-42-pinares,tpc-42,0,25,e0609,6920.0,1505,Montelíbano
@@ -5249,7 +5249,7 @@ tpc-42-pinares,tpc-42,0,62,e0430,18980.0,4028,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,63,b18788,19445.0,4133,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,64,b18789,19675.0,4185,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,65,e0597,20010.0,4259,Gaitán Bajo
-tpc-42-pinares,tpc-42,0,66,e0868,20215.0,4305,Gaitán Bajo
+tpc-42-pinares,tpc-42,0,66,e0870,20215.0,4305,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,67,b18873,20565.0,4378,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,68,e0285,20805.0,4432,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,69,b18939,21150.0,4508,Gaitán Bajo
@@ -5275,16 +5275,16 @@ tpc-42-pinares,tpc-42,0,88,e0785,27540.0,5786,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,89,b18527,27855.0,5830,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,90,e0093,28250.0,5893,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,91,e0422,28575.0,5963,Gaitán Bajo
-tpc-42-pinares,tpc-42,0,92,e1023,28951.9,6048,Gaitán Bajo
+tpc-42-pinares,tpc-42,0,92,e1027,28951.9,6048,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,93,a128,29290.0,6122,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,94,o1947974056,29705.0,6205,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,95,e0552,30095.0,6291,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,96,e0595,30380.0,6351,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,97,a15,30635.0,6402,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,98,e0206,30935.0,6466,Gaitán Bajo
-tpc-42-pinares,tpc-42,0,99,e1019,31251.3,6537,Gaitán Bajo
-tpc-42-pinares,tpc-42,0,100,e1020,31505.1,6594,Gaitán Bajo
-tpc-42-pinares,tpc-42,0,101,e1021,31872.5,6677,Gaitán Bajo
+tpc-42-pinares,tpc-42,0,99,e1023,31251.3,6537,Gaitán Bajo
+tpc-42-pinares,tpc-42,0,100,e1024,31505.1,6594,Gaitán Bajo
+tpc-42-pinares,tpc-42,0,101,e1025,31872.5,6677,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,102,a181,32200.0,6743,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,103,e0548,32430.0,6791,Gaitán Bajo
 tpc-42-pinares,tpc-42,0,104,e0441,32855.0,6876,Gaitán Bajo
@@ -5322,10 +5322,10 @@ tpc-38A,tpc-38A,0,22,e0677,6430.9,1288,UTP
 tpc-38A,tpc-38A,0,23,e0678,6891.0,1380,UTP
 tpc-38A,tpc-38A,0,24,a11,7251.0,1455,UTP
 tpc-38A,tpc-38A,0,25,e0679,7596.1,1524,UTP
-tpc-38A,tpc-38A,0,26,e1068,7844.9,1576,UTP
+tpc-38A,tpc-38A,0,26,e1073,7844.9,1576,UTP
 tpc-38A,tpc-38A,0,27,e0606,8101.1,1628,UTP
 tpc-38A,tpc-38A,0,28,e0607,8526.2,1714,UTP
-tpc-38A,tpc-38A,0,29,e0001,8911.3,1801,UTP
+tpc-38A,tpc-38A,0,29,e0789,8856.3,1788,UTP
 tpc-38A,tpc-38A,0,30,e0608,9141.3,1853,UTP
 tpc-38A,tpc-38A,0,31,e0003,9586.4,1953,UTP
 tpc-38A,tpc-38A,0,32,e0437,10011.4,2040,Los Pinos
@@ -5356,14 +5356,14 @@ tpc-38A,tpc-38A,0,56,e0479,18222.6,3592,Los Pinos
 tpc-38A,tpc-38A,0,57,b18974,18517.6,3623,Los Pinos
 tpc-38A,tpc-38A,0,58,b19020,19372.7,3708,Los Pinos
 tpc-38A,tpc-38A,0,59,b19022,19662.8,3762,Los Pinos
-tpc-38A,tpc-38A,0,60,e0863,19887.8,3813,Los Pinos
+tpc-38A,tpc-38A,0,60,e0864,19887.8,3813,Los Pinos
 tpc-38A,tpc-38A,0,61,e0160,20482.9,3896,Los Pinos
 tpc-38A,tpc-38A,0,62,e0161,21338.0,4014,Los Pinos
 tpc-38A,tpc-38A,0,63,e0162,22073.1,4116,Los Pinos
-tpc-38A,tpc-38A,0,64,e0844,22698.2,4208,Los Pinos
+tpc-38A,tpc-38A,0,64,e0845,22698.2,4208,Los Pinos
 tpc-38A,tpc-38A,0,65,b19023,23018.3,4280,Los Pinos
 tpc-38A,tpc-38A,0,66,b19025,23258.3,4335,Los Pinos
-tpc-38A,tpc-38A,0,67,e0842,23503.3,4390,Los Pinos
+tpc-38A,tpc-38A,0,67,e0843,23503.3,4390,Los Pinos
 tpc-38A,tpc-38A,0,68,e0222,23778.4,4452,Los Pinos
 tpc-38A,tpc-38A,0,69,b18976,23993.4,4500,Los Pinos
 tpc-38A,tpc-38A,0,70,b18978,24253.4,4558,Los Pinos
@@ -5431,21 +5431,21 @@ tpc-44-san-jose,tpc-44,0,61,b18486,20130.7,4291,San José de las Villas
 tpc-44-san-jose,tpc-44,0,62,b18490,20340.7,4320,San José de las Villas
 tpc-44-san-jose,tpc-44,0,63,b18491,20590.7,4345,San José de las Villas
 tpc-44-san-jose,tpc-44,0,64,b18492,20890.7,4375,San José de las Villas
-tpc-44-san-jose,tpc-44,0,65,e0995,21253.6,4411,San José de las Villas
-tpc-44-san-jose,tpc-44,0,66,e0996,21551.0,4468,San José de las Villas
-tpc-44-san-jose,tpc-44,0,67,e0997,21942.7,4547,San José de las Villas
-tpc-44-san-jose,tpc-44,0,68,e0998,22221.1,4607,San José de las Villas
-tpc-44-san-jose,tpc-44,0,69,e0999,22674.1,4709,San José de las Villas
-tpc-44-san-jose,tpc-44,0,70,e1000,22960.1,4774,San José de las Villas
-tpc-44-san-jose,tpc-44,0,71,e1001,23358.3,4863,Los Molinos
-tpc-44-san-jose,tpc-44,0,72,e1002,23697.0,4940,Los Molinos
-tpc-44-san-jose,tpc-44,0,73,e1003,24060.0,5021,Los Molinos
-tpc-44-san-jose,tpc-44,0,74,e1004,24429.3,5104,Los Molinos
-tpc-44-san-jose,tpc-44,0,75,e1005,24768.4,5177,Los Molinos
+tpc-44-san-jose,tpc-44,0,65,e0999,21253.6,4411,San José de las Villas
+tpc-44-san-jose,tpc-44,0,66,e1000,21551.0,4468,San José de las Villas
+tpc-44-san-jose,tpc-44,0,67,e1001,21942.7,4547,San José de las Villas
+tpc-44-san-jose,tpc-44,0,68,e1002,22221.1,4607,San José de las Villas
+tpc-44-san-jose,tpc-44,0,69,e1003,22674.1,4709,San José de las Villas
+tpc-44-san-jose,tpc-44,0,70,e1004,22960.1,4774,San José de las Villas
+tpc-44-san-jose,tpc-44,0,71,e1005,23358.3,4863,Los Molinos
+tpc-44-san-jose,tpc-44,0,72,e1006,23697.0,4940,Los Molinos
+tpc-44-san-jose,tpc-44,0,73,e1007,24060.0,5021,Los Molinos
+tpc-44-san-jose,tpc-44,0,74,e1008,24429.3,5104,Los Molinos
+tpc-44-san-jose,tpc-44,0,75,e1009,24768.4,5177,Los Molinos
 tpc-44-san-jose,tpc-44,0,76,b18493,25120.9,5248,Los Molinos
 tpc-44-san-jose,tpc-44,0,77,e0288,25350.9,5282,Los Molinos
 tpc-44-san-jose,tpc-44,0,78,b18483,25550.9,5302,Los Molinos
-tpc-44-san-jose,tpc-44,0,79,e1006,25949.3,5376,Los Molinos
+tpc-44-san-jose,tpc-44,0,79,e1010,25949.3,5376,Los Molinos
 tpc-44-san-jose,tpc-44,0,80,b19378,26345.9,5465,Los Molinos
 tpc-44-san-jose,tpc-44,0,81,b19379,26545.9,5510,Los Molinos
 tpc-44-san-jose,tpc-44,0,82,e0246,26771.0,5561,Los Molinos
@@ -5532,8 +5532,8 @@ tpc-4-centro,tpc-4,0,26,o5376162379,7541.0,1642,Samaria I
 tpc-4-centro,tpc-4,0,27,e0319,7871.0,1716,Samaria I
 tpc-4-centro,tpc-4,0,28,e0320,8151.1,1779,Samaria I
 tpc-4-centro,tpc-4,0,29,e0654,8486.1,1854,Samaria I
-tpc-4-centro,tpc-4,0,30,e1076,8771.1,1919,Samaria I
-tpc-4-centro,tpc-4,0,31,e1045,8966.2,1958,Samaria I
+tpc-4-centro,tpc-4,0,30,e1081,8771.1,1919,Samaria I
+tpc-4-centro,tpc-4,0,31,e1049,8966.2,1958,Samaria I
 tpc-4-centro,tpc-4,0,32,e0297,9386.2,2048,Samaria I
 tpc-4-centro,tpc-4,0,33,e0710,9831.3,2147,Samaria I
 tpc-4-centro,tpc-4,0,34,e0627,10281.3,2242,Samaria I
@@ -5577,8 +5577,8 @@ tpc-23-centro,tpc-23,0,25,e0291,7197.2,1571,Centro
 tpc-23-centro,tpc-23,0,26,e0292,7482.3,1635,Centro
 tpc-23-centro,tpc-23,0,27,e0621,7767.4,1700,Samaria I
 tpc-23-centro,tpc-23,0,28,e0087,8097.5,1774,Samaria I
-tpc-23-centro,tpc-23,0,29,e1076,8435.3,1850,Samaria I
-tpc-23-centro,tpc-23,0,30,e1045,8632.7,1890,Samaria I
+tpc-23-centro,tpc-23,0,29,e1081,8435.3,1850,Samaria I
+tpc-23-centro,tpc-23,0,30,e1049,8632.7,1890,Samaria I
 tpc-23-centro,tpc-23,0,31,e0297,9052.8,1979,Samaria I
 tpc-23-centro,tpc-23,0,32,e0655,9427.9,2064,Samaria I
 tpc-23-centro,tpc-23,0,33,a136,9868.0,2163,Samaria I
@@ -5619,7 +5619,7 @@ tpc-31-esperanza-galicia,tpc-31,0,20,e0106,6240.3,1375,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,21,e0107,6560.4,1444,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,22,e0108,6940.4,1529,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,23,e0109,7180.4,1583,Esperanza Galicia
-tpc-31-esperanza-galicia,tpc-31,0,24,e0906,7435.4,1641,Esperanza Galicia
+tpc-31-esperanza-galicia,tpc-31,0,24,e0910,7435.4,1641,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,25,e0110,7601.1,1676,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,26,e0017,7960.4,1748,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,27,e0018,8195.5,1795,Esperanza Galicia
@@ -5639,8 +5639,8 @@ tpc-31-esperanza-galicia,tpc-31,0,40,b18535,12470.7,2699,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,41,e0117,12810.7,2767,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,42,e0118,13155.7,2836,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,43,e0119,13395.7,2884,Esperanza Galicia
-tpc-31-esperanza-galicia,tpc-31,0,44,e0868,13695.8,2944,Esperanza Galicia
-tpc-31-esperanza-galicia,tpc-31,0,45,e0883,13925.8,2990,Esperanza Galicia
+tpc-31-esperanza-galicia,tpc-31,0,44,e0870,13695.8,2944,Esperanza Galicia
+tpc-31-esperanza-galicia,tpc-31,0,45,e0886,13925.8,2990,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,46,b18432,14205.8,3046,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,47,b18498,14670.8,3140,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,48,b18826,15070.8,3220,Esperanza Galicia
@@ -5670,7 +5670,7 @@ tpc-31-esperanza-galicia,tpc-31,0,71,e0125,25061.4,4612,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,72,e0126,25386.4,4685,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,73,e0127,25761.4,4769,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,74,b19258,26176.4,4862,Esperanza Galicia
-tpc-31-esperanza-galicia,tpc-31,0,75,e0866,26381.4,4890,Esperanza Galicia
+tpc-31-esperanza-galicia,tpc-31,0,75,e0868,26381.4,4890,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,76,e0128,27076.5,4998,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,77,a214,27976.5,5088,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,78,b19236,28291.6,5119,Esperanza Galicia
@@ -5681,7 +5681,7 @@ tpc-31-esperanza-galicia,tpc-31,0,82,b19239,29546.6,5344,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,83,b19241,29851.6,5412,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,84,b19243,30166.7,5483,Esperanza Galicia
 tpc-31-esperanza-galicia,tpc-31,0,85,b19245,30526.7,5564,Esperanza Galicia
-tpc-31-esperanza-galicia,tpc-31,0,86,e0908,30860.1,5639,Samaria I
+tpc-31-esperanza-galicia,tpc-31,0,86,e0912,30860.1,5639,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,87,e0130,31231.7,5723,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,88,e0131,31466.7,5776,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,89,e0132,31871.8,5867,Samaria I
@@ -5730,7 +5730,7 @@ tpc-31-esperanza-galicia,tpc-31,0,131,a20,47157.6,8442,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,132,e0145,47547.6,8529,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,133,a22,47932.6,8616,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,134,e0146,48242.7,8685,Samaria I
-tpc-31-esperanza-galicia,tpc-31,0,135,e0867,48682.7,8784,Samaria I
+tpc-31-esperanza-galicia,tpc-31,0,135,e0869,48682.7,8784,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,136,e0083,49047.7,8867,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,137,e0084,49422.7,8951,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,138,e0085,49792.7,9034,Samaria I
@@ -5757,7 +5757,7 @@ tpc-31-esperanza-galicia,tpc-31,0,158,e0637,56403.1,10467,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,159,e0097,56653.1,10523,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,160,e0157,56878.1,10574,Samaria I
 tpc-31-esperanza-galicia,tpc-31,0,161,e0095,57238.1,10655,Samaria I
-tpc-37-esperanza-galicia,tpc-37,0,1,e0904,0.0,0,Esperanza Galicia
+tpc-37-esperanza-galicia,tpc-37,0,1,e0907,0.0,0,Esperanza Galicia
 tpc-37-esperanza-galicia,tpc-37,0,2,b19039,280.0,56,Esperanza Galicia
 tpc-37-esperanza-galicia,tpc-37,0,3,e0224,640.1,130,Esperanza Galicia
 tpc-37-esperanza-galicia,tpc-37,0,4,a183,1050.1,222,Esperanza Galicia
@@ -5835,7 +5835,7 @@ tpc-37-esperanza-galicia,tpc-37,0,75,b19239,26177.1,5105,Esperanza Galicia
 tpc-37-esperanza-galicia,tpc-37,0,76,b19241,26477.1,5173,Esperanza Galicia
 tpc-37-esperanza-galicia,tpc-37,0,77,b19243,26792.1,5244,Esperanza Galicia
 tpc-37-esperanza-galicia,tpc-37,0,78,b19245,27157.2,5326,Esperanza Galicia
-tpc-37-esperanza-galicia,tpc-37,0,79,e0908,27487.2,5400,Playa Rica
+tpc-37-esperanza-galicia,tpc-37,0,79,e0912,27487.2,5400,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,80,e0130,27857.2,5483,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,81,e0131,28097.3,5537,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,82,e0132,28502.3,5628,Playa Rica
@@ -5883,13 +5883,13 @@ tpc-37-esperanza-galicia,tpc-37,0,123,a22,41403.3,8022,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,124,e0146,41718.3,8092,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,125,e0147,42128.4,8185,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,126,e0754,42483.4,8256,Playa Rica
-tpc-37-esperanza-galicia,tpc-37,0,127,e0906,42743.4,8311,Playa Rica
+tpc-37-esperanza-galicia,tpc-37,0,127,e0910,42743.4,8311,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,128,e0277,42998.4,8369,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,129,e0083,43428.5,8465,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,130,e0084,43803.5,8550,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,131,e0085,44173.5,8633,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,132,e0086,44548.6,8717,Playa Rica
-tpc-37-esperanza-galicia,tpc-37,0,133,e0907,44873.6,8790,Playa Rica
+tpc-37-esperanza-galicia,tpc-37,0,133,e0911,44873.6,8790,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,134,e0632,45203.6,8865,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,135,e0293,45578.7,8949,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,136,a23,45928.7,9028,Playa Rica
@@ -5922,8 +5922,8 @@ tpc-37-esperanza-galicia,tpc-37,0,162,e0262,54569.4,10893,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,163,e0263,54924.4,10971,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,164,e0264,55289.4,11046,Playa Rica
 tpc-37-esperanza-galicia,tpc-37,0,165,e0265,55714.5,11131,Playa Rica
-tpc-37-esperanza-galicia,tpc-37,0,166,e0904,56004.5,11189,Playa Rica
-tpc-27-azufral,tpc-27,0,1,e0919,0.0,0,Azufral
+tpc-37-esperanza-galicia,tpc-37,0,166,e0908,56004.5,11189,Playa Rica
+tpc-27-azufral,tpc-27,0,1,e0923,0.0,0,Azufral
 tpc-27-azufral,tpc-27,0,2,e0052,410.0,92,Azufral
 tpc-27-azufral,tpc-27,0,3,e0053,920.0,172,Azufral
 tpc-27-azufral,tpc-27,0,4,e0054,1150.0,218,Azufral
@@ -5941,18 +5941,18 @@ tpc-27-azufral,tpc-27,0,15,e0063,4770.0,992,Azufral
 tpc-27-azufral,tpc-27,0,16,e0064,5205.0,1079,Azufral
 tpc-27-azufral,tpc-27,0,17,e0065,5525.0,1143,Azufral
 tpc-27-azufral,tpc-27,0,18,b18934,5865.0,1211,Azufral
-tpc-27-azufral,tpc-27,0,19,e0922,6265.0,1272,Azufral
+tpc-27-azufral,tpc-27,0,19,e0926,6265.0,1272,Azufral
 tpc-27-azufral,tpc-27,0,20,b18935,6755.0,1321,Azufral
-tpc-27-azufral,tpc-27,0,21,e0954,7465.0,1431,Azufral
-tpc-27-azufral,tpc-27,0,22,e0955,7815.1,1510,Azufral
-tpc-27-azufral,tpc-27,0,23,e0956,8170.1,1590,Azufral
-tpc-27-azufral,tpc-27,0,24,e0957,8615.1,1690,Azufral
-tpc-27-azufral,tpc-27,0,25,e1069,9627.6,1831,Azufral
-tpc-27-azufral,tpc-27,0,26,e1070,10640.1,1972,La Virginia
-tpc-27-azufral,tpc-27,0,27,e1071,11652.6,2112,La Virginia
-tpc-27-azufral,tpc-27,0,28,e0930,12665.1,2289,La Virginia
-tpc-27-azufral,tpc-27,0,29,e0931,13025.1,2370,La Virginia
-tpc-27-azufral,tpc-27,0,30,e0932,13390.1,2452,La Virginia
+tpc-27-azufral,tpc-27,0,21,e0958,7465.0,1431,Azufral
+tpc-27-azufral,tpc-27,0,22,e0959,7815.1,1510,Azufral
+tpc-27-azufral,tpc-27,0,23,e0960,8170.1,1590,Azufral
+tpc-27-azufral,tpc-27,0,24,e0961,8615.1,1690,Azufral
+tpc-27-azufral,tpc-27,0,25,e1074,9627.6,1831,Azufral
+tpc-27-azufral,tpc-27,0,26,e1075,10640.1,1972,La Virginia
+tpc-27-azufral,tpc-27,0,27,e1076,11652.6,2112,La Virginia
+tpc-27-azufral,tpc-27,0,28,e0934,12665.1,2289,La Virginia
+tpc-27-azufral,tpc-27,0,29,e0935,13025.1,2370,La Virginia
+tpc-27-azufral,tpc-27,0,30,e0936,13390.1,2452,La Virginia
 tpc-27-azufral,tpc-27,0,31,b18904,13970.1,2551,La Virginia
 tpc-27-azufral,tpc-27,0,32,e0035,14580.1,2612,La Virginia
 tpc-27-azufral,tpc-27,0,33,b18905,15030.1,2680,La Virginia
@@ -5964,7 +5964,7 @@ tpc-27-azufral,tpc-27,0,38,b19470,16695.1,3013,La Virginia
 tpc-27-azufral,tpc-27,0,39,e0038,16975.1,3073,La Virginia
 tpc-27-azufral,tpc-27,0,40,b18911,17345.1,3155,La Virginia
 tpc-27-azufral,tpc-27,0,41,b18912,17580.1,3207,La Virginia
-tpc-27-azufral,tpc-27,0,42,e0961,17835.1,3261,La Virginia
+tpc-27-azufral,tpc-27,0,42,e0965,17835.1,3261,La Virginia
 tpc-27-azufral,tpc-27,0,43,b18914,18025.1,3304,La Virginia
 tpc-27-azufral,tpc-27,0,44,b18916,18310.1,3368,La Virginia
 tpc-27-azufral,tpc-27,0,45,e0039,18685.1,3450,La Virginia
@@ -5981,7 +5981,7 @@ tpc-27-azufral,tpc-27,0,55,e0047,21750.1,4118,La Virginia
 tpc-27-azufral,tpc-27,0,56,e0048,22095.1,4190,La Virginia
 tpc-27-azufral,tpc-27,0,57,e0049,22495.2,4255,La Virginia
 tpc-27-azufral,tpc-27,0,58,e0050,22850.2,4324,La Virginia
-tpc-27-azufral,tpc-27,0,59,e0919,23040.2,4367,La Virginia
+tpc-27-azufral,tpc-27,0,59,e0923,23040.2,4367,La Virginia
 tpc-16A,tpc-16A,0,1,e0553,0.0,0,Frailes
 tpc-16A,tpc-16A,0,2,b18978,395.0,89,Frailes
 tpc-16A,tpc-16A,0,3,b18976,665.0,150,Frailes
@@ -5989,18 +5989,18 @@ tpc-16A,tpc-16A,0,4,b18975,965.1,217,Frailes
 tpc-16A,tpc-16A,0,5,e0554,1210.1,272,Frailes
 tpc-16A,tpc-16A,0,6,b18982,1435.1,323,Frailes
 tpc-16A,tpc-16A,0,7,e0221,2010.1,386,Frailes
-tpc-16A,tpc-16A,0,8,e0861,2345.1,419,Frailes
+tpc-16A,tpc-16A,0,8,e0862,2345.1,419,Frailes
 tpc-16A,tpc-16A,0,9,b19032,2660.2,451,Frailes
 tpc-16A,tpc-16A,0,10,e0444,2985.1,501,Frailes
 tpc-16A,tpc-16A,0,11,b19033,3130.2,530,Frailes
 tpc-16A,tpc-16A,0,12,b19034,3500.2,604,Frailes
-tpc-16A,tpc-16A,0,13,e1024,3847.9,675,Frailes
-tpc-16A,tpc-16A,0,14,e1025,4169.1,747,Frailes
-tpc-16A,tpc-16A,0,15,e1026,4501.9,822,Frailes
+tpc-16A,tpc-16A,0,13,e1028,3847.9,675,Frailes
+tpc-16A,tpc-16A,0,14,e1029,4169.1,747,Frailes
+tpc-16A,tpc-16A,0,15,e1030,4501.9,822,Frailes
 tpc-16A,tpc-16A,0,16,b18352,4850.3,899,Frailes
 tpc-16A,tpc-16A,0,17,b19137,5245.3,981,Frailes
 tpc-16A,tpc-16A,0,18,b19009,5520.3,1043,Frailes
-tpc-16A,tpc-16A,0,19,e1027,5767.3,1099,Frailes
+tpc-16A,tpc-16A,0,19,e1031,5767.3,1099,Frailes
 tpc-16A,tpc-16A,0,20,e0635,6045.3,1161,Frailes
 tpc-16A,tpc-16A,0,21,e0763,6347.3,1229,Frailes
 tpc-16A,tpc-16A,0,22,e0224,6830.4,1334,Frailes
@@ -6056,11 +6056,11 @@ tpc-16A,tpc-16A,0,71,e0410,23241.3,5025,Los Pinos
 tpc-16A,tpc-16A,0,72,e0690,23631.4,5113,Los Pinos
 tpc-16A,tpc-16A,0,73,e0561,23871.4,5167,Los Pinos
 tpc-16A,tpc-16A,0,74,e0724,24191.4,5239,Los Pinos
-tpc-16A,tpc-16A,0,75,e1028,24534.5,5316,Los Pinos
+tpc-16A,tpc-16A,0,75,e1032,24534.5,5316,Los Pinos
 tpc-16A,tpc-16A,0,76,b19870,24811.4,5378,Los Pinos
 tpc-16A,tpc-16A,0,77,b19210,25086.4,5440,Los Pinos
 tpc-16A,tpc-16A,0,78,b19209,25301.5,5488,Los Pinos
-tpc-16A,tpc-16A,0,79,e1029,25641.6,5565,Los Pinos
+tpc-16A,tpc-16A,0,79,e1033,25641.6,5565,Los Pinos
 tpc-16A,tpc-16A,0,80,b19214,25986.5,5642,Los Pinos
 tpc-16A,tpc-16A,0,81,e0258,26406.5,5737,Los Pinos
 tpc-16A,tpc-16A,0,82,e0259,26786.5,5821,Los Pinos
@@ -6142,7 +6142,7 @@ tpc-43A,tpc-43A,0,50,b18883,16740.9,3571,El Cóngolo
 tpc-43A,tpc-43A,0,51,b18885,17035.9,3637,El Cóngolo
 tpc-43A,tpc-43A,0,52,e0489,17325.9,3702,El Cóngolo
 tpc-43A,tpc-43A,0,53,b18640,17605.9,3765,El Cóngolo
-tpc-43A,tpc-43A,0,54,e0917,17911.0,3834,El Cóngolo
+tpc-43A,tpc-43A,0,54,e0921,17911.0,3834,El Cóngolo
 tpc-43A,tpc-43A,0,55,b18873,18291.0,3914,El Cóngolo
 tpc-43A,tpc-43A,0,56,b18874,18551.0,3972,El Cóngolo
 tpc-43A,tpc-43A,0,57,b18876,18886.0,4047,El Cóngolo
@@ -6154,12 +6154,12 @@ tpc-43A,tpc-43A,0,62,b18542,20316.1,4354,El Cóngolo
 tpc-43A,tpc-43A,0,63,b18543,20641.1,4409,El Cóngolo
 tpc-43A,tpc-43A,0,64,b18593,20861.1,4439,El Cóngolo
 tpc-43A,tpc-43A,0,65,b18594,21091.1,4471,El Cóngolo
-tpc-43A,tpc-43A,0,66,e0962,22142.4,4586,El Cóngolo
-tpc-43A,tpc-43A,0,67,e0963,23186.2,4726,El Cóngolo
-tpc-43A,tpc-43A,0,68,e0964,24135.3,4833,Frailes
-tpc-43A,tpc-43A,0,69,e0872,25296.4,4961,Frailes
-tpc-43A,tpc-43A,0,70,e0965,26196.4,5051,Frailes
-tpc-43A,tpc-43A,0,71,e0966,27114.2,5157,Frailes
+tpc-43A,tpc-43A,0,66,e0966,22142.4,4586,El Cóngolo
+tpc-43A,tpc-43A,0,67,e0967,23186.2,4726,El Cóngolo
+tpc-43A,tpc-43A,0,68,e0968,24135.3,4833,Frailes
+tpc-43A,tpc-43A,0,69,e0874,25296.4,4961,Frailes
+tpc-43A,tpc-43A,0,70,e0969,26196.4,5051,Frailes
+tpc-43A,tpc-43A,0,71,e0970,27114.2,5157,Frailes
 tpc-43A,tpc-43A,0,72,b18470,27996.5,5334,Frailes
 tpc-43A,tpc-43A,0,73,b18846,28456.5,5426,Frailes
 tpc-43A,tpc-43A,0,74,b18690,28766.5,5488,Frailes
@@ -6204,7 +6204,7 @@ tpc-43A,tpc-43A,0,112,e0229,41397.2,8124,Frailes
 tpc-43A,tpc-43A,0,113,e0230,41802.2,8215,Frailes
 tpc-43A,tpc-43A,0,114,e0211,42227.3,8310,Frailes
 tpc-43A,tpc-43A,0,115,e0496,42627.3,8400,Frailes
-tpc-43A,tpc-43A,0,116,e0967,42894.4,8460,Frailes
+tpc-43A,tpc-43A,0,116,e0971,42894.4,8460,Frailes
 tpc-43A,tpc-43A,0,117,a132,43107.3,8508,Frailes
 tpc-43A,tpc-43A,0,118,e0497,43467.3,8589,Frailes
 tpc-43A,tpc-43A,0,119,e0498,43842.3,8674,Frailes
@@ -6226,14 +6226,14 @@ tpc-6-julita,tpc-6,0,10,e0715,2700.0,495,La Julita
 tpc-6-julita,tpc-6,0,11,b19574,3150.1,597,La Julita
 tpc-6-julita,tpc-6,0,12,e0584,3845.1,700,La Julita
 tpc-6-julita,tpc-6,0,13,e0585,4570.1,800,La Julita
-tpc-6-julita,tpc-6,0,14,e1013,4800.1,851,La Julita
+tpc-6-julita,tpc-6,0,14,e1017,4800.1,851,La Julita
 tpc-6-julita,tpc-6,0,15,e0717,5040.1,899,La Julita
 tpc-6-julita,tpc-6,0,16,b19536,5320.1,955,La Julita
 tpc-6-julita,tpc-6,0,17,a29,5530.1,997,La Julita
 tpc-6-julita,tpc-6,0,18,a39,5895.1,1070,La Julita
 tpc-6-julita,tpc-6,0,19,e0769,6300.1,1153,La Julita
 tpc-6-julita,tpc-6,0,20,e0770,6675.1,1237,La Julita
-tpc-6-julita,tpc-6,0,21,e1050,6865.3,1280,La Julita
+tpc-6-julita,tpc-6,0,21,e1055,6865.3,1280,La Julita
 tpc-6-julita,tpc-6,0,22,e0527,7145.1,1343,La Julita
 tpc-6-julita,tpc-6,0,23,e0528,7520.1,1427,La Julita
 tpc-6-julita,tpc-6,0,24,e0529,7850.1,1502,La Julita
@@ -6251,7 +6251,7 @@ tpc-6-julita,tpc-6,0,35,b18527,11070.2,2189,La Julita
 tpc-6-julita,tpc-6,0,36,e0681,11340.2,2229,La Julita
 tpc-6-julita,tpc-6,0,37,b18525,11655.2,2292,La Julita
 tpc-6-julita,tpc-6,0,38,e0682,12060.2,2383,La Julita
-tpc-6-julita,tpc-6,0,39,e1051,12319.7,2441,La Julita
+tpc-6-julita,tpc-6,0,39,e1056,12319.7,2441,La Julita
 tpc-6-julita,tpc-6,0,40,e0002,12530.2,2488,La Julita
 tpc-6-julita,tpc-6,0,41,e0003,12905.2,2573,La Julita
 tpc-6-julita,tpc-6,0,42,e0437,13330.2,2660,La Julita
@@ -6263,9 +6263,9 @@ tpc-6-julita,tpc-6,0,47,e0609,15270.2,3068,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,48,e0610,15690.3,3152,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,49,e0680,16100.3,3237,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,50,e0325,16340.3,3285,Altos de Llano Grande
-tpc-6-julita,tpc-6,0,51,e1052,16742.8,3366,Altos de Llano Grande
+tpc-6-julita,tpc-6,0,51,e1057,16742.8,3366,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,52,e0682,17145.3,3451,Altos de Llano Grande
-tpc-6-julita,tpc-6,0,53,e1051,17403.7,3509,Altos de Llano Grande
+tpc-6-julita,tpc-6,0,53,e1056,17403.7,3509,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,54,e0002,17615.3,3557,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,55,e0003,17985.3,3640,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,56,b18525,18380.3,3728,Altos de Llano Grande
@@ -6282,7 +6282,7 @@ tpc-6-julita,tpc-6,0,66,b20425,21995.4,4475,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,67,e0011,22320.4,4540,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,68,e0275,22645.4,4605,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,69,e0276,23015.4,4679,Altos de Llano Grande
-tpc-6-julita,tpc-6,0,70,e1053,23351.1,4754,Altos de Llano Grande
+tpc-6-julita,tpc-6,0,70,e1058,23351.1,4754,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,71,e0364,23730.4,4836,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,72,b19504,24165.4,4923,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,73,e0579,24600.4,5019,Altos de Llano Grande
@@ -6291,7 +6291,7 @@ tpc-6-julita,tpc-6,0,75,e0581,25265.4,5168,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,76,e0582,25580.4,5239,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,77,b19576,25935.4,5319,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,78,b19508,26130.4,5363,Altos de Llano Grande
-tpc-6-julita,tpc-6,0,79,e1054,26525.6,5452,Altos de Llano Grande
+tpc-6-julita,tpc-6,0,79,e1059,26525.6,5452,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,80,e0583,26920.4,5541,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,81,b19510,27150.4,5587,Altos de Llano Grande
 tpc-6-julita,tpc-6,0,82,b19560,27350.4,5627,Altos de Llano Grande
@@ -6303,9 +6303,9 @@ tpc-6-julita-regreso,tpc-6,1,2,e0609,420.0,91,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,3,e0610,840.0,175,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,4,e0680,1250.0,260,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,5,e0325,1490.0,308,Altos de Llano Grande
-tpc-6-julita-regreso,tpc-6,1,6,e1052,1892.5,389,Altos de Llano Grande
+tpc-6-julita-regreso,tpc-6,1,6,e1057,1892.5,389,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,7,e0682,2295.0,474,Altos de Llano Grande
-tpc-6-julita-regreso,tpc-6,1,8,e1051,2553.5,532,Altos de Llano Grande
+tpc-6-julita-regreso,tpc-6,1,8,e1056,2553.5,532,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,9,e0002,2765.0,579,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,10,e0003,3135.1,663,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,11,b18525,3530.1,751,Altos de Llano Grande
@@ -6322,7 +6322,7 @@ tpc-6-julita-regreso,tpc-6,1,21,b20425,7145.1,1498,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,22,e0011,7470.1,1563,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,23,e0275,7795.1,1628,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,24,e0276,8165.1,1702,Altos de Llano Grande
-tpc-6-julita-regreso,tpc-6,1,25,e1053,8500.9,1777,Altos de Llano Grande
+tpc-6-julita-regreso,tpc-6,1,25,e1058,8500.9,1777,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,26,e0364,8880.1,1859,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,27,b19504,9315.2,1946,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,28,e0579,9750.2,2041,Altos de Llano Grande
@@ -6331,7 +6331,7 @@ tpc-6-julita-regreso,tpc-6,1,30,e0581,10415.2,2191,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,31,e0582,10730.2,2262,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,32,b19576,11085.2,2342,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,33,b19508,11280.2,2386,Altos de Llano Grande
-tpc-6-julita-regreso,tpc-6,1,34,e1054,11675.4,2475,Altos de Llano Grande
+tpc-6-julita-regreso,tpc-6,1,34,e1059,11675.4,2475,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,35,e0583,12070.2,2563,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,36,b19510,12300.2,2610,Altos de Llano Grande
 tpc-6-julita-regreso,tpc-6,1,37,b19560,12500.2,2650,Altos de Llano Grande
@@ -6376,12 +6376,12 @@ tpc-13-hospital-mental,tpc-13,0,35,b19223,11910.8,2434,Hospital Mental
 tpc-13-hospital-mental,tpc-13,0,36,b19169,12285.9,2509,Hospital Mental
 tpc-13-hospital-mental,tpc-13,0,37,e0022,12645.9,2581,Hospital Mental
 tpc-13-hospital-mental,tpc-13,0,38,b19434,13005.9,2653,Hospital Mental
-tpc-13-hospital-mental,tpc-13,0,39,e1047,13249.5,2702,Hospital Mental
+tpc-13-hospital-mental,tpc-13,0,39,e1051,13249.5,2702,Hospital Mental
 tpc-13-hospital-mental,tpc-13,0,40,e0245,13590.9,2778,Hospital Mental
 tpc-13-hospital-mental,tpc-13,0,41,e0246,13861.0,2839,Hospital Mental
 tpc-13-hospital-mental,tpc-13,0,42,e0541,14116.0,2896,Hospital Mental
-tpc-13-hospital-mental,tpc-13,0,43,e1048,14491.4,2981,Hospital Mental
-tpc-13-hospital-mental,tpc-13,0,44,e1049,14904.5,3074,El Estanquillo
+tpc-13-hospital-mental,tpc-13,0,43,e1052,14491.4,2981,Hospital Mental
+tpc-13-hospital-mental,tpc-13,0,44,e1053,14904.5,3074,El Estanquillo
 tpc-13-hospital-mental,tpc-13,0,45,b19197,15316.1,3162,El Estanquillo
 tpc-13-hospital-mental,tpc-13,0,46,b19274,15656.1,3230,El Estanquillo
 tpc-13-hospital-mental,tpc-13,0,47,b19199,15996.1,3298,El Estanquillo
@@ -6425,8 +6425,8 @@ tpc-13-hospital-mental,tpc-13,0,84,e0346,28227.0,5916,El Estanquillo
 tpc-13-hospital-mental,tpc-13,0,85,e0347,28622.0,5996,El Estanquillo
 tpc-13-hospital-mental,tpc-13,0,86,e0348,28922.0,6026,El Estanquillo
 tpc-13-hospital-mental,tpc-13,0,87,e0303,29322.0,6087,El Estanquillo
-tpc-14-el-manzano,tpc-14,0,1,e0843,0.0,0,El Manzano
-tpc-14-el-manzano,tpc-14,0,2,e0844,320.5,51,El Manzano
+tpc-14-el-manzano,tpc-14,0,1,e0844,0.0,0,El Manzano
+tpc-14-el-manzano,tpc-14,0,2,e0845,320.5,51,El Manzano
 tpc-14-el-manzano,tpc-14,0,3,b19023,640.0,123,El Manzano
 tpc-14-el-manzano,tpc-14,0,4,b19025,885.0,178,El Manzano
 tpc-14-el-manzano,tpc-14,0,5,b19028,1250.0,261,El Manzano
@@ -6497,22 +6497,22 @@ tpc-14-el-manzano,tpc-14,0,69,o5432436299,29250.1,5124,El Manzano
 tpc-14-el-manzano,tpc-14,0,70,e0192,30105.1,5242,El Manzano
 tpc-14-el-manzano,tpc-14,0,71,e0193,30930.1,5356,El Manzano
 tpc-14-el-manzano,tpc-14,0,72,e0194,31810.1,5454,El Manzano
-tpc-14-el-manzano,tpc-14,0,73,e0845,32793.4,5552,El Manzano
-tpc-14-el-manzano,tpc-14,0,74,e0846,33776.6,5650,El Manzano
-tpc-14-el-manzano,tpc-14,0,75,e0847,34759.9,5749,El Manzano
-tpc-14-el-manzano,tpc-14,0,76,e0848,35743.1,5847,El Manzano
-tpc-14-el-manzano,tpc-14,0,77,e0849,36783.0,5951,El Manzano
-tpc-14-el-manzano,tpc-14,0,78,e0850,37709.6,6044,El Manzano
-tpc-14-el-manzano,tpc-14,0,79,e0851,38692.8,6142,El Manzano
-tpc-14-el-manzano,tpc-14,0,80,e0852,39676.1,6240,El Manzano
-tpc-14-el-manzano,tpc-14,0,81,e0853,40659.3,6339,Villa Carola
-tpc-14-el-manzano,tpc-14,0,82,e0854,41642.5,6437,Villa Carola
-tpc-14-el-manzano,tpc-14,0,83,e0855,42638.2,6536,Villa Carola
-tpc-14-el-manzano,tpc-14,0,84,e0856,43609.0,6634,Villa Carola
-tpc-14-el-manzano,tpc-14,0,85,e0857,44592.2,6732,Villa Carola
-tpc-14-el-manzano,tpc-14,0,86,e0858,45575.5,6830,Villa Carola
-tpc-14-el-manzano,tpc-14,0,87,e0859,46558.7,6929,Villa Carola
-tpc-14-el-manzano,tpc-14,0,88,e0860,47542.0,7027,Villa Carola
+tpc-14-el-manzano,tpc-14,0,73,e0846,32793.4,5552,El Manzano
+tpc-14-el-manzano,tpc-14,0,74,e0847,33776.6,5650,El Manzano
+tpc-14-el-manzano,tpc-14,0,75,e0848,34759.9,5749,El Manzano
+tpc-14-el-manzano,tpc-14,0,76,e0849,35743.1,5847,El Manzano
+tpc-14-el-manzano,tpc-14,0,77,e0850,36783.0,5951,El Manzano
+tpc-14-el-manzano,tpc-14,0,78,e0851,37709.6,6044,El Manzano
+tpc-14-el-manzano,tpc-14,0,79,e0852,38692.8,6142,El Manzano
+tpc-14-el-manzano,tpc-14,0,80,e0853,39676.1,6240,El Manzano
+tpc-14-el-manzano,tpc-14,0,81,e0854,40659.3,6339,Villa Carola
+tpc-14-el-manzano,tpc-14,0,82,e0855,41642.5,6437,Villa Carola
+tpc-14-el-manzano,tpc-14,0,83,e0856,42638.2,6536,Villa Carola
+tpc-14-el-manzano,tpc-14,0,84,e0857,43609.0,6634,Villa Carola
+tpc-14-el-manzano,tpc-14,0,85,e0858,44592.2,6732,Villa Carola
+tpc-14-el-manzano,tpc-14,0,86,e0859,45575.5,6830,Villa Carola
+tpc-14-el-manzano,tpc-14,0,87,e0860,46558.7,6929,Villa Carola
+tpc-14-el-manzano,tpc-14,0,88,e0861,47542.0,7027,Villa Carola
 tpc-14-el-manzano,tpc-14,0,89,e0195,48525.2,7125,Villa Carola
 tpc-14-el-manzano,tpc-14,0,90,e0196,49410.2,7214,Villa Carola
 tpc-14-el-manzano,tpc-14,0,91,a116,50260.2,7316,Villa Carola
@@ -6563,13 +6563,13 @@ tpc-14-el-manzano,tpc-14,0,135,b18955,69755.3,10842,Villa Carola
 tpc-14-el-manzano,tpc-14,0,136,e0159,70385.3,10905,Villa Carola
 tpc-14-el-manzano,tpc-14,0,137,e0479,70740.3,10958,Villa Carola
 tpc-14-el-manzano,tpc-14,0,138,e0221,71150.3,11000,Villa Carola
-tpc-14-el-manzano,tpc-14,0,139,e0861,71482.8,11034,Villa Carola
+tpc-14-el-manzano,tpc-14,0,139,e0862,71482.8,11034,Villa Carola
 tpc-14-el-manzano,tpc-14,0,140,a108,71865.3,11118,Villa Carola
-tpc-14-el-manzano,tpc-14,0,141,e0862,72105.3,11172,Villa Carola
+tpc-14-el-manzano,tpc-14,0,141,e0863,72105.3,11172,Villa Carola
 tpc-14-el-manzano,tpc-14,0,142,b18975,72345.3,11226,Villa Carola
 tpc-14-el-manzano,tpc-14,0,143,e0554,72590.3,11281,Villa Carola
-tpc-14-el-manzano,tpc-14,0,144,e0863,72864.8,11343,Villa Carola
-tpc-14-el-manzano,tpc-14,0,145,e0843,73130.3,11382,Villa Carola
+tpc-14-el-manzano,tpc-14,0,144,e0864,72864.8,11343,Villa Carola
+tpc-14-el-manzano,tpc-14,0,145,e0844,73130.3,11382,Villa Carola
 tpc-14-alegrias,tpc-14,0,1,b18978,0.0,0,Alegrías
 tpc-14-alegrias,tpc-14,0,2,b18976,260.0,59,Alegrías
 tpc-14-alegrias,tpc-14,0,3,b19025,465.0,105,Alegrías
@@ -6583,11 +6583,11 @@ tpc-14-alegrias,tpc-14,0,10,e0479,3500.2,556,Alegrías
 tpc-14-alegrias,tpc-14,0,11,b18974,3800.2,587,Alegrías
 tpc-14-alegrias,tpc-14,0,12,b19020,4655.3,672,Alegrías
 tpc-14-alegrias,tpc-14,0,13,b19022,4940.3,725,Alegrías
-tpc-14-alegrias,tpc-14,0,14,e0863,5165.3,776,Alegrías
+tpc-14-alegrias,tpc-14,0,14,e0864,5165.3,776,Alegrías
 tpc-14-alegrias,tpc-14,0,15,e0160,5760.3,859,Alegrías
 tpc-14-alegrias,tpc-14,0,16,e0161,6620.4,978,Alegrías
 tpc-14-alegrias,tpc-14,0,17,e0162,7355.4,1080,Alegrías
-tpc-14-alegrias,tpc-14,0,18,e0844,7975.5,1171,Alegrías
+tpc-14-alegrias,tpc-14,0,18,e0845,7975.5,1171,Alegrías
 tpc-14-alegrias,tpc-14,0,19,b18982,8295.5,1243,Alegrías
 tpc-14-alegrias,tpc-14,0,20,b19102,9025.5,1346,Alegrías
 tpc-14-alegrias,tpc-14,0,21,b18388,9245.5,1390,Alegrías
@@ -6643,18 +6643,18 @@ tpc-14-alegrias,tpc-14,0,70,a115,28576.7,5015,Alegrías
 tpc-14-alegrias,tpc-14,0,71,o5432436299,28831.7,5050,Alegrías
 tpc-14-alegrias,tpc-14,0,72,e0192,29686.8,5169,Los Pinos
 tpc-14-alegrias,tpc-14,0,73,e0193,30511.8,5283,Los Pinos
-tpc-14-alegrias,tpc-14,0,74,e0823,31401.9,5381,Los Pinos
-tpc-14-alegrias,tpc-14,0,75,e0878,32136.4,5455,Los Pinos
-tpc-14-alegrias,tpc-14,0,76,e0841,33042.0,5547,Los Pinos
-tpc-14-alegrias,tpc-14,0,77,e0879,33870.7,5729,Los Pinos
+tpc-14-alegrias,tpc-14,0,74,e0824,31401.9,5381,Los Pinos
+tpc-14-alegrias,tpc-14,0,75,e0880,32136.4,5455,Los Pinos
+tpc-14-alegrias,tpc-14,0,76,e0842,33042.0,5547,Los Pinos
+tpc-14-alegrias,tpc-14,0,77,e0881,33870.7,5729,Los Pinos
 tpc-14-alegrias,tpc-14,0,78,a117,34732.1,5848,Los Pinos
 tpc-14-alegrias,tpc-14,0,79,e0192,35082.1,5896,Los Pinos
-tpc-14-alegrias,tpc-14,0,80,e0880,35456.5,5948,Los Pinos
-tpc-14-alegrias,tpc-14,0,81,e0881,35807.1,6012,Los Pinos
-tpc-14-alegrias,tpc-14,0,82,e0882,36169.6,6094,Los Pinos
-tpc-14-alegrias,tpc-14,0,83,e0823,36532.2,6160,Los Pinos
-tpc-14-alegrias,tpc-14,0,84,e0878,37327.9,6241,Los Pinos
-tpc-14-alegrias,tpc-14,0,85,e0841,38172.3,6326,Los Pinos
+tpc-14-alegrias,tpc-14,0,80,e0882,35456.5,5948,Los Pinos
+tpc-14-alegrias,tpc-14,0,81,e0883,35807.1,6012,Los Pinos
+tpc-14-alegrias,tpc-14,0,82,e0884,36169.6,6094,Los Pinos
+tpc-14-alegrias,tpc-14,0,83,e0824,36532.2,6160,Los Pinos
+tpc-14-alegrias,tpc-14,0,84,e0880,37327.9,6241,Los Pinos
+tpc-14-alegrias,tpc-14,0,85,e0842,38172.3,6326,Los Pinos
 tpc-14-alegrias,tpc-14,0,86,a116,39207.3,6446,Los Pinos
 tpc-14-alegrias,tpc-14,0,87,a117,40192.4,6583,Los Pinos
 tpc-14-alegrias,tpc-14,0,88,o5432436299,40697.4,6653,Los Pinos
@@ -6705,31 +6705,31 @@ tpc-14-alegrias,tpc-14,0,132,e0479,59693.5,10090,Los Pinos
 tpc-14-alegrias,tpc-14,0,133,b18974,59988.6,10120,Los Pinos
 tpc-14-alegrias,tpc-14,0,134,b19020,60843.6,10206,Los Pinos
 tpc-14-alegrias,tpc-14,0,135,b19022,61133.6,10259,Los Pinos
-tpc-14-alegrias,tpc-14,0,136,e0863,61353.6,10309,Los Pinos
+tpc-14-alegrias,tpc-14,0,136,e0864,61353.6,10309,Los Pinos
 tpc-14-alegrias,tpc-14,0,137,e0160,61953.7,10393,Los Pinos
 tpc-14-alegrias,tpc-14,0,138,e0161,62808.7,10511,Los Pinos
 tpc-14-alegrias,tpc-14,0,139,e0162,63543.8,10613,Los Pinos
-tpc-14-alegrias,tpc-14,0,140,e0844,64168.8,10706,Los Pinos
+tpc-14-alegrias,tpc-14,0,140,e0845,64168.8,10706,Los Pinos
 tpc-14-alegrias,tpc-14,0,141,b19023,64488.8,10778,Los Pinos
 tpc-14-alegrias,tpc-14,0,142,b19025,64728.8,10832,Los Pinos
-tpc-14-alegrias,tpc-14,0,143,e0842,64973.9,10887,Los Pinos
+tpc-14-alegrias,tpc-14,0,143,e0843,64973.9,10887,Los Pinos
 tpc-14-alegrias,tpc-14,0,144,e0222,65248.9,10949,Los Pinos
 tpc-14-alegrias,tpc-14,0,145,b18976,65463.9,10997,Los Pinos
 tpc-14-alegrias,tpc-14,0,146,b18978,65723.9,11055,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,1,e0192,0.0,0,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,2,e0193,825.0,114,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,3,e0823,1715.1,213,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,4,e0878,2449.7,286,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,5,e0841,3355.2,378,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,6,e0879,4183.9,560,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,3,e0824,1715.1,213,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,4,e0880,2449.7,286,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,5,e0842,3355.2,378,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,6,e0881,4183.9,560,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,7,a117,5045.3,679,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,8,e0192,5395.3,728,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,9,e0880,5769.7,780,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,10,e0881,6120.4,844,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,11,e0882,6482.9,925,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,12,e0823,6845.4,992,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,13,e0878,7641.2,1073,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,14,e0841,8485.5,1157,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,9,e0882,5769.7,780,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,10,e0883,6120.4,844,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,11,e0884,6482.9,925,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,12,e0824,6845.4,992,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,13,e0880,7641.2,1073,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,14,e0842,8485.5,1157,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,15,a116,9520.6,1278,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,16,a117,10505.6,1414,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,17,o5432436299,11010.7,1484,Los Pinos
@@ -6780,14 +6780,14 @@ tpc-14-alegrias-regreso,tpc-14,1,61,e0479,30006.8,4921,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,62,b18974,30301.8,4951,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,63,b19020,31156.8,5037,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,64,b19022,31446.9,5090,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,65,e0863,31666.9,5140,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,65,e0864,31666.9,5140,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,66,e0160,32266.9,5224,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,67,e0161,33122.0,5343,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,68,e0162,33857.0,5444,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,69,e0844,34482.0,5537,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,69,e0845,34482.0,5537,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,70,b19023,34802.1,5609,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,71,b19025,35042.1,5663,Los Pinos
-tpc-14-alegrias-regreso,tpc-14,1,72,e0842,35287.1,5718,Los Pinos
+tpc-14-alegrias-regreso,tpc-14,1,72,e0843,35287.1,5718,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,73,e0222,35562.1,5780,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,74,b18976,35777.1,5828,Los Pinos
 tpc-14-alegrias-regreso,tpc-14,1,75,b18978,36037.1,5887,Los Pinos
@@ -6862,33 +6862,33 @@ tpc-14-montelargo-ida,tpc-14,0,68,a115,28575.8,5015,Montelargo
 tpc-14-montelargo-ida,tpc-14,0,69,o5432436299,28830.8,5050,Montelargo
 tpc-14-montelargo-ida,tpc-14,0,70,e0192,29685.8,5168,Montelargo
 tpc-14-montelargo-ida,tpc-14,0,71,e0193,30510.8,5283,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,72,e0823,31400.2,5381,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,73,e0824,32466.4,5488,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,74,e0825,33346.1,5576,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,75,e0826,34422.0,5683,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,76,e0827,35461.3,5787,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,77,e0828,36356.6,5877,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,78,e0829,37355.5,5977,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,79,e0830,38333.3,6074,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,72,e0824,31400.2,5381,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,73,e0825,32466.4,5488,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,74,e0826,33346.1,5576,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,75,e0827,34422.0,5683,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,76,e0828,35461.3,5787,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,77,e0829,36356.6,5877,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,78,e0830,37355.5,5977,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,79,e0831,38333.3,6074,Montelargo
 tpc-14-montelargo-ida,tpc-14,0,80,b18441,39311.1,6206,Montelargo
 tpc-14-montelargo-ida,tpc-14,0,81,b18442,39841.1,6326,Montelargo
 tpc-14-montelargo-ida,tpc-14,0,82,b18443,40191.1,6404,Montelargo
 tpc-14-montelargo-ida,tpc-14,0,83,b18444,40951.1,6575,Montelargo
 tpc-14-montelargo-ida,tpc-14,0,84,b18445,41961.1,6803,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,85,e0831,42175.5,6851,Montelargo
-tpc-14-montelargo-ida,tpc-14,0,86,e0832,42519.4,6928,Montelargo
-tpc-14-montelargo-regreso,tpc-14,1,1,e0832,0.0,0,Los Pinos
+tpc-14-montelargo-ida,tpc-14,0,85,e0832,42175.5,6851,Montelargo
+tpc-14-montelargo-ida,tpc-14,0,86,e0833,42519.4,6928,Montelargo
+tpc-14-montelargo-regreso,tpc-14,1,1,e0833,0.0,0,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,2,b18465,341.8,77,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,3,e0833,1555.9,350,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,3,e0834,1555.9,350,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,4,b18466,2676.9,602,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,5,e0834,3710.8,761,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,6,e0835,4744.7,864,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,7,e0836,5857.7,976,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,8,e0837,6753.0,1065,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,9,e0838,7846.4,1174,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,10,e0839,8868.2,1277,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,11,e0840,9914.3,1381,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,12,e0841,10946.9,1485,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,5,e0835,3710.8,761,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,6,e0836,4744.7,864,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,7,e0837,5857.7,976,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,8,e0838,6753.0,1065,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,9,e0839,7846.4,1174,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,10,e0840,8868.2,1277,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,11,e0841,9914.3,1381,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,12,e0842,10946.9,1485,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,13,a116,11982.1,1605,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,14,a117,12967.1,1742,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,15,o5432436299,13472.2,1811,Los Pinos
@@ -6944,7 +6944,7 @@ tpc-14-montelargo-regreso,tpc-14,1,64,e0161,35582.8,5670,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,65,e0162,36317.8,5772,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,66,b19023,37262.8,5936,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,67,b19025,37502.8,5990,Los Pinos
-tpc-14-montelargo-regreso,tpc-14,1,68,e0842,37746.6,6045,Los Pinos
+tpc-14-montelargo-regreso,tpc-14,1,68,e0843,37746.6,6045,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,69,e0222,38022.8,6107,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,70,b18976,38237.8,6156,Los Pinos
 tpc-14-montelargo-regreso,tpc-14,1,71,b18978,38497.8,6214,Los Pinos
@@ -7003,19 +7003,19 @@ tpc-24-combia,tpc-24,0,52,b19512,16440.8,3426,Crucero de Combia
 tpc-24-combia,tpc-24,0,53,b19514,16890.8,3488,Crucero de Combia
 tpc-24-combia,tpc-24,0,54,b19525,17085.8,3525,Crucero de Combia
 tpc-24-combia,tpc-24,0,55,b19527,17345.8,3561,Crucero de Combia
-tpc-24-combia,tpc-24,0,56,e1007,18402.0,3707,Crucero de Combia
-tpc-24-combia,tpc-24,0,57,e1008,19389.7,3844,Crucero de Combia
-tpc-24-combia,tpc-24,0,58,e1009,20485.0,3996,Crucero de Combia
-tpc-24-combia,tpc-24,0,59,e1010,21660.6,4159,Los Pinos
-tpc-24-combia,tpc-24,0,60,e1011,22667.5,4298,Los Pinos
-tpc-24-combia,tpc-24,0,61,e1012,23731.9,4445,Los Pinos
+tpc-24-combia,tpc-24,0,56,e1011,18402.0,3707,Crucero de Combia
+tpc-24-combia,tpc-24,0,57,e1012,19389.7,3844,Crucero de Combia
+tpc-24-combia,tpc-24,0,58,e1013,20485.0,3996,Crucero de Combia
+tpc-24-combia,tpc-24,0,59,e1014,21660.6,4159,Los Pinos
+tpc-24-combia,tpc-24,0,60,e1015,22667.5,4298,Los Pinos
+tpc-24-combia,tpc-24,0,61,e1016,23731.9,4445,Los Pinos
 tpc-24-combia,tpc-24,0,62,b19529,24796.2,4593,Los Pinos
 tpc-24-combia,tpc-24,0,63,b19561,25191.2,4653,Los Pinos
 tpc-24-combia,tpc-24,0,64,b19531,25471.2,4709,Los Pinos
 tpc-24-combia,tpc-24,0,65,b19573,25761.2,4767,Los Pinos
 tpc-24-combia,tpc-24,0,66,e0584,26481.3,4874,Los Pinos
 tpc-24-combia,tpc-24,0,67,e0585,27206.3,4974,Los Pinos
-tpc-24-combia,tpc-24,0,68,e1013,27437.1,5025,Los Pinos
+tpc-24-combia,tpc-24,0,68,e1017,27437.1,5025,Los Pinos
 tpc-24-combia,tpc-24,0,69,e0717,27676.3,5073,Los Pinos
 tpc-24-combia,tpc-24,0,70,b19536,27956.3,5129,Los Pinos
 tpc-24-combia,tpc-24,0,71,b19504,28201.4,5178,Los Pinos
@@ -7060,7 +7060,7 @@ tpc-24-combia,tpc-24,0,109,b18974,40887.0,7794,Los Pinos
 tpc-24-combia,tpc-24,0,110,b19020,41742.0,7880,Los Pinos
 tpc-24-combia,tpc-24,0,111,b19022,42032.0,7933,Los Pinos
 tpc-24-combia,tpc-24,0,112,e0590,42377.0,8011,Los Pinos
-tpc-24-combia,tpc-24,0,113,e1014,42634.2,8069,Los Pinos
+tpc-24-combia,tpc-24,0,113,e1018,42634.2,8069,Los Pinos
 tpc-24-combia,tpc-24,0,114,b18978,42862.1,8120,Los Pinos
 tpc-24-campestre,tpc-24,0,1,b18978,0.0,0,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,2,e0571,465.0,105,Altos de Llano Grande
@@ -7088,14 +7088,14 @@ tpc-24-campestre,tpc-24,0,23,e0353,7320.5,1525,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,24,e0224,7685.5,1603,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,25,a183,8090.5,1694,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,26,e0225,8395.5,1763,Altos de Llano Grande
-tpc-24-campestre,tpc-24,0,27,e1016,8732.7,1839,Altos de Llano Grande
+tpc-24-campestre,tpc-24,0,27,e1020,8732.7,1839,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,28,e0341,9185.6,1941,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,29,e0342,9490.6,2009,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,30,e0346,9880.6,2097,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,31,e0347,10275.6,2178,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,32,e0348,10575.7,2208,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,33,e0645,11705.7,2382,Altos de Llano Grande
-tpc-24-campestre,tpc-24,0,34,e1017,12058.2,2461,Altos de Llano Grande
+tpc-24-campestre,tpc-24,0,34,e1021,12058.2,2461,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,35,e0452,12435.8,2542,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,36,e0453,12895.8,2634,Altos de Llano Grande
 tpc-24-campestre,tpc-24,0,37,e0454,13215.8,2698,Altos de Llano Grande
@@ -7123,7 +7123,7 @@ tpc-24-campestre,tpc-24,0,58,b19531,19611.2,3940,Los Pinos
 tpc-24-campestre,tpc-24,0,59,b19573,19906.3,3999,Los Pinos
 tpc-24-campestre,tpc-24,0,60,e0584,20626.3,4105,Los Pinos
 tpc-24-campestre,tpc-24,0,61,e0585,21351.3,4206,Los Pinos
-tpc-24-campestre,tpc-24,0,62,e1013,21581.4,4256,Los Pinos
+tpc-24-campestre,tpc-24,0,62,e1017,21581.4,4256,Los Pinos
 tpc-24-campestre,tpc-24,0,63,e0717,21816.4,4304,Los Pinos
 tpc-24-campestre,tpc-24,0,64,b19536,22101.4,4361,Los Pinos
 tpc-24-campestre,tpc-24,0,65,b19504,22346.4,4410,Los Pinos
@@ -7134,7 +7134,7 @@ tpc-24-campestre,tpc-24,0,69,e0468,23796.5,4700,Los Pinos
 tpc-24-campestre,tpc-24,0,70,e0469,24146.5,4770,Los Pinos
 tpc-24-campestre,tpc-24,0,71,e0470,24516.5,4844,Los Pinos
 tpc-24-campestre,tpc-24,0,72,e0471,24871.6,4915,Los Pinos
-tpc-24-campestre,tpc-24,0,73,e1018,25265.7,5001,Los Pinos
+tpc-24-campestre,tpc-24,0,73,e1022,25265.7,5001,Los Pinos
 tpc-24-campestre,tpc-24,0,74,e0643,25726.6,5104,Los Pinos
 tpc-24-campestre,tpc-24,0,75,e0304,26676.7,5241,Los Pinos
 tpc-24-campestre,tpc-24,0,76,e0305,27056.7,5279,Los Pinos
@@ -7168,7 +7168,7 @@ tpc-24-campestre,tpc-24,0,103,b18974,35877.3,7143,Los Pinos
 tpc-24-campestre,tpc-24,0,104,b19020,36732.3,7228,Los Pinos
 tpc-24-campestre,tpc-24,0,105,b19022,37022.3,7282,Los Pinos
 tpc-24-campestre,tpc-24,0,106,e0590,37367.3,7360,Los Pinos
-tpc-24-campestre,tpc-24,0,107,e1014,37622.4,7417,Los Pinos
+tpc-24-campestre,tpc-24,0,107,e1018,37622.4,7417,Los Pinos
 tpc-24-campestre,tpc-24,0,108,b18978,37852.4,7469,Los Pinos
 tpc-28-gaitan,tpc-28,0,1,b19101,0.0,0,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,2,b19102,570.1,81,Gaitán Bajo
@@ -7202,13 +7202,13 @@ tpc-28-gaitan,tpc-28,0,29,e0605,9286.6,1959,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,30,a181,9711.7,2044,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,31,e0548,9951.7,2095,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,32,e0420,10256.8,2164,Gaitán Bajo
-tpc-28-gaitan,tpc-28,0,33,e1022,10501.8,2219,Gaitán Bajo
+tpc-28-gaitan,tpc-28,0,33,e1026,10501.8,2219,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,34,o1947974056,10746.9,2272,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,35,e0549,10986.9,2322,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,36,o10289545844,11357.0,2406,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,37,o1947984615,11597.0,2454,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,38,e0439,11942.1,2523,Gaitán Bajo
-tpc-28-gaitan,tpc-28,0,39,e1055,12202.1,2580,Gaitán Bajo
+tpc-28-gaitan,tpc-28,0,39,e1060,12202.1,2580,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,40,a178,12462.2,2638,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,41,e0598,12742.2,2701,Gaitán Bajo
 tpc-28-gaitan,tpc-28,0,42,a196,13022.3,2764,Gaitán Bajo
@@ -7229,7 +7229,7 @@ tpc-28-gaitan,tpc-28,0,56,e0418,17508.0,3773,La Romelia
 tpc-28-gaitan,tpc-28,0,57,a181,17848.1,3842,La Romelia
 tpc-28-gaitan,tpc-28,0,58,e0548,18093.1,3894,La Romelia
 tpc-28-gaitan,tpc-28,0,59,e0420,18398.2,3962,La Romelia
-tpc-28-gaitan,tpc-28,0,60,e1022,18638.2,4016,La Romelia
+tpc-28-gaitan,tpc-28,0,60,e1026,18638.2,4016,La Romelia
 tpc-28-gaitan,tpc-28,0,61,o1947974056,18883.3,4069,La Romelia
 tpc-28-gaitan,tpc-28,0,62,e0549,19128.3,4121,La Romelia
 tpc-28-gaitan,tpc-28,0,63,o10289545844,19498.4,4204,La Romelia
@@ -7315,7 +7315,7 @@ tpc-33-guacari,tpc-33,0,52,b18535,17361.3,3573,Guacarí
 tpc-33-guacari,tpc-33,0,53,e0117,17701.3,3641,Guacarí
 tpc-33-guacari,tpc-33,0,54,e0118,18046.3,3710,Guacarí
 tpc-33-guacari,tpc-33,0,55,e0119,18286.4,3758,Guacarí
-tpc-33-guacari,tpc-33,0,56,e0868,18583.7,3818,Guacarí
+tpc-33-guacari,tpc-33,0,56,e0870,18583.7,3818,Guacarí
 tpc-33-guacari,tpc-33,0,57,o6513479473,18836.4,3871,Guacarí
 tpc-33-guacari,tpc-33,0,58,b19877,19211.4,3954,Guacarí
 tpc-33-guacari,tpc-33,0,59,b18797,19646.5,4052,Guacarí
@@ -7324,35 +7324,35 @@ tpc-33-guacari,tpc-33,0,61,b18800,20156.5,4167,Guacarí
 tpc-33-guacari,tpc-33,0,62,e0399,20446.5,4232,Guacarí
 tpc-33-guacari,tpc-33,0,63,e0400,20766.5,4304,Guacarí
 tpc-33-guacari,tpc-33,0,64,e0459,21106.6,4380,Guacarí
-tpc-33-guacari,tpc-33,0,65,e0869,21465.7,4461,Guacarí
-tpc-33-guacari,tpc-33,0,66,e0870,21772.0,4530,Guacarí
+tpc-33-guacari,tpc-33,0,65,e0871,21465.7,4461,Guacarí
+tpc-33-guacari,tpc-33,0,66,e0872,21772.0,4530,Guacarí
 tpc-33-guacari,tpc-33,0,67,b18439,22111.6,4606,Guacarí
-tpc-33-guacari,tpc-33,0,68,e0871,22452.9,4674,Guacarí
-tpc-33-guacari,tpc-33,0,69,e0872,22860.8,4756,Guacarí
-tpc-33-guacari,tpc-33,0,70,e0873,23127.7,4784,Guacarí
-tpc-33-guacari,tpc-33,0,71,e0834,23476.8,4819,Guacarí
-tpc-33-guacari,tpc-33,0,72,e0835,24511.8,4922,Guacarí
-tpc-33-guacari,tpc-33,0,73,e0836,25626.9,5034,Guacarí
-tpc-33-guacari,tpc-33,0,74,e0837,26522.0,5123,Guacarí
-tpc-33-guacari,tpc-33,0,75,e0838,27612.1,5232,Guacarí
-tpc-33-guacari,tpc-33,0,76,e0839,28637.1,5335,Guacarí
-tpc-33-guacari,tpc-33,0,77,e0840,29682.2,5439,Guacarí
-tpc-33-guacari,tpc-33,0,78,e0841,30712.3,5542,Guacarí
+tpc-33-guacari,tpc-33,0,68,e0873,22452.9,4674,Guacarí
+tpc-33-guacari,tpc-33,0,69,e0874,22860.8,4756,Guacarí
+tpc-33-guacari,tpc-33,0,70,e0875,23127.7,4784,Guacarí
+tpc-33-guacari,tpc-33,0,71,e0835,23476.8,4819,Guacarí
+tpc-33-guacari,tpc-33,0,72,e0836,24511.8,4922,Guacarí
+tpc-33-guacari,tpc-33,0,73,e0837,25626.9,5034,Guacarí
+tpc-33-guacari,tpc-33,0,74,e0838,26522.0,5123,Guacarí
+tpc-33-guacari,tpc-33,0,75,e0839,27612.1,5232,Guacarí
+tpc-33-guacari,tpc-33,0,76,e0840,28637.1,5335,Guacarí
+tpc-33-guacari,tpc-33,0,77,e0841,29682.2,5439,Guacarí
+tpc-33-guacari,tpc-33,0,78,e0842,30712.3,5542,Guacarí
 tpc-33-guacari,tpc-33,0,79,e0194,31797.4,5651,La Romelia
-tpc-33-guacari,tpc-33,0,80,e0195,32617.4,5733,La Romelia
+tpc-33-guacari,tpc-33,0,80,e0866,32567.4,5728,La Romelia
 tpc-33-guacari,tpc-33,0,81,e0196,33502.5,5821,La Romelia
-tpc-33-guacari,tpc-33,0,82,e0823,34612.6,5932,La Romelia
-tpc-33-guacari,tpc-33,0,83,e0824,35682.7,6039,La Romelia
-tpc-33-guacari,tpc-33,0,84,e0825,36562.7,6127,La Romelia
-tpc-33-guacari,tpc-33,0,85,e0826,37637.8,6235,La Romelia
-tpc-33-guacari,tpc-33,0,86,e0827,38677.9,6339,La Romelia
-tpc-33-guacari,tpc-33,0,87,e0828,39572.9,6428,La Romelia
-tpc-33-guacari,tpc-33,0,88,e0829,40568.0,6528,La Romelia
-tpc-33-guacari,tpc-33,0,89,e0830,41548.1,6626,La Romelia
-tpc-33-guacari,tpc-33,0,90,e0874,42233.3,6694,La Romelia
+tpc-33-guacari,tpc-33,0,82,e0824,34612.6,5932,La Romelia
+tpc-33-guacari,tpc-33,0,83,e0825,35682.7,6039,La Romelia
+tpc-33-guacari,tpc-33,0,84,e0826,36562.7,6127,La Romelia
+tpc-33-guacari,tpc-33,0,85,e0827,37637.8,6235,La Romelia
+tpc-33-guacari,tpc-33,0,86,e0828,38677.9,6339,La Romelia
+tpc-33-guacari,tpc-33,0,87,e0829,39572.9,6428,La Romelia
+tpc-33-guacari,tpc-33,0,88,e0830,40568.0,6528,La Romelia
+tpc-33-guacari,tpc-33,0,89,e0831,41548.1,6626,La Romelia
+tpc-33-guacari,tpc-33,0,90,e0876,42233.3,6694,La Romelia
 tpc-33-guacari,tpc-33,0,91,b18467,42933.2,6833,La Romelia
-tpc-33-guacari,tpc-33,0,92,e0875,43318.4,6917,La Romelia
-tpc-33-guacari,tpc-33,0,93,e0876,43741.8,7012,La Romelia
+tpc-33-guacari,tpc-33,0,92,e0877,43318.4,6917,La Romelia
+tpc-33-guacari,tpc-33,0,93,e0878,43741.8,7012,La Romelia
 tpc-33-guacari,tpc-33,0,94,e0460,44128.3,7099,La Romelia
 tpc-33-guacari,tpc-33,0,95,e0406,44578.3,7200,La Romelia
 tpc-33-guacari,tpc-33,0,96,e0461,44913.3,7276,La Romelia
@@ -7361,7 +7361,7 @@ tpc-33-guacari,tpc-33,0,98,b18820,45593.4,7429,La Romelia
 tpc-33-guacari,tpc-33,0,99,e0407,45818.4,7479,La Romelia
 tpc-33-guacari,tpc-33,0,100,b18790,46138.4,7551,La Romelia
 tpc-33-guacari,tpc-33,0,101,e0597,46353.5,7599,La Romelia
-tpc-33-guacari,tpc-33,0,102,e0877,46571.6,7646,La Romelia
+tpc-33-guacari,tpc-33,0,102,e0879,46571.6,7646,La Romelia
 tpc-33-guacari,tpc-33,0,103,b18698,46833.5,7699,La Romelia
 tpc-33-guacari,tpc-33,0,104,e0464,47263.5,7785,La Romelia
 tpc-33-guacari,tpc-33,0,105,e0143,47693.6,7871,La Romelia
@@ -7418,7 +7418,7 @@ tpc-33-guacari,tpc-33,0,155,e0479,65119.9,11409,La Romelia
 tpc-33-guacari,tpc-33,0,156,b18974,65419.9,11440,La Romelia
 tpc-33-guacari,tpc-33,0,157,b19020,66274.9,11526,La Romelia
 tpc-33-guacari,tpc-33,0,158,b19021,66475.0,11560,La Romelia
-tpc-31-jordan-ida,tpc-31,0,1,e0864,0.0,0,Parque Consotá
+tpc-31-jordan-ida,tpc-31,0,1,e0865,0.0,0,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,2,e0196,950.0,95,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,3,a116,1805.1,198,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,4,a117,2790.1,334,Parque Consotá
@@ -7467,7 +7467,7 @@ tpc-31-jordan-ida,tpc-31,0,46,e0118,20700.7,3558,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,47,e0119,20935.8,3605,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,48,e0120,21365.8,3691,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,49,b18432,21750.8,3768,Parque Consotá
-tpc-31-jordan-ida,tpc-31,0,50,e0865,22107.2,3840,Parque Consotá
+tpc-31-jordan-ida,tpc-31,0,50,e0867,22107.2,3840,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,51,b18827,22515.8,3922,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,52,b18828,22765.8,3972,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,53,e0121,23070.8,4033,Parque Consotá
@@ -7494,7 +7494,7 @@ tpc-31-jordan-ida,tpc-31,0,73,e0125,32086.2,5230,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,74,e0126,32411.2,5303,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,75,e0127,32786.2,5387,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,76,b19258,33196.2,5479,Parque Consotá
-tpc-31-jordan-ida,tpc-31,0,77,e0866,33406.8,5508,Parque Consotá
+tpc-31-jordan-ida,tpc-31,0,77,e0868,33406.8,5508,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,78,e0072,33721.2,5578,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,79,e0128,34101.2,5616,Parque Consotá
 tpc-31-jordan-ida,tpc-31,0,80,a214,34996.3,5705,Parque Consotá
@@ -7558,7 +7558,7 @@ tpc-31-jordan-regreso,tpc-31,1,48,a20,17015.6,2901,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,49,e0145,17405.6,2988,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,50,a22,17790.6,3075,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,51,e0146,18100.7,3145,El Jordán
-tpc-31-jordan-regreso,tpc-31,1,52,e0867,18540.5,3244,El Jordán
+tpc-31-jordan-regreso,tpc-31,1,52,e0869,18540.5,3244,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,53,e0083,18905.7,3326,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,54,e0084,19280.7,3410,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,55,e0085,19650.7,3493,El Jordán
@@ -7585,7 +7585,7 @@ tpc-31-jordan-regreso,tpc-31,1,75,o5432436299,30111.1,5178,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,76,e0192,30966.1,5296,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,77,e0193,31786.1,5410,El Jordán
 tpc-31-jordan-regreso,tpc-31,1,78,e0194,32671.2,5508,El Jordán
-tpc-31-jordan-regreso,tpc-31,1,79,e0864,33441.2,5585,El Jordán
+tpc-31-jordan-regreso,tpc-31,1,79,e0866,33441.2,5585,El Jordán
 tpc-35-el-retiro-ida,tpc-35,0,1,b19600,0.0,0,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,2,b19615,295.0,41,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,3,b19619,1055.0,154,El Retiro
@@ -7618,7 +7618,7 @@ tpc-35-el-retiro-ida,tpc-35,0,29,e0106,10145.3,2069,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,30,e0107,10465.3,2138,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,31,e0108,10845.3,2224,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,32,e0109,11085.3,2278,El Retiro
-tpc-35-el-retiro-ida,tpc-35,0,33,e0906,11340.3,2335,El Retiro
+tpc-35-el-retiro-ida,tpc-35,0,33,e0910,11340.3,2335,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,34,e0110,11505.1,2370,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,35,e0017,11865.3,2442,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,36,e0018,12100.3,2489,El Retiro
@@ -7638,8 +7638,8 @@ tpc-35-el-retiro-ida,tpc-35,0,49,b18535,16375.5,3393,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,50,e0117,16715.5,3461,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,51,e0118,17060.5,3530,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,52,e0119,17300.5,3578,El Retiro
-tpc-35-el-retiro-ida,tpc-35,0,53,e0868,17595.5,3637,El Retiro
-tpc-35-el-retiro-ida,tpc-35,0,54,e0883,17830.5,3684,El Retiro
+tpc-35-el-retiro-ida,tpc-35,0,53,e0870,17595.5,3637,El Retiro
+tpc-35-el-retiro-ida,tpc-35,0,54,e0886,17830.5,3684,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,55,b18432,18110.5,3740,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,56,b18498,18575.5,3834,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,57,b18588,18780.5,3875,El Retiro
@@ -7655,16 +7655,16 @@ tpc-35-el-retiro-ida,tpc-35,0,66,b18597,21900.6,4366,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,67,b18598,22720.6,4479,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,68,b18599,23060.6,4526,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,69,b18601,23520.7,4590,El Retiro
-tpc-35-el-retiro-ida,tpc-35,0,70,e0909,24635.7,4800,El Retiro
+tpc-35-el-retiro-ida,tpc-35,0,70,e0913,24635.7,4800,El Retiro
 tpc-35-el-retiro-ida,tpc-35,0,71,o627196714,25750.7,4955,El Retiro
 tpc-35-el-retiro-regreso,tpc-35,1,1,o627196714,0.0,0,El Remanso
-tpc-35-el-retiro-regreso,tpc-35,1,2,e0910,697.5,97,El Remanso
+tpc-35-el-retiro-regreso,tpc-35,1,2,e0914,697.5,97,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,3,o627196714,1395.0,193,El Remanso
-tpc-35-el-retiro-regreso,tpc-35,1,4,e0911,2311.7,320,El Remanso
-tpc-35-el-retiro-regreso,tpc-35,1,5,e0912,3228.4,473,El Remanso
-tpc-35-el-retiro-regreso,tpc-35,1,6,e0902,4145.1,630,El Remanso
+tpc-35-el-retiro-regreso,tpc-35,1,4,e0915,2311.7,320,El Remanso
+tpc-35-el-retiro-regreso,tpc-35,1,5,e0916,3228.4,473,El Remanso
+tpc-35-el-retiro-regreso,tpc-35,1,6,e0905,4145.1,630,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,7,b18603,5170.1,772,El Remanso
-tpc-35-el-retiro-regreso,tpc-35,1,8,e0903,5775.2,856,El Remanso
+tpc-35-el-retiro-regreso,tpc-35,1,8,e0906,5775.2,856,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,9,b18604,6510.2,957,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,10,b18843,6805.2,998,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,11,b18605,7015.2,1027,El Remanso
@@ -7691,7 +7691,7 @@ tpc-35-el-retiro-regreso,tpc-35,1,31,a22,13720.4,2371,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,32,e0146,14035.4,2442,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,33,e0112,14425.4,2530,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,34,e0550,14680.4,2587,El Remanso
-tpc-35-el-retiro-regreso,tpc-35,1,35,e0867,14980.4,2655,El Remanso
+tpc-35-el-retiro-regreso,tpc-35,1,35,e0869,14980.4,2655,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,36,e0083,15345.4,2737,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,37,e0084,15720.4,2821,El Remanso
 tpc-35-el-retiro-regreso,tpc-35,1,38,e0085,16090.4,2904,El Remanso
@@ -7750,7 +7750,7 @@ tpc-35-el-gurrio-ida,tpc-35,0,29,e0106,10145.3,2069,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,30,e0107,10465.3,2138,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,31,e0108,10845.3,2224,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,32,e0109,11085.4,2278,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,33,e0906,11340.4,2335,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,33,e0910,11340.4,2335,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,34,e0110,11505.1,2370,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,35,e0017,11865.4,2442,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,36,e0018,12100.4,2489,El Gurrio
@@ -7770,8 +7770,8 @@ tpc-35-el-gurrio-ida,tpc-35,0,49,b18535,16375.5,3393,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,50,e0117,16715.5,3461,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,51,e0118,17060.5,3530,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,52,e0119,17300.6,3578,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,53,e0868,17595.6,3637,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,54,e0883,17830.6,3684,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,53,e0870,17595.6,3637,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,54,e0886,17830.6,3684,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,55,b18432,18110.6,3740,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,56,b18498,18575.6,3834,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,57,b18588,18780.6,3875,El Gurrio
@@ -7787,23 +7787,23 @@ tpc-35-el-gurrio-ida,tpc-35,0,66,b18597,21900.7,4366,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,67,b18598,22720.7,4479,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,68,b18599,23060.7,4526,El Gurrio
 tpc-35-el-gurrio-ida,tpc-35,0,69,b18601,23520.7,4590,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,70,e0884,24540.8,4731,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,71,e0885,25565.8,4873,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,72,e0886,26585.8,5014,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,73,e0887,27545.9,5147,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,74,e0888,28665.9,5302,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,75,e0889,29655.9,5439,El Gurrio
-tpc-35-el-gurrio-ida,tpc-35,0,76,e0895,30771.0,5594,El Gurrio
-tpc-35-el-gurrio-regreso,tpc-35,1,1,e0895,0.0,0,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,2,e0896,940.0,130,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,3,e0897,2045.1,283,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,4,e0898,3065.1,424,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,5,e0899,4090.1,566,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,6,e0900,5110.2,708,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,7,e0901,6035.2,836,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,8,e0902,7155.2,991,El Remanso
+tpc-35-el-gurrio-ida,tpc-35,0,70,e0887,24540.8,4731,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,71,e0888,25565.8,4873,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,72,e0889,26585.8,5014,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,73,e0890,27545.9,5147,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,74,e0891,28665.9,5302,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,75,e0892,29655.9,5439,El Gurrio
+tpc-35-el-gurrio-ida,tpc-35,0,76,e0898,30771.0,5594,El Gurrio
+tpc-35-el-gurrio-regreso,tpc-35,1,1,e0898,0.0,0,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,2,e0899,940.0,130,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,3,e0900,2045.1,283,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,4,e0901,3065.1,424,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,5,e0902,4090.1,566,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,6,e0903,5110.2,708,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,7,e0904,6035.2,836,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,8,e0905,7155.2,991,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,9,b18603,8180.3,1133,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,10,e0903,8785.3,1216,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,10,e0906,8785.3,1216,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,11,b18604,9520.3,1318,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,12,b18843,9815.3,1359,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,13,b18605,10025.3,1388,El Remanso
@@ -7830,7 +7830,7 @@ tpc-35-el-gurrio-regreso,tpc-35,1,33,a22,16730.5,2732,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,34,e0146,17045.5,2803,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,35,e0112,17435.6,2891,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,36,e0550,17690.6,2948,El Remanso
-tpc-35-el-gurrio-regreso,tpc-35,1,37,e0867,17990.6,3015,El Remanso
+tpc-35-el-gurrio-regreso,tpc-35,1,37,e0869,17990.6,3015,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,38,e0083,18355.6,3098,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,39,e0084,18730.6,3182,El Remanso
 tpc-35-el-gurrio-regreso,tpc-35,1,40,e0085,19100.6,3265,El Remanso
@@ -7889,7 +7889,7 @@ tpc-35-tres-puertas-ida,tpc-35,0,29,e0106,10145.8,2069,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,30,e0107,10460.8,2137,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,31,e0108,10845.9,2224,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,32,e0109,11085.9,2278,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,33,e0906,11340.9,2335,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,33,e0910,11340.9,2335,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,34,e0110,11505.1,2370,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,35,e0017,11866.0,2442,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,36,e0018,12101.0,2489,Tres Puertas
@@ -7909,8 +7909,8 @@ tpc-35-tres-puertas-ida,tpc-35,0,49,b18535,16376.3,3393,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,50,e0117,16716.4,3461,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,51,e0118,17061.4,3530,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,52,e0119,17296.4,3577,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,53,e0868,17596.4,3637,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,54,e0883,17831.4,3684,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,53,e0870,17596.4,3637,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,54,e0886,17831.4,3684,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,55,b18432,18111.5,3740,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,56,b18498,18571.5,3833,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,57,b18588,18781.5,3875,Tres Puertas
@@ -7920,25 +7920,25 @@ tpc-35-tres-puertas-ida,tpc-35,0,60,b18542,19576.6,4034,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,61,b18543,19906.6,4090,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,62,b18593,20126.6,4120,Tres Puertas
 tpc-35-tres-puertas-ida,tpc-35,0,63,b18594,20356.6,4152,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,64,e0968,20709.8,4209,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,65,e0969,21156.1,4310,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,66,e0970,21427.3,4371,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,67,e0971,21786.3,4452,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,68,e0972,22207.2,4546,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,69,e0973,22536.2,4620,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,70,e0974,22854.7,4692,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,71,e0975,23211.6,4772,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,72,e0976,23666.0,4875,Tres Puertas
-tpc-35-tres-puertas-ida,tpc-35,0,73,e0977,23925.4,4933,Tres Puertas
-tpc-35-tres-puertas-regreso,tpc-35,1,1,e0977,0.0,0,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,2,e0978,356.9,80,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,3,e0979,713.7,161,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,4,e0980,1070.6,241,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,5,e0981,1427.5,321,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,6,e0982,1784.4,401,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,7,e0983,2197.1,494,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,8,e0984,2498.1,562,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,9,e0985,2826.3,636,El Remanso
+tpc-35-tres-puertas-ida,tpc-35,0,64,e0972,20709.8,4209,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,65,e0973,21156.1,4310,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,66,e0974,21427.3,4371,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,67,e0975,21786.3,4452,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,68,e0976,22207.2,4546,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,69,e0977,22536.2,4620,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,70,e0978,22854.7,4692,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,71,e0979,23211.6,4772,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,72,e0980,23666.0,4875,Tres Puertas
+tpc-35-tres-puertas-ida,tpc-35,0,73,e0981,23925.4,4933,Tres Puertas
+tpc-35-tres-puertas-regreso,tpc-35,1,1,e0981,0.0,0,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,2,e0982,356.9,80,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,3,e0983,713.7,161,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,4,e0984,1070.6,241,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,5,e0985,1427.5,321,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,6,e0986,1784.4,401,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,7,e0987,2197.1,494,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,8,e0988,2498.1,562,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,9,e0989,2826.3,636,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,10,b18842,3211.8,721,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,11,b18843,3466.9,756,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,12,b18605,3676.9,785,El Remanso
@@ -7963,7 +7963,7 @@ tpc-35-tres-puertas-regreso,tpc-35,1,30,a20,9592.4,1952,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,31,e0145,9982.4,2039,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,32,a22,10387.4,2130,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,33,e0146,10697.4,2199,El Remanso
-tpc-35-tres-puertas-regreso,tpc-35,1,34,e0867,11137.5,2298,El Remanso
+tpc-35-tres-puertas-regreso,tpc-35,1,34,e0869,11137.5,2298,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,35,e0083,11502.5,2381,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,36,e0084,11877.5,2465,El Remanso
 tpc-35-tres-puertas-regreso,tpc-35,1,37,e0085,12247.6,2548,El Remanso
@@ -8041,8 +8041,8 @@ tpc-35-la-palmilla-ida,tpc-35,0,48,b18535,16375.3,3393,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,49,e0117,16715.3,3461,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,50,e0118,17060.3,3530,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,51,e0119,17300.4,3578,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,52,e0868,17595.4,3637,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,53,e0883,17831.2,3684,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,52,e0870,17595.4,3637,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,53,e0886,17831.2,3684,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,54,b18432,18110.4,3740,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,55,b18498,18575.4,3834,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,56,b18588,18780.4,3875,La Palmilla
@@ -8058,28 +8058,28 @@ tpc-35-la-palmilla-ida,tpc-35,0,65,b18597,21900.4,4366,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,66,b18598,22720.5,4479,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,67,b18599,23060.5,4526,La Palmilla
 tpc-35-la-palmilla-ida,tpc-35,0,68,b18601,23520.5,4590,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,69,e0884,24542.7,4731,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,70,e0885,25565.0,4873,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,71,e0886,26587.3,5015,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,72,e0887,27546.3,5147,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,73,e0888,28668.0,5303,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,74,e0889,29654.1,5439,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,75,e0890,30676.4,5581,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,76,e0891,31608.3,5710,La Palmilla
-tpc-35-la-palmilla-ida,tpc-35,0,77,e0892,32617.5,5849,La Palmilla
-tpc-35-la-palmilla-regreso,tpc-35,1,1,e0892,0.0,0,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,2,e0893,1056.2,146,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,3,e0894,2120.4,294,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,4,e0895,3170.2,439,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,5,e0896,4108.9,569,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,6,e0897,5214.7,722,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,7,e0898,6237.0,864,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,8,e0899,7259.3,1005,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,9,e0900,8281.6,1147,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,10,e0901,9206.2,1275,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,11,e0902,10326.1,1430,El Remanso
+tpc-35-la-palmilla-ida,tpc-35,0,69,e0887,24542.7,4731,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,70,e0888,25565.0,4873,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,71,e0889,26587.3,5015,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,72,e0890,27546.3,5147,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,73,e0891,28668.0,5303,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,74,e0892,29654.1,5439,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,75,e0893,30676.4,5581,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,76,e0894,31608.3,5710,La Palmilla
+tpc-35-la-palmilla-ida,tpc-35,0,77,e0895,32617.5,5849,La Palmilla
+tpc-35-la-palmilla-regreso,tpc-35,1,1,e0895,0.0,0,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,2,e0896,1056.2,146,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,3,e0897,2120.4,294,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,4,e0898,3170.2,439,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,5,e0899,4108.9,569,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,6,e0900,5214.7,722,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,7,e0901,6237.0,864,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,8,e0902,7259.3,1005,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,9,e0903,8281.6,1147,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,10,e0904,9206.2,1275,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,11,e0905,10326.1,1430,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,12,b18603,11348.4,1571,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,13,e0903,11957.2,1656,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,13,e0906,11957.2,1656,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,14,b18604,12688.4,1757,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,15,b18843,12988.4,1798,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,16,b18605,13193.4,1827,El Remanso
@@ -8106,7 +8106,7 @@ tpc-35-la-palmilla-regreso,tpc-35,1,36,a22,19903.5,3171,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,37,e0146,20213.5,3241,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,38,e0112,20603.6,3329,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,39,e0550,20858.6,3386,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,40,e0867,21158.6,3454,El Remanso
+tpc-35-la-palmilla-regreso,tpc-35,1,40,e0869,21158.6,3454,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,41,e0083,21523.6,3536,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,42,e0084,21898.6,3620,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,43,e0085,22273.6,3705,El Remanso
@@ -8132,8 +8132,8 @@ tpc-35-la-palmilla-regreso,tpc-35,1,62,b19631,29038.7,5133,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,63,e0442,29458.7,5227,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,64,b19597,29913.7,5330,El Remanso
 tpc-35-la-palmilla-regreso,tpc-35,1,65,b19619,30218.8,5382,El Remanso
-tpc-35-la-palmilla-regreso,tpc-35,1,66,b19600,31128.8,5540,El Remanso
-tpc-37-estacion-villegas-ida,tpc-37,0,1,e0904,0.0,0,Estación Villegas
+tpc-35-la-palmilla-regreso,tpc-35,1,66,e0885,31128.8,5540,El Remanso
+tpc-37-estacion-villegas-ida,tpc-37,0,1,e0907,0.0,0,Estación Villegas
 tpc-37-estacion-villegas-ida,tpc-37,0,2,b19039,280.0,56,Estación Villegas
 tpc-37-estacion-villegas-ida,tpc-37,0,3,e0224,640.0,130,Estación Villegas
 tpc-37-estacion-villegas-ida,tpc-37,0,4,a183,1050.0,222,Estación Villegas
@@ -8216,7 +8216,7 @@ tpc-37-estacion-villegas-ida,tpc-37,0,80,b19301,28730.4,5261,Estación Villegas
 tpc-37-estacion-villegas-ida,tpc-37,0,81,b19302,29100.4,5298,Estación Villegas
 tpc-37-estacion-villegas-ida,tpc-37,0,82,b19407,29825.5,5371,Estación Villegas
 tpc-37-estacion-villegas-regreso,tpc-37,1,1,b19407,0.0,0,Playa Rica
-tpc-37-estacion-villegas-regreso,tpc-37,1,2,e0905,300.0,58,Playa Rica
+tpc-37-estacion-villegas-regreso,tpc-37,1,2,e0909,300.0,58,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,3,b19332,600.0,125,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,4,b19333,850.0,150,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,5,b19409,1445.0,209,Playa Rica
@@ -8266,13 +8266,13 @@ tpc-37-estacion-villegas-regreso,tpc-37,1,48,a22,16845.3,2736,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,49,e0146,17160.3,2807,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,50,e0147,17565.3,2898,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,51,e0754,17925.3,2971,Playa Rica
-tpc-37-estacion-villegas-regreso,tpc-37,1,52,e0906,18184.1,3025,Playa Rica
+tpc-37-estacion-villegas-regreso,tpc-37,1,52,e0910,18184.1,3025,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,53,e0277,18440.3,3083,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,54,e0083,18870.3,3180,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,55,e0084,19245.3,3264,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,56,e0085,19615.3,3347,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,57,e0086,19990.3,3432,Playa Rica
-tpc-37-estacion-villegas-regreso,tpc-37,1,58,e0907,20316.9,3505,Playa Rica
+tpc-37-estacion-villegas-regreso,tpc-37,1,58,e0911,20316.9,3505,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,59,e0632,20645.3,3579,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,60,e0293,21020.3,3664,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,61,a23,21370.3,3742,Playa Rica
@@ -8305,13 +8305,13 @@ tpc-37-estacion-villegas-regreso,tpc-37,1,87,e0262,30010.5,5607,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,88,e0263,30365.5,5685,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,89,e0264,30730.5,5760,Playa Rica
 tpc-37-estacion-villegas-regreso,tpc-37,1,90,e0265,31155.5,5845,Playa Rica
-tpc-37-estacion-villegas-regreso,tpc-37,1,91,e0904,31445.5,5904,Playa Rica
+tpc-37-estacion-villegas-regreso,tpc-37,1,91,e0908,31445.5,5904,Playa Rica
 tpc-39-montelargo-ida,tpc-39,0,1,e0502,0.0,0,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,2,e0503,310.0,70,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,3,e0504,685.1,154,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,4,e0505,1085.1,244,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,5,e0506,1370.1,308,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,6,e0986,1748.6,393,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,6,e0990,1748.6,393,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,7,e0507,2160.2,486,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,8,a128,2515.2,564,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,9,o1947974056,2930.2,647,Montelargo
@@ -8347,13 +8347,13 @@ tpc-39-montelargo-ida,tpc-39,0,38,b18535,12516.0,2629,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,39,e0117,12856.0,2697,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,40,e0118,13201.1,2766,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,41,e0119,13441.1,2814,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,42,e0868,13736.1,2873,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,43,e0883,13971.1,2920,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,42,e0870,13736.1,2873,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,43,e0886,13971.1,2920,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,44,b18432,14251.2,2976,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,45,b18498,14716.2,3070,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,46,b18588,15096.2,3146,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,47,b18855,15481.3,3233,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,48,e0987,15785.3,3301,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,48,e0991,15785.3,3301,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,49,b18687,16176.3,3389,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,50,b18689,16396.3,3439,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,51,b18542,16671.3,3494,Montelargo
@@ -8362,36 +8362,36 @@ tpc-39-montelargo-ida,tpc-39,0,53,b18663,17266.4,3613,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,54,b18653,17466.4,3658,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,55,b18654,17731.4,3718,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,56,b18436,18146.5,3802,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,57,e0988,18425.2,3858,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,57,e0992,18425.2,3858,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,58,b18438,18676.5,3908,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,59,e0871,19056.5,3984,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,60,e0872,19466.6,4066,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,61,e0873,19801.6,4110,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,59,e0873,19056.5,3984,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,60,e0874,19466.6,4066,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,61,e0875,19801.6,4110,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,62,b18441,20271.6,4191,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,63,b18442,20801.7,4310,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,64,b18443,21151.7,4389,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,65,b18444,21911.8,4560,Montelargo
 tpc-39-montelargo-ida,tpc-39,0,66,b18445,22921.9,4787,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,67,e0831,23136.9,4835,Montelargo
-tpc-39-montelargo-ida,tpc-39,0,68,e0832,23481.9,4913,Montelargo
-tpc-39-montelargo-regreso,tpc-39,1,1,e0832,0.0,0,El Bosque
+tpc-39-montelargo-ida,tpc-39,0,67,e0832,23136.9,4835,Montelargo
+tpc-39-montelargo-ida,tpc-39,0,68,e0833,23481.9,4913,Montelargo
+tpc-39-montelargo-regreso,tpc-39,1,1,e0833,0.0,0,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,2,b18465,340.0,77,El Bosque
-tpc-39-montelargo-regreso,tpc-39,1,3,e0833,1555.1,350,El Bosque
+tpc-39-montelargo-regreso,tpc-39,1,3,e0834,1555.1,350,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,4,b18466,2675.2,602,El Bosque
-tpc-39-montelargo-regreso,tpc-39,1,5,e0873,3360.3,726,El Bosque
-tpc-39-montelargo-regreso,tpc-39,1,6,e0989,3797.8,794,El Bosque
+tpc-39-montelargo-regreso,tpc-39,1,5,e0875,3360.3,726,El Bosque
+tpc-39-montelargo-regreso,tpc-39,1,6,e0993,3797.8,794,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,7,b18467,4235.3,882,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,8,b18468,4625.4,960,El Bosque
-tpc-39-montelargo-regreso,tpc-39,1,9,e0990,4892.5,1013,El Bosque
+tpc-39-montelargo-regreso,tpc-39,1,9,e0994,4892.5,1013,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,10,b18469,5195.4,1074,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,11,e0369,5600.5,1163,El Bosque
-tpc-39-montelargo-regreso,tpc-39,1,12,e0991,5801.2,1208,El Bosque
+tpc-39-montelargo-regreso,tpc-39,1,12,e0995,5801.2,1208,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,13,b18470,6085.5,1265,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,14,b18846,6545.5,1357,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,15,b18677,6775.5,1406,El Bosque
-tpc-39-montelargo-regreso,tpc-39,1,16,e0992,7116.7,1483,El Bosque
+tpc-39-montelargo-regreso,tpc-39,1,16,e0996,7116.7,1483,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,17,b18867,7555.6,1582,El Bosque
-tpc-39-montelargo-regreso,tpc-39,1,18,e0993,7873.7,1653,El Bosque
+tpc-39-montelargo-regreso,tpc-39,1,18,e0997,7873.7,1653,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,19,e0370,8045.7,1688,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,20,e0365,8245.7,1728,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,21,b18747,8520.7,1786,El Bosque
@@ -8429,7 +8429,7 @@ tpc-39-montelargo-regreso,tpc-39,1,52,e0512,18501.5,3836,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,53,o10289545844,18866.5,3918,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,54,a128,19181.6,3982,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,55,e0513,19511.6,4054,El Bosque
-tpc-39-montelargo-regreso,tpc-39,1,56,e0994,19846.7,4130,El Bosque
+tpc-39-montelargo-regreso,tpc-39,1,56,e0998,19846.7,4130,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,57,e0507,20191.6,4207,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,58,e0515,20586.7,4296,El Bosque
 tpc-39-montelargo-regreso,tpc-39,1,59,e0516,21011.7,4392,El Bosque
@@ -8506,30 +8506,30 @@ tpc-44-caimalito,tpc-44,0,68,a214,23792.6,4655,La Virginia
 tpc-44-caimalito,tpc-44,0,69,b19236,24112.6,4687,La Virginia
 tpc-44-caimalito,tpc-44,0,70,b19293,24362.6,4712,La Virginia
 tpc-44-caimalito,tpc-44,0,71,b19294,24927.7,4769,La Virginia
-tpc-44-caimalito,tpc-44,0,72,e0944,25836.4,4881,La Virginia
-tpc-44-caimalito,tpc-44,0,73,e0945,26962.8,5037,La Virginia
-tpc-44-caimalito,tpc-44,0,74,e0946,27928.7,5171,La Virginia
-tpc-44-caimalito,tpc-44,0,75,e0947,28865.1,5301,La Virginia
-tpc-44-caimalito,tpc-44,0,76,e0948,29841.9,5436,La Virginia
-tpc-44-caimalito,tpc-44,0,77,e0949,30719.8,5557,La Virginia
-tpc-44-caimalito,tpc-44,0,78,e0950,31807.5,5708,La Virginia
-tpc-44-caimalito,tpc-44,0,79,e0951,32804.9,5846,La Virginia
-tpc-44-caimalito,tpc-44,0,80,e0952,33773.2,5980,La Virginia
-tpc-44-caimalito,tpc-44,0,81,e0953,34756.0,6116,La Virginia
+tpc-44-caimalito,tpc-44,0,72,e0948,25836.4,4881,La Virginia
+tpc-44-caimalito,tpc-44,0,73,e0949,26962.8,5037,La Virginia
+tpc-44-caimalito,tpc-44,0,74,e0950,27928.7,5171,La Virginia
+tpc-44-caimalito,tpc-44,0,75,e0951,28865.1,5301,La Virginia
+tpc-44-caimalito,tpc-44,0,76,e0952,29841.9,5436,La Virginia
+tpc-44-caimalito,tpc-44,0,77,e0953,30719.8,5557,La Virginia
+tpc-44-caimalito,tpc-44,0,78,e0954,31807.5,5708,La Virginia
+tpc-44-caimalito,tpc-44,0,79,e0955,32804.9,5846,La Virginia
+tpc-44-caimalito,tpc-44,0,80,e0956,33773.2,5980,La Virginia
+tpc-44-caimalito,tpc-44,0,81,e0957,34756.0,6116,La Virginia
 tpc-44-caimalito,tpc-44,0,82,e0033,35738.9,6246,La Virginia
 tpc-44-caimalito,tpc-44,0,83,b18901,36543.9,6327,La Virginia
 tpc-44-caimalito,tpc-44,0,84,b18902,37259.0,6398,La Virginia
 tpc-44-caimalito,tpc-44,0,85,e0034,37839.1,6456,La Virginia
 tpc-44-caimalito,tpc-44,0,86,b18903,38414.1,6519,La Virginia
-tpc-44-caimalito,tpc-44,0,87,e0954,38767.2,6599,La Virginia
-tpc-44-caimalito,tpc-44,0,88,e0955,39120.2,6678,La Virginia
-tpc-44-caimalito,tpc-44,0,89,e0956,39473.3,6757,La Virginia
-tpc-44-caimalito,tpc-44,0,90,e0957,39918.6,6858,La Virginia
-tpc-44-caimalito,tpc-44,0,91,e0928,40179.3,6916,La Virginia
-tpc-44-caimalito,tpc-44,0,92,e0929,40439.4,6975,La Virginia
-tpc-44-caimalito,tpc-44,0,93,e0958,40795.6,7055,La Virginia
-tpc-44-caimalito,tpc-44,0,94,e0959,41151.9,7135,La Virginia
-tpc-44-caimalito,tpc-44,0,95,e0960,41508.2,7215,La Virginia
+tpc-44-caimalito,tpc-44,0,87,e0958,38767.2,6599,La Virginia
+tpc-44-caimalito,tpc-44,0,88,e0959,39120.2,6678,La Virginia
+tpc-44-caimalito,tpc-44,0,89,e0960,39473.3,6757,La Virginia
+tpc-44-caimalito,tpc-44,0,90,e0961,39918.6,6858,La Virginia
+tpc-44-caimalito,tpc-44,0,91,e0932,40179.3,6916,La Virginia
+tpc-44-caimalito,tpc-44,0,92,e0933,40439.4,6975,La Virginia
+tpc-44-caimalito,tpc-44,0,93,e0962,40795.6,7055,La Virginia
+tpc-44-caimalito,tpc-44,0,94,e0963,41151.9,7135,La Virginia
+tpc-44-caimalito,tpc-44,0,95,e0964,41508.2,7215,La Virginia
 tpc-44-caimalito,tpc-44,0,96,a159,41864.5,7295,La Virginia
 tpc-44-caimalito,tpc-44,0,97,e0035,42349.6,7352,La Virginia
 tpc-44-caimalito,tpc-44,0,98,b18905,42804.6,7421,La Virginia
@@ -8541,14 +8541,14 @@ tpc-44-caimalito,tpc-44,0,103,b19470,44469.8,7754,La Virginia
 tpc-44-caimalito,tpc-44,0,104,e0038,44744.8,7813,La Virginia
 tpc-44-caimalito,tpc-44,0,105,b18911,45114.9,7895,La Virginia
 tpc-44-caimalito,tpc-44,0,106,b18912,45354.9,7948,La Virginia
-tpc-44-caimalito,tpc-44,0,107,e0961,45606.7,8002,La Virginia
-tpc-44-caimalito,tpc-44,0,108,e0943,45940.0,8077,La Virginia
-tpc-44-caimalito-r,tpc-44,1,1,e0919,0.0,0,Los Molinos
+tpc-44-caimalito,tpc-44,0,107,e0965,45606.7,8002,La Virginia
+tpc-44-caimalito,tpc-44,0,108,e0947,45940.0,8077,La Virginia
+tpc-44-caimalito-r,tpc-44,1,1,e0923,0.0,0,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,2,e0052,410.0,92,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,3,e0053,920.1,172,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,4,e0054,1150.1,218,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,5,e0920,1448.9,283,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,6,e0921,1746.4,349,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,5,e0924,1448.9,283,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,6,e0925,1746.4,349,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,7,e0058,2050.2,417,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,8,e0059,2395.2,495,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,9,e0060,2775.2,575,Los Molinos
@@ -8560,32 +8560,32 @@ tpc-44-caimalito-r,tpc-44,1,14,e0063,4200.3,863,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,15,e0064,4635.4,950,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,16,e0065,4960.4,1015,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,17,b18934,5295.4,1082,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,18,e0922,5697.0,1143,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,19,e0923,6021.3,1176,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,20,e0924,6384.3,1242,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,21,e0925,6747.2,1324,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,22,e0926,7110.1,1405,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,23,e0927,7473.1,1487,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,24,e0928,7868.1,1576,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,25,e0929,8128.2,1634,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,26,e0930,8561.9,1732,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,27,e0931,8924.9,1814,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,28,e0932,9287.8,1895,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,18,e0926,5697.0,1143,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,19,e0927,6021.3,1176,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,20,e0928,6384.3,1242,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,21,e0929,6747.2,1324,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,22,e0930,7110.1,1405,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,23,e0931,7473.1,1487,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,24,e0932,7868.1,1576,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,25,e0933,8128.2,1634,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,26,e0934,8561.9,1732,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,27,e0935,8924.9,1814,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,28,e0936,9287.8,1895,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,29,a158,9650.8,1977,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,30,e0066,10235.8,2041,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,31,b18902,10815.9,2099,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,32,b18901,11525.9,2170,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,33,e0067,12336.0,2251,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,34,e0933,13305.1,2380,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,35,e0934,14274.3,2514,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,36,e0935,15241.9,2648,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,37,e0936,16212.6,2782,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,38,e0937,17181.8,2917,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,39,e0938,18151.0,3051,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,40,e0939,19087.2,3180,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,41,e0940,20118.1,3323,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,42,e0941,21059.4,3453,Los Molinos
-tpc-44-caimalito-r,tpc-44,1,43,e0942,21977.8,3581,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,34,e0937,13305.1,2380,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,35,e0938,14274.3,2514,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,36,e0939,15241.9,2648,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,37,e0940,16212.6,2782,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,38,e0941,17181.8,2917,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,39,e0942,18151.0,3051,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,40,e0943,19087.2,3180,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,41,e0944,20118.1,3323,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,42,e0945,21059.4,3453,Los Molinos
+tpc-44-caimalito-r,tpc-44,1,43,e0946,21977.8,3581,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,44,e0026,22996.8,3711,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,45,b19338,23396.9,3751,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,46,b19339,24111.9,3822,Los Molinos
@@ -8660,27 +8660,27 @@ tpc-44-caimalito-r,tpc-44,1,114,e0218,46928.7,8285,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,115,e0219,47298.8,8368,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,116,e0546,47728.8,8465,Los Molinos
 tpc-44-caimalito-r,tpc-44,1,117,e0535,48088.8,8546,Los Molinos
-tpc-32-san-marino,tpc-32,1,1,e1060,0.0,0,El Limonar
-tpc-32-san-marino,tpc-32,1,2,e1062,921.0,128,El Limonar
-tpc-32-san-marino,tpc-32,1,3,e1063,1842.0,255,El Limonar
-tpc-32-san-marino,tpc-32,1,4,e1064,2838.4,393,El Limonar
-tpc-32-san-marino,tpc-32,1,5,e1065,3773.7,523,El Limonar
-tpc-32-san-marino,tpc-32,1,6,e1066,4605.0,638,El Limonar
-tpc-32-san-marino,tpc-32,1,7,e1010,5526.0,765,El Limonar
-tpc-32-san-marino,tpc-32,1,8,e1011,6531.2,904,El Limonar
-tpc-32-san-marino,tpc-32,1,9,e1012,7596.3,1052,El Limonar
+tpc-32-san-marino,tpc-32,1,1,e1065,0.0,0,El Limonar
+tpc-32-san-marino,tpc-32,1,2,e1067,921.0,128,El Limonar
+tpc-32-san-marino,tpc-32,1,3,e1068,1842.0,255,El Limonar
+tpc-32-san-marino,tpc-32,1,4,e1069,2838.4,393,El Limonar
+tpc-32-san-marino,tpc-32,1,5,e1070,3773.7,523,El Limonar
+tpc-32-san-marino,tpc-32,1,6,e1071,4605.0,638,El Limonar
+tpc-32-san-marino,tpc-32,1,7,e1014,5526.0,765,El Limonar
+tpc-32-san-marino,tpc-32,1,8,e1015,6531.2,904,El Limonar
+tpc-32-san-marino,tpc-32,1,9,e1016,7596.3,1052,El Limonar
 tpc-32-san-marino,tpc-32,1,10,b19529,8656.5,1199,El Limonar
 tpc-32-san-marino,tpc-32,1,11,b19514,9056.6,1254,El Limonar
 tpc-32-san-marino,tpc-32,1,12,b19525,9251.6,1291,El Limonar
 tpc-32-san-marino,tpc-32,1,13,b19527,9511.7,1327,El Limonar
 tpc-32-san-marino,tpc-32,1,14,b19529,9716.7,1355,El Limonar
-tpc-32-san-marino,tpc-32,1,15,e1058,10041.8,1402,El Limonar
+tpc-32-san-marino,tpc-32,1,15,e1061,9991.8,1393,El Limonar
 tpc-32-san-marino,tpc-32,1,16,e0714,10371.8,1474,El Limonar
 tpc-32-san-marino,tpc-32,1,17,e0723,10571.9,1519,El Limonar
 tpc-32-san-marino,tpc-32,1,18,b19533,10971.9,1609,El Limonar
 tpc-32-san-marino,tpc-32,1,19,e0584,11722.1,1725,El Limonar
 tpc-32-san-marino,tpc-32,1,20,e0585,12447.2,1825,El Limonar
-tpc-32-san-marino,tpc-32,1,21,e1013,12677.3,1876,El Limonar
+tpc-32-san-marino,tpc-32,1,21,e1017,12677.3,1876,El Limonar
 tpc-32-san-marino,tpc-32,1,22,e0717,12912.3,1923,El Limonar
 tpc-32-san-marino,tpc-32,1,23,b19578,13212.3,1984,El Limonar
 tpc-32-san-marino,tpc-32,1,24,b19503,13462.4,2034,El Limonar
@@ -8708,34 +8708,34 @@ tpc-32-san-marino,tpc-32,1,45,e0214,20558.6,3606,El Limonar
 tpc-32-san-marino,tpc-32,1,46,e0215,20823.7,3665,El Limonar
 tpc-32-san-marino,tpc-32,1,47,e0561,21058.7,3718,El Limonar
 tpc-32-san-marino,tpc-32,1,48,e0724,21378.8,3790,El Limonar
-tpc-32-san-marino,tpc-32,1,49,e1028,21718.9,3867,El Limonar
+tpc-32-san-marino,tpc-32,1,49,e1032,21718.9,3867,El Limonar
 tpc-32-san-marino,tpc-32,1,50,b19214,21908.9,3910,El Limonar
 tpc-32-san-marino,tpc-32,1,51,e0258,22324.0,4003,El Limonar
 tpc-32-san-marino,tpc-32,1,52,e0725,22669.0,4079,El Limonar
 tpc-32-san-marino,tpc-32,1,53,e0726,22969.1,4145,El Limonar
-tpc-32-san-marino,tpc-32,1,54,e1059,23204.1,4197,El Limonar
+tpc-32-san-marino,tpc-32,1,54,e1064,23204.1,4197,El Limonar
 tpc-32-san-marino,tpc-32,1,55,e0728,23699.2,4309,El Limonar
 tpc-32-san-marino,tpc-32,1,56,e0729,23989.3,4374,El Limonar
-tpc-32-san-marino,tpc-32,1,57,e1061,24314.3,4447,El Limonar
-tpc-32-la-bodega,tpc-32,1,1,e1072,0.0,0,El Limonar
-tpc-32-la-bodega,tpc-32,1,2,e1073,916.9,181,El Limonar
-tpc-32-la-bodega,tpc-32,1,3,e1074,2003.5,347,El Limonar
-tpc-32-la-bodega,tpc-32,1,4,e1075,3093.8,498,El Limonar
-tpc-32-la-bodega,tpc-32,1,5,e1010,4125.1,640,El Limonar
-tpc-32-la-bodega,tpc-32,1,6,e1011,5135.1,780,El Limonar
-tpc-32-la-bodega,tpc-32,1,7,e1012,6200.2,928,El Limonar
+tpc-32-san-marino,tpc-32,1,57,e1066,24314.3,4447,El Limonar
+tpc-32-la-bodega,tpc-32,1,1,e1077,0.0,0,El Limonar
+tpc-32-la-bodega,tpc-32,1,2,e1078,916.9,181,El Limonar
+tpc-32-la-bodega,tpc-32,1,3,e1079,2003.5,347,El Limonar
+tpc-32-la-bodega,tpc-32,1,4,e1080,3093.8,498,El Limonar
+tpc-32-la-bodega,tpc-32,1,5,e1014,4125.1,640,El Limonar
+tpc-32-la-bodega,tpc-32,1,6,e1015,5135.1,780,El Limonar
+tpc-32-la-bodega,tpc-32,1,7,e1016,6200.2,928,El Limonar
 tpc-32-la-bodega,tpc-32,1,8,b19513,7375.2,1091,El Limonar
 tpc-32-la-bodega,tpc-32,1,9,b19514,7660.2,1130,El Limonar
 tpc-32-la-bodega,tpc-32,1,10,b19525,7855.2,1167,El Limonar
 tpc-32-la-bodega,tpc-32,1,11,b19527,8115.2,1203,El Limonar
 tpc-32-la-bodega,tpc-32,1,12,b19529,8320.2,1231,El Limonar
-tpc-32-la-bodega,tpc-32,1,13,e1058,8645.2,1278,El Limonar
+tpc-32-la-bodega,tpc-32,1,13,e1061,8595.2,1269,El Limonar
 tpc-32-la-bodega,tpc-32,1,14,e0714,8970.2,1349,El Limonar
 tpc-32-la-bodega,tpc-32,1,15,e0723,9175.2,1395,El Limonar
 tpc-32-la-bodega,tpc-32,1,16,b19574,9625.2,1496,El Limonar
 tpc-32-la-bodega,tpc-32,1,17,e0584,10325.3,1601,El Limonar
 tpc-32-la-bodega,tpc-32,1,18,e0585,11050.3,1701,El Limonar
-tpc-32-la-bodega,tpc-32,1,19,e1013,11280.3,1752,El Limonar
+tpc-32-la-bodega,tpc-32,1,19,e1017,11280.3,1752,El Limonar
 tpc-32-la-bodega,tpc-32,1,20,e0717,11515.3,1799,El Limonar
 tpc-32-la-bodega,tpc-32,1,21,b19578,11810.3,1859,El Limonar
 tpc-32-la-bodega,tpc-32,1,22,b19503,12065.3,1910,El Limonar
@@ -8763,15 +8763,15 @@ tpc-32-la-bodega,tpc-32,1,43,e0214,19155.5,3480,El Limonar
 tpc-32-la-bodega,tpc-32,1,44,e0215,19425.5,3541,El Limonar
 tpc-32-la-bodega,tpc-32,1,45,e0561,19655.5,3593,El Limonar
 tpc-32-la-bodega,tpc-32,1,46,e0724,19980.5,3666,El Limonar
-tpc-32-la-bodega,tpc-32,1,47,e1028,20320.5,3742,El Limonar
+tpc-32-la-bodega,tpc-32,1,47,e1032,20320.5,3742,El Limonar
 tpc-32-la-bodega,tpc-32,1,48,b19214,20510.5,3785,El Limonar
 tpc-32-la-bodega,tpc-32,1,49,e0258,20925.5,3879,El Limonar
 tpc-32-la-bodega,tpc-32,1,50,e0725,21270.5,3955,El Limonar
 tpc-32-la-bodega,tpc-32,1,51,e0726,21570.5,4020,El Limonar
-tpc-32-la-bodega,tpc-32,1,52,e1059,21805.5,4073,El Limonar
+tpc-32-la-bodega,tpc-32,1,52,e1064,21805.5,4073,El Limonar
 tpc-32-la-bodega,tpc-32,1,53,e0728,22300.6,4185,El Limonar
 tpc-32-la-bodega,tpc-32,1,54,e0729,22590.6,4250,El Limonar
-tpc-32-la-bodega,tpc-32,1,55,e1061,22915.6,4323,El Limonar
+tpc-32-la-bodega,tpc-32,1,55,e1066,22915.6,4323,El Limonar
 tpc-27-el-cairo,tpc-27,0,1,e0001,0.0,0,El Cairo
 tpc-27-el-cairo,tpc-27,0,2,e0608,235.0,53,El Cairo
 tpc-27-el-cairo,tpc-27,0,3,e0003,675.0,152,El Cairo
@@ -8867,40 +8867,40 @@ tpc-27-el-cairo,tpc-27,0,92,e0043,38466.4,6057,El Cairo
 tpc-27-el-cairo,tpc-27,0,93,e0044,38821.4,6133,El Cairo
 tpc-27-el-cairo,tpc-27,0,94,e0057,39091.4,6188,El Cairo
 tpc-27-el-cairo,tpc-27,0,95,e0058,39466.4,6272,El Cairo
-tpc-27-el-cairo,tpc-27,0,96,e0789,39840.6,6357,El Cairo
-tpc-27-el-cairo,tpc-27,0,97,e0790,40191.8,6430,El Cairo
-tpc-27-el-cairo,tpc-27,0,98,e0791,40554.6,6502,El Cairo
-tpc-27-el-cairo,tpc-27,0,99,e0792,40917.3,6575,El Cairo
-tpc-27-el-cairo,tpc-27,0,100,e0793,41212.8,6634,El Cairo
-tpc-27-el-cairo,tpc-27,0,101,e0794,41642.8,6677,El Cairo
-tpc-27-el-cairo,tpc-27,0,102,e0795,41987.5,6712,El Cairo
-tpc-27-el-cairo,tpc-27,0,103,e0796,42431.4,6756,El Cairo
-tpc-27-el-cairo,tpc-27,0,104,e0797,42730.9,6786,El Cairo
-tpc-27-el-cairo,tpc-27,0,105,e0798,43093.7,6822,El Cairo
-tpc-27-el-cairo,tpc-27,0,106,e0799,43469.7,6860,El Cairo
-tpc-27-el-cairo,tpc-27,0,107,e0800,43771.8,6890,El Cairo
-tpc-27-el-cairo,tpc-27,0,108,e0801,44181.8,6951,El Cairo
-tpc-27-el-cairo,tpc-27,0,109,e0802,44544.6,7023,El Cairo
-tpc-27-el-cairo,tpc-27,0,110,e0803,44907.3,7096,El Cairo
-tpc-27-el-cairo,tpc-27,0,111,e0804,45270.0,7168,UTP
-tpc-27-el-cairo,tpc-27,0,112,e0805,45632.8,7241,UTP
-tpc-27-el-cairo,tpc-27,0,113,e0806,45995.5,7313,UTP
-tpc-27-el-cairo,tpc-27,0,114,e0807,46358.2,7386,UTP
-tpc-27-el-cairo,tpc-27,0,115,e0808,46720.9,7458,UTP
-tpc-27-el-cairo,tpc-27,0,116,e0809,47083.7,7531,UTP
-tpc-27-el-cairo,tpc-27,0,117,e0810,47525.5,7595,UTP
-tpc-27-el-cairo,tpc-27,0,118,e0811,47795.4,7622,UTP
-tpc-27-el-cairo,tpc-27,0,119,e0812,48171.8,7660,UTP
-tpc-27-el-cairo,tpc-27,0,120,e0813,48534.6,7696,UTP
-tpc-27-el-cairo,tpc-27,0,121,e0814,48866.0,7730,UTP
-tpc-27-el-cairo,tpc-27,0,122,e0815,49309.8,7774,UTP
-tpc-27-el-cairo,tpc-27,0,123,e0816,49622.7,7805,UTP
-tpc-27-el-cairo,tpc-27,0,124,e0817,49984.3,7844,UTP
-tpc-27-el-cairo,tpc-27,0,125,e0818,50348.2,7916,UTP
-tpc-27-el-cairo,tpc-27,0,126,e0819,50710.9,7989,UTP
-tpc-27-el-cairo,tpc-27,0,127,e0820,51073.7,8061,UTP
-tpc-27-el-cairo,tpc-27,0,128,e0821,51417.5,8132,UTP
-tpc-27-el-cairo,tpc-27,0,129,e0822,51818.0,8222,UTP
+tpc-27-el-cairo,tpc-27,0,96,e0790,39840.6,6357,El Cairo
+tpc-27-el-cairo,tpc-27,0,97,e0791,40191.8,6430,El Cairo
+tpc-27-el-cairo,tpc-27,0,98,e0792,40554.6,6502,El Cairo
+tpc-27-el-cairo,tpc-27,0,99,e0793,40917.3,6575,El Cairo
+tpc-27-el-cairo,tpc-27,0,100,e0794,41212.8,6634,El Cairo
+tpc-27-el-cairo,tpc-27,0,101,e0795,41642.8,6677,El Cairo
+tpc-27-el-cairo,tpc-27,0,102,e0796,41987.5,6712,El Cairo
+tpc-27-el-cairo,tpc-27,0,103,e0797,42431.4,6756,El Cairo
+tpc-27-el-cairo,tpc-27,0,104,e0798,42730.9,6786,El Cairo
+tpc-27-el-cairo,tpc-27,0,105,e0799,43093.7,6822,El Cairo
+tpc-27-el-cairo,tpc-27,0,106,e0800,43469.7,6860,El Cairo
+tpc-27-el-cairo,tpc-27,0,107,e0801,43771.8,6890,El Cairo
+tpc-27-el-cairo,tpc-27,0,108,e0802,44181.8,6951,El Cairo
+tpc-27-el-cairo,tpc-27,0,109,e0803,44544.6,7023,El Cairo
+tpc-27-el-cairo,tpc-27,0,110,e0804,44907.3,7096,El Cairo
+tpc-27-el-cairo,tpc-27,0,111,e0805,45270.0,7168,UTP
+tpc-27-el-cairo,tpc-27,0,112,e0806,45632.8,7241,UTP
+tpc-27-el-cairo,tpc-27,0,113,e0807,45995.5,7313,UTP
+tpc-27-el-cairo,tpc-27,0,114,e0808,46358.2,7386,UTP
+tpc-27-el-cairo,tpc-27,0,115,e0809,46720.9,7458,UTP
+tpc-27-el-cairo,tpc-27,0,116,e0810,47083.7,7531,UTP
+tpc-27-el-cairo,tpc-27,0,117,e0811,47525.5,7595,UTP
+tpc-27-el-cairo,tpc-27,0,118,e0812,47795.4,7622,UTP
+tpc-27-el-cairo,tpc-27,0,119,e0813,48171.8,7660,UTP
+tpc-27-el-cairo,tpc-27,0,120,e0814,48534.6,7696,UTP
+tpc-27-el-cairo,tpc-27,0,121,e0815,48866.0,7730,UTP
+tpc-27-el-cairo,tpc-27,0,122,e0816,49309.8,7774,UTP
+tpc-27-el-cairo,tpc-27,0,123,e0817,49622.7,7805,UTP
+tpc-27-el-cairo,tpc-27,0,124,e0818,49984.3,7844,UTP
+tpc-27-el-cairo,tpc-27,0,125,e0819,50348.2,7916,UTP
+tpc-27-el-cairo,tpc-27,0,126,e0820,50710.9,7989,UTP
+tpc-27-el-cairo,tpc-27,0,127,e0821,51073.7,8061,UTP
+tpc-27-el-cairo,tpc-27,0,128,e0822,51417.5,8132,UTP
+tpc-27-el-cairo,tpc-27,0,129,e0823,51818.0,8222,UTP
 tpc-27-el-cairo,tpc-27,0,130,e0059,52161.8,8300,UTP
 tpc-27-el-cairo,tpc-27,0,131,e0048,52621.9,8396,UTP
 tpc-27-el-cairo,tpc-27,0,132,e0049,53021.9,8461,UTP
@@ -8998,7 +8998,7 @@ tpc-27-el-cairo,tpc-27,0,223,b18527,90868.2,14116,UTP
 tpc-27-el-cairo,tpc-27,0,224,e0093,91263.2,14179,UTP
 tpc-27-el-cairo,tpc-27,0,225,e0436,91483.2,14227,UTP
 tpc-27-el-cairo,tpc-27,0,226,e0094,91738.2,14284,UTP
-tpc-27-el-cairo,tpc-27,0,227,e0001,92113.2,14368,UTP
+tpc-27-el-cairo,tpc-27,0,227,e0789,92113.2,14368,UTP
 mb-r1-0,mb-r1,0,1,b19865,0.0,0,Dosquebradas
 mb-r1-0,mb-r1,0,2,b18263,810.4,139,Dosquebradas
 mb-r1-0,mb-r1,0,3,b19787,1844.6,316,Dosquebradas
