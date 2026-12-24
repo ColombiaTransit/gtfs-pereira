@@ -33,4 +33,4 @@ Made on 23 December 2026 from:
 - **Names of stops:** from Busae, with abbreviations written out. Codes such as *A-PARADA 26* were replaced by the street and the nearest crossing or place.
 - **Route numbers of the feeders:** C4 to C28 start in Cuba and D4 to D17 in Dosquebradas, as in OpenStreetMap. Busae shows them as RT4 and so on in both places.
 - **Megacable:** four stations in a straight line, 15 km/h.
-- **Headways of Megabús:** see `headway_note.md`.
+- **Headways of Megabús:** see `headway_note.md` and [megabus_counts.csv](../research/megabus_counts.csv). A round trip is a bus that starts again at the beginning of its route. For short routes a bus can turn between two readings. There the number of moving buses divided by the length of the round trip was used when it gave more trips. The number of trips between 10:30 and 19:30 gives the headway of the daytime. The other bands follow from the total number of buses, without those of C28, which are mostly parked: 2.0 times the daytime at 05:00-06:00, 2.2 times at 06:00-08:30 and 0.65 times after 19:30.

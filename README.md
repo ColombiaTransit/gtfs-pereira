@@ -27,12 +27,13 @@ This writes `build/gtfs-pereira.zip` from the tables in `data/`. The calendar co
 
 - [Itineraries of the city buses](research/amco_itineraries.csv), read from the resolutions
 - [Headways of the city buses](research/amco_headways.csv), with the resolution
+- [Count of the Megabús buses](research/megabus_counts.csv) on 23 December 2026, with the headways made from it
 
 The full research of December 2026 is in the [history](https://github.com/ColombiaTransit/gtfs-pereira/tree/b6b6954).
 
 ## Next steps
 
 - Put Ruta 2 and the normal Ruta 3 back when Megabús reopens them.
-- Replace the provisional headways of Megabús and the feeders by a count of the buses.
+- Count the buses of Megabús again on a normal working day, a Saturday and a Sunday, and find the headways of Ruta 1 and Ruta 3.
 - Find the detours of the city buses in the centre.
 - Find El Gurrio, Río Barbas and La Suecia on the map, and the outward times to San Marino and La Bodega.
