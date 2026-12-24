@@ -1,0 +1,50 @@
+pattern_id,route,name,loop_minutes,trips_seen_1030_1930,trips_from_moving_buses_1030_1930,trips_seen_1930_2200,headway_min_1030_1930,used_0500_0600,used_0600_0830,used_0830_1930,used_1930_2200,basis
+mb-c4,C4,ALTAGRACIA,73,14,3.6,1,39,20,20,40,60,counted
+mb-c5,C5,GUAYACANES - CARDAL,24,18,10.6,3,30,15,15,30,40,counted
+mb-c6,C6,MORELIA,31,15,9.6,3,36,20,15,40,60,counted
+mb-c7,C7,MERCASA,26,10,5.5,0,54,25,25,60,60,counted
+mb-c8,C8,PERLA DEL SUR,17,18,17.2,2,30,15,15,30,40,counted
+mb-c9,C9,SAN JOAQUÍN,20,20,18.9,4,27,12,12,25,40,counted
+mb-c10,C10,2500 LOTES,26,22,16.2,5,25,12,12,25,40,counted
+mb-c11,C11,TERRANOVA,15,42,45.6,5,12,6,6,12,20,counted
+mb-c12,C12,EL DORADO,24,0,0.0,0,,30,30,60,60,not seen
+mb-c13,C13,VILLA LIGIA,22,9,5.9,0,60,30,25,60,60,counted
+mb-c14,C14,NARANJITO,23,14,9.2,4,39,20,20,40,60,counted
+mb-c15,C15,BELMONTE,33,2,0.6,0,270,30,30,60,60,few trips
+mb-c16,C16,ESTADIO,24,3,1.6,0,180,30,30,60,60,few trips
+mb-c17,C17,GALICIA,57,20,7.2,1,27,12,12,25,40,counted
+mb-c18,C18,CERRITOS,75,22,10.0,3,25,12,12,25,40,counted
+mb-c20,C20,MIRAFLORES,30,9,5.0,2,60,30,25,60,60,counted
+mb-c21,C21,SAN FERNANDO,12,4,5.7,0,95,30,30,60,60,few trips
+mb-c22,C22,ALTAVISTA,21,5,4.9,0,108,30,30,60,60,few trips
+mb-c23,C23,ESTADIO II,26,3,1.5,0,180,30,30,60,60,few trips
+mb-c24,C24,PUERTO CALDAS,90,7,2.1,1,77,30,30,60,60,few trips
+mb-c25,C25,AEROPUERTO,23,14,11.9,4,39,20,20,40,60,counted
+mb-c26,C26,SALAMANCA,29,6,3.4,3,90,30,30,60,60,few trips
+mb-c27,C27,UTP,65,16,6.5,6,34,15,15,30,60,counted
+mb-c28,C28,LA VIRGINIA,118,25,5.0,2,22,10,10,20,30,counted
+mb-30,30,MALAGA,64,4,0.8,0,135,30,30,60,60,few trips
+mb-32,32,Guayabal - MEGACABLE,11,0,0.0,0,,30,30,60,60,not seen
+mb-33,33,Tokio - MEGACABLE,8,8,14.1,0,38,20,15,40,60,counted
+mb-34,34,Margaritas - Otoño - MEGACABLE,14,12,13.8,1,39,20,20,40,60,counted
+mb-35,35,Monserrate_Canceles,16,2,1.9,0,270,30,30,60,60,few trips
+mb-d4,D4,CAMILO TORRES,17,25,21.2,5,22,10,10,20,30,counted
+mb-d5,D5,PABLO SEXTO,9,13,16.0,3,34,15,15,30,60,counted
+mb-d6,D6,BOMBAY,19,26,22.3,3,21,10,10,20,30,counted
+mb-d7,D7,CALLE 52,21,1,0.5,3,540,30,30,60,60,few trips
+mb-d8,D8,LA MARIANA,22,9,5.0,2,60,30,25,60,60,counted
+mb-d9,D9,PINOS,29,25,15.1,5,22,10,10,20,30,counted
+mb-d10,D10,BOSQUES,31,16,6.4,4,34,15,15,30,60,counted
+mb-d11,D11,SAN DIEGO,18,3,1.7,1,180,30,30,60,60,few trips
+mb-d12,D12,BOQUERON,32,3,2.5,1,180,30,30,60,60,few trips
+mb-d13,D13,PRIMAVERA AZUL,13,6,4.7,0,90,30,30,60,60,few trips
+mb-d14,D14,PLAYA RICA,21,10,8.9,4,54,25,25,60,60,counted
+mb-d15,D15,PUEBLO SOL,16,1,0.6,0,540,30,30,60,60,few trips
+mb-d16,D16,MILAN,11,17,15.6,1,32,15,15,30,60,counted
+mb-r1,R1,RUTA 1,32,27,15.5,5,20,,,,,provisional kept
+mb-llano-grande,,MIRADOR DE LLANO GRANDE,57,3,0.7,1,180,30,30,60,60,few trips
+mb-31,31,REMANSO,8,5,6.5,4,83,30,30,60,60,few trips
+mb-d17,D17,MOLIVENTO,16,18,15.3,3,30,15,15,30,40,counted
+mb-c19,C19,MONTELIBANO,28,18,10.4,1,30,15,15,30,40,counted
+mb-r3,R3,RUTA 3-CONTINGENCIA,18,9,7.6,2,60,,,,,provisional kept
+mb-centro,RC,RUTA CENTRO CONTINGENCIA,14,31,51.2,2,11,6,6,10,15,counted
