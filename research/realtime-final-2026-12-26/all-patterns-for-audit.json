@@ -1,0 +1,864 @@
+[
+  {
+    "endpoint": "line/get-line-timing",
+    "fields": {
+      "line_id": 7994,
+      "device_date": "2026-12-26",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:29:06.519679-05:00",
+    "http_status": 200,
+    "sha256": "28996ff4aa1deb842a56971b44448cdeccedca8cade3014ead25017f31c5ea47",
+    "bytes": 8226,
+    "journeys": [
+      {
+        "journey_id": 9857,
+        "journey_name": "R1- EL VIAJERO - DQS",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      },
+      {
+        "journey_id": 9858,
+        "journey_name": "R1- DQS - EL VIAJERO",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      }
+    ]
+  },
+  {
+    "endpoint": "line/get-line-timing",
+    "fields": {
+      "line_id": 7995,
+      "device_date": "2026-12-26",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:29:14.329674-05:00",
+    "http_status": 200,
+    "sha256": "3a4789233b768ab9a9258b19663d70a0ef6c338b9129289762c891fd518194a2",
+    "bytes": 5872,
+    "journeys": [
+      {
+        "journey_id": 9859,
+        "journey_name": "R3 - EL VIAJERO - PARQUE OLAYA",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      },
+      {
+        "journey_id": 9860,
+        "journey_name": "R3 - PARQUE OLAYA - EL VIAJERO",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      }
+    ]
+  },
+  {
+    "endpoint": "line/get-line-timing",
+    "fields": {
+      "line_id": 7996,
+      "device_date": "2026-12-26",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:29:24.424862-05:00",
+    "http_status": 200,
+    "sha256": "7d77e9b73db2259cd410006f512ecc2fa0a4eb1dabd6c17c9c002267b86eb1a1",
+    "bytes": 3007,
+    "journeys": [
+      {
+        "journey_id": 9861,
+        "journey_name": "PARQUE OLAYA - CENTRO",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      }
+    ]
+  },
+  {
+    "endpoint": "line/get-line-timing",
+    "fields": {
+      "line_id": 7964,
+      "device_date": "2026-12-26",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:29:32.954807-05:00",
+    "http_status": 200,
+    "sha256": "67f22024408c480f9228ecdf1e50d135e260ac344fd8f34b4ae3d31592822179",
+    "bytes": 1472,
+    "journeys": [
+      {
+        "journey_id": 9756,
+        "journey_name": "IDA ",
+        "schedule_time_type": "1",
+        "schedule_rows": 1
+      },
+      {
+        "journey_id": 9757,
+        "journey_name": "VUELTA",
+        "schedule_time_type": "1",
+        "schedule_rows": 1
+      }
+    ]
+  },
+  {
+    "endpoint": "line/get-line-timing",
+    "fields": {
+      "line_id": 7967,
+      "device_date": "2026-12-26",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:29:41.979558-05:00",
+    "http_status": 200,
+    "sha256": "a5ad5d5ecceb477eba231ca98d154df8f00d5e4b9316b3c7b21c3dde2672ceee",
+    "bytes": 9141,
+    "journeys": [
+      {
+        "journey_id": 9762,
+        "journey_name": "R1 - Inter. Cuba > Inter. DQS",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      },
+      {
+        "journey_id": 9763,
+        "journey_name": "R1 - Inter. DQS > Inter. Cuba",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      }
+    ]
+  },
+  {
+    "endpoint": "line/get-line-timing",
+    "fields": {
+      "line_id": 7965,
+      "device_date": "2026-12-26",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:29:50.846668-05:00",
+    "http_status": 200,
+    "sha256": "3ca7232ff27d5e17a1647288d1db104c582e17874e1edd4f180aa5ef243e6839",
+    "bytes": 3545,
+    "journeys": [
+      {
+        "journey_id": 9758,
+        "journey_name": "Inter Cuba ",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      }
+    ]
+  },
+  {
+    "endpoint": "line/get-line-timing",
+    "fields": {
+      "line_id": 7966,
+      "device_date": "2026-12-26",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:29:59.546085-05:00",
+    "http_status": 200,
+    "sha256": "9f1e52616a536e3b590af8aa8d7792bb1e1858f1882d968f95424153e14e5fe4",
+    "bytes": 8804,
+    "journeys": [
+      {
+        "journey_id": 9760,
+        "journey_name": "Inter. Cuba > Inter. DQS",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      },
+      {
+        "journey_id": 9761,
+        "journey_name": "Inter. DQS > Inter. Cuba",
+        "schedule_time_type": "3",
+        "schedule_rows": 0
+      }
+    ]
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7994,
+      "journey_id": 9857
+    },
+    "observed_at": "2026-12-26T16:30:05.353873-05:00",
+    "http_status": 200,
+    "sha256": "9fc43002658195bdfac95eb511d6b021f182a978e269a4200f4e03d165df766b",
+    "bytes": 50,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    }
+  },
+  {
+    "endpoint": "stops/stops-journey",
+    "fields": {
+      "line_id": 7994,
+      "journey_id": 9857
+    },
+    "observed_at": "2026-12-26T16:30:10.901204-05:00",
+    "http_status": 200,
+    "sha256": "6722bb8757cc0b561dc1c4488d6ea2737b63b5e75ff176eeb2ff15087c9e5aa7",
+    "bytes": 2549,
+    "stops": [
+      {
+        "stop_id": "19787",
+        "sequence": 1
+      },
+      {
+        "stop_id": "18265",
+        "sequence": 2
+      },
+      {
+        "stop_id": "18266",
+        "sequence": 3
+      },
+      {
+        "stop_id": "18267",
+        "sequence": 4
+      },
+      {
+        "stop_id": "18300",
+        "sequence": 5
+      },
+      {
+        "stop_id": "19685",
+        "sequence": 6
+      },
+      {
+        "stop_id": "18314",
+        "sequence": 7
+      },
+      {
+        "stop_id": "18294",
+        "sequence": 8
+      },
+      {
+        "stop_id": "18295",
+        "sequence": 9
+      },
+      {
+        "stop_id": "18296",
+        "sequence": 10
+      },
+      {
+        "stop_id": "18297",
+        "sequence": 11
+      },
+      {
+        "stop_id": "18298",
+        "sequence": 12
+      },
+      {
+        "stop_id": "18286",
+        "sequence": 13
+      },
+      {
+        "stop_id": "18287",
+        "sequence": 14
+      },
+      {
+        "stop_id": "18288",
+        "sequence": 15
+      },
+      {
+        "stop_id": "18289",
+        "sequence": 16
+      },
+      {
+        "stop_id": "18290",
+        "sequence": 17
+      },
+      {
+        "stop_id": "18291",
+        "sequence": 18
+      },
+      {
+        "stop_id": "18292",
+        "sequence": 19
+      }
+    ]
+  },
+  {
+    "endpoint": "stops/next-bus",
+    "fields": {
+      "journey_id": 9857,
+      "stop_id": "18266",
+      "date_time": "2026-12-26 16:30:16",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:30:18.132431-05:00",
+    "http_status": 200,
+    "sha256": "e73ff7c99440d897bbd58ff82ada5d6b5f74d7db6224b410d718e8a7993fca0a",
+    "bytes": 45,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    },
+    "coordinate_checks": []
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7994,
+      "journey_id": 9858
+    },
+    "observed_at": "2026-12-26T16:30:25.802223-05:00",
+    "http_status": 200,
+    "sha256": "9fc43002658195bdfac95eb511d6b021f182a978e269a4200f4e03d165df766b",
+    "bytes": 50,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    }
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7995,
+      "journey_id": 9859
+    },
+    "observed_at": "2026-12-26T16:30:35.907142-05:00",
+    "http_status": 200,
+    "sha256": "9fc43002658195bdfac95eb511d6b021f182a978e269a4200f4e03d165df766b",
+    "bytes": 50,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    }
+  },
+  {
+    "endpoint": "stops/stops-journey",
+    "fields": {
+      "line_id": 7995,
+      "journey_id": 9859
+    },
+    "observed_at": "2026-12-26T16:30:41.254410-05:00",
+    "http_status": 200,
+    "sha256": "a87b0e3cd57a04f3b66d7f67c44b405684bcf0834d7d65b79599fcb907f3f900",
+    "bytes": 1779,
+    "stops": [
+      {
+        "stop_id": "18262",
+        "sequence": 1
+      },
+      {
+        "stop_id": "18263",
+        "sequence": 2
+      },
+      {
+        "stop_id": "19787",
+        "sequence": 3
+      },
+      {
+        "stop_id": "18265",
+        "sequence": 4
+      },
+      {
+        "stop_id": "18266",
+        "sequence": 5
+      },
+      {
+        "stop_id": "18267",
+        "sequence": 6
+      },
+      {
+        "stop_id": "18300",
+        "sequence": 7
+      },
+      {
+        "stop_id": "19685",
+        "sequence": 8
+      },
+      {
+        "stop_id": "18314",
+        "sequence": 9
+      },
+      {
+        "stop_id": "18294",
+        "sequence": 10
+      },
+      {
+        "stop_id": "18295",
+        "sequence": 11
+      },
+      {
+        "stop_id": "18296",
+        "sequence": 12
+      },
+      {
+        "stop_id": "20436",
+        "sequence": 13
+      }
+    ]
+  },
+  {
+    "endpoint": "stops/next-bus",
+    "fields": {
+      "journey_id": 9859,
+      "stop_id": "19787",
+      "date_time": "2026-12-26 16:30:47",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:30:49.815091-05:00",
+    "http_status": 200,
+    "sha256": "e73ff7c99440d897bbd58ff82ada5d6b5f74d7db6224b410d718e8a7993fca0a",
+    "bytes": 45,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    },
+    "coordinate_checks": []
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7995,
+      "journey_id": 9860
+    },
+    "observed_at": "2026-12-26T16:30:55.295116-05:00",
+    "http_status": 200,
+    "sha256": "df3a8fae746980780a1aa978b88c73a373d670120c165783d033cbcdf48f40ec",
+    "bytes": 81,
+    "summary": {
+      "data_type": "list",
+      "items": 1,
+      "distinct_bus_ids": 1,
+      "stop_ids": [
+        "20436"
+      ],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": [
+        "bus_id",
+        "stop_id"
+      ]
+    }
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7996,
+      "journey_id": 9861
+    },
+    "observed_at": "2026-12-26T16:31:00.326639-05:00",
+    "http_status": 200,
+    "sha256": "8930c0f3f1c8a2636115bd256337de737f1fc164eb0bd7fc8ee1a2361211b661",
+    "bytes": 241,
+    "summary": {
+      "data_type": "list",
+      "items": 6,
+      "distinct_bus_ids": 6,
+      "stop_ids": [
+        "18274",
+        "18276",
+        "20422",
+        "20423",
+        "20425",
+        "20428"
+      ],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": [
+        "bus_id",
+        "stop_id"
+      ]
+    }
+  },
+  {
+    "endpoint": "stops/stops-journey",
+    "fields": {
+      "line_id": 7996,
+      "journey_id": 9861
+    },
+    "observed_at": "2026-12-26T16:31:05.501606-05:00",
+    "http_status": 200,
+    "sha256": "76651615a5467271843b1d3e9729a52de13fdb7ef49fcff4ddac683fd49bf9b6",
+    "bytes": 1828,
+    "stops": [
+      {
+        "stop_id": "20436",
+        "sequence": 1
+      },
+      {
+        "stop_id": "18274",
+        "sequence": 2
+      },
+      {
+        "stop_id": "18275",
+        "sequence": 3
+      },
+      {
+        "stop_id": "18276",
+        "sequence": 4
+      },
+      {
+        "stop_id": "18277",
+        "sequence": 5
+      },
+      {
+        "stop_id": "18279",
+        "sequence": 6
+      },
+      {
+        "stop_id": "20421",
+        "sequence": 7
+      },
+      {
+        "stop_id": "20422",
+        "sequence": 8
+      },
+      {
+        "stop_id": "20423",
+        "sequence": 9
+      },
+      {
+        "stop_id": "20424",
+        "sequence": 10
+      },
+      {
+        "stop_id": "20425",
+        "sequence": 11
+      },
+      {
+        "stop_id": "20426",
+        "sequence": 12
+      },
+      {
+        "stop_id": "20427",
+        "sequence": 13
+      },
+      {
+        "stop_id": "20428",
+        "sequence": 14
+      }
+    ]
+  },
+  {
+    "endpoint": "stops/next-bus",
+    "fields": {
+      "journey_id": 9861,
+      "stop_id": "18275",
+      "date_time": "2026-12-26 16:31:09",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:31:11.374679-05:00",
+    "error": "TimeoutError",
+    "summary": null,
+    "coordinate_checks": []
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7964,
+      "journey_id": 9756
+    },
+    "observed_at": "2026-12-26T16:31:39.762200-05:00",
+    "http_status": 200,
+    "sha256": "9fc43002658195bdfac95eb511d6b021f182a978e269a4200f4e03d165df766b",
+    "bytes": 50,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    }
+  },
+  {
+    "endpoint": "stops/stops-journey",
+    "fields": {
+      "line_id": 7964,
+      "journey_id": 9756
+    },
+    "observed_at": "2026-12-26T16:31:48.667505-05:00",
+    "http_status": 200,
+    "sha256": "964c39b852f2d62fa70760c0c9b807c68d22f26ae701720cfe46c2fba3e2889b",
+    "bytes": 573,
+    "stops": [
+      {
+        "stop_id": "18261",
+        "sequence": 1
+      },
+      {
+        "stop_id": "18260",
+        "sequence": 2
+      },
+      {
+        "stop_id": "18259",
+        "sequence": 3
+      },
+      {
+        "stop_id": "18258",
+        "sequence": 4
+      }
+    ]
+  },
+  {
+    "endpoint": "stops/next-bus",
+    "fields": {
+      "journey_id": 9756,
+      "stop_id": "18259",
+      "date_time": "2026-12-26 16:32:03",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:32:05.951079-05:00",
+    "http_status": 200,
+    "sha256": "e73ff7c99440d897bbd58ff82ada5d6b5f74d7db6224b410d718e8a7993fca0a",
+    "bytes": 45,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    },
+    "coordinate_checks": []
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7964,
+      "journey_id": 9757
+    },
+    "observed_at": "2026-12-26T16:32:12.316593-05:00",
+    "http_status": 200,
+    "sha256": "9fc43002658195bdfac95eb511d6b021f182a978e269a4200f4e03d165df766b",
+    "bytes": 50,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    }
+  },
+  {
+    "endpoint": "stops/stops-journey",
+    "fields": {
+      "line_id": 7964,
+      "journey_id": 9757
+    },
+    "stops": [
+      {
+        "stop_id": 18258,
+        "stop_name": "BRISAS - ESTACION",
+        "sequance": 1
+      },
+      {
+        "stop_id": 18259,
+        "stop_name": "UTP - ESTACION",
+        "sequance": 2
+      },
+      {
+        "stop_id": 18260,
+        "stop_name": "TERMINAL - ESTACION",
+        "sequance": 3
+      },
+      {
+        "stop_id": 18261,
+        "stop_name": "CABLE OLAYA  - ESTACIÓN ",
+        "sequance": 4
+      }
+    ]
+  },
+  {
+    "endpoint": "stops/stops-journey",
+    "fields": {
+      "line_id": 7967,
+      "journey_id": 9762
+    },
+    "stops": [
+      {
+        "stop_id": 18262,
+        "stop_name": "INTERCAMBIADOR CUBA - ESTACION",
+        "sequance": 1
+      },
+      {
+        "stop_id": 18263,
+        "stop_name": "SAN FERNANDO - ESTACION",
+        "sequance": 2
+      },
+      {
+        "stop_id": 19787,
+        "stop_name": "EL VIAJERO - ESTACION",
+        "sequance": 3
+      },
+      {
+        "stop_id": 18265,
+        "stop_name": "AEROPUERTO - ESTACION",
+        "sequance": 4
+      },
+      {
+        "stop_id": 18266,
+        "stop_name": "BATALLON - ESTACION",
+        "sequance": 5
+      },
+      {
+        "stop_id": 18267,
+        "stop_name": "MARAYA - ESTACION",
+        "sequance": 6
+      },
+      {
+        "stop_id": 18300,
+        "stop_name": "JARDIN - ESTACION",
+        "sequance": 7
+      },
+      {
+        "stop_id": 19685,
+        "stop_name": "UCUMARI - ESTACION",
+        "sequance": 8
+      },
+      {
+        "stop_id": 18314,
+        "stop_name": "CONSOTA - ESTACION ",
+        "sequance": 9
+      },
+      {
+        "stop_id": 18294,
+        "stop_name": "EL CAFETERO - ESTACION",
+        "sequance": 10
+      },
+      {
+        "stop_id": 18295,
+        "stop_name": "FRANCISCO PEREIRA - ESTACION",
+        "sequance": 11
+      },
+      {
+        "stop_id": 18296,
+        "stop_name": "CENTENARIO - ESTACION",
+        "sequance": 12
+      },
+      {
+        "stop_id": 18297,
+        "stop_name": "CONDINA - ESTACION",
+        "sequance": 13
+      },
+      {
+        "stop_id": 18298,
+        "stop_name": "FERROCARRIL - ESTACION",
+        "sequance": 14
+      },
+      {
+        "stop_id": 18286,
+        "stop_name": "VILLAVICENCIO - ESTACION",
+        "sequance": 15
+      },
+      {
+        "stop_id": 18287,
+        "stop_name": "LA POPA - ESTACION",
+        "sequance": 16
+      },
+      {
+        "stop_id": 18288,
+        "stop_name": "SANTA MONICA - ESTACION",
+        "sequance": 17
+      },
+      {
+        "stop_id": 18289,
+        "stop_name": "MILAN - ESTACION",
+        "sequance": 18
+      },
+      {
+        "stop_id": 18290,
+        "stop_name": "FUNDADORES - ESTACION",
+        "sequance": 19
+      },
+      {
+        "stop_id": 19697,
+        "stop_name": "CAM - ESTACION",
+        "sequance": 20
+      },
+      {
+        "stop_id": 18292,
+        "stop_name": "INTER DOSQUEBRADAS - ESTACION",
+        "sequance": 21
+      }
+    ]
+  }
+]

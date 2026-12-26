@@ -1,0 +1,145 @@
+[
+  {
+    "line_id": 7964,
+    "journey_id": 9757,
+    "observed_at": "2026-12-26T16:34:40.502481-05:00",
+    "http_status": 200,
+    "sha256": "6086ae0ba69b08a1bef3f235bf6fabb31ff41fb3f6b0f666fc5ecfe46d00bc69",
+    "stops": [
+      {
+        "stop_id": 18258,
+        "stop_name": "BRISAS - ESTACION",
+        "sequance": 1
+      },
+      {
+        "stop_id": 18259,
+        "stop_name": "UTP - ESTACION",
+        "sequance": 2
+      },
+      {
+        "stop_id": 18260,
+        "stop_name": "TERMINAL - ESTACION",
+        "sequance": 3
+      },
+      {
+        "stop_id": 18261,
+        "stop_name": "CABLE OLAYA  - ESTACIÓN ",
+        "sequance": 4
+      }
+    ]
+  },
+  {
+    "line_id": 7967,
+    "journey_id": 9762,
+    "observed_at": "2026-12-26T16:34:48.135725-05:00",
+    "http_status": 200,
+    "sha256": "1fb9c3660ef9a6b032eaf1f155a8522fbf113a6cc1f11712928631cae71102c5",
+    "stops": [
+      {
+        "stop_id": 18262,
+        "stop_name": "INTERCAMBIADOR CUBA - ESTACION",
+        "sequance": 1
+      },
+      {
+        "stop_id": 18263,
+        "stop_name": "SAN FERNANDO - ESTACION",
+        "sequance": 2
+      },
+      {
+        "stop_id": 19787,
+        "stop_name": "EL VIAJERO - ESTACION",
+        "sequance": 3
+      },
+      {
+        "stop_id": 18265,
+        "stop_name": "AEROPUERTO - ESTACION",
+        "sequance": 4
+      },
+      {
+        "stop_id": 18266,
+        "stop_name": "BATALLON - ESTACION",
+        "sequance": 5
+      },
+      {
+        "stop_id": 18267,
+        "stop_name": "MARAYA - ESTACION",
+        "sequance": 6
+      },
+      {
+        "stop_id": 18300,
+        "stop_name": "JARDIN - ESTACION",
+        "sequance": 7
+      },
+      {
+        "stop_id": 19685,
+        "stop_name": "UCUMARI - ESTACION",
+        "sequance": 8
+      },
+      {
+        "stop_id": 18314,
+        "stop_name": "CONSOTA - ESTACION ",
+        "sequance": 9
+      },
+      {
+        "stop_id": 18294,
+        "stop_name": "EL CAFETERO - ESTACION",
+        "sequance": 10
+      },
+      {
+        "stop_id": 18295,
+        "stop_name": "FRANCISCO PEREIRA - ESTACION",
+        "sequance": 11
+      },
+      {
+        "stop_id": 18296,
+        "stop_name": "CENTENARIO - ESTACION",
+        "sequance": 12
+      },
+      {
+        "stop_id": 18297,
+        "stop_name": "CONDINA - ESTACION",
+        "sequance": 13
+      },
+      {
+        "stop_id": 18298,
+        "stop_name": "FERROCARRIL - ESTACION",
+        "sequance": 14
+      },
+      {
+        "stop_id": 18286,
+        "stop_name": "VILLAVICENCIO - ESTACION",
+        "sequance": 15
+      },
+      {
+        "stop_id": 18287,
+        "stop_name": "LA POPA - ESTACION",
+        "sequance": 16
+      },
+      {
+        "stop_id": 18288,
+        "stop_name": "SANTA MONICA - ESTACION",
+        "sequance": 17
+      },
+      {
+        "stop_id": 18289,
+        "stop_name": "MILAN - ESTACION",
+        "sequance": 18
+      },
+      {
+        "stop_id": 18290,
+        "stop_name": "FUNDADORES - ESTACION",
+        "sequance": 19
+      },
+      {
+        "stop_id": 19697,
+        "stop_name": "CAM - ESTACION",
+        "sequance": 20
+      },
+      {
+        "stop_id": 18292,
+        "stop_name": "INTER DOSQUEBRADAS - ESTACION",
+        "sequance": 21
+      }
+    ]
+  }
+]

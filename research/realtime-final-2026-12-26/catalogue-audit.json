@@ -1,0 +1,681 @@
+{
+  "source_lines": 55,
+  "mapped_source_lines": 52,
+  "distinct_static_routes": 50,
+  "lines": [
+    {
+      "id": "5628",
+      "line_code": "RT04",
+      "line_name": "ALTAGRACIA",
+      "route_id_candidate": "mb-c4",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5629",
+      "line_code": "RT05",
+      "line_name": "GUAYACANES - CARDAL",
+      "route_id_candidate": "mb-c5",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5630",
+      "line_code": "RT06",
+      "line_name": "MORELIA",
+      "route_id_candidate": "mb-c6",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5631",
+      "line_code": "RT 07",
+      "line_name": "MERCASA",
+      "route_id_candidate": "mb-c7",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5632",
+      "line_code": "RT08",
+      "line_name": "PERLA DEL SUR",
+      "route_id_candidate": "mb-c8",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5633",
+      "line_code": "RT09",
+      "line_name": "SAN JOAQUÍN ",
+      "route_id_candidate": "mb-c9",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5634",
+      "line_code": "RT10",
+      "line_name": "2500 LOTES",
+      "route_id_candidate": "mb-c10",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5635",
+      "line_code": "RT11",
+      "line_name": "TERRANOVA",
+      "route_id_candidate": "mb-c11",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5636",
+      "line_code": "RT12",
+      "line_name": "EL DORADO",
+      "route_id_candidate": "mb-c12",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5637",
+      "line_code": "RT13",
+      "line_name": "VILLA LIGIA",
+      "route_id_candidate": "mb-c13",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5638",
+      "line_code": "RT14",
+      "line_name": "NARANJITO",
+      "route_id_candidate": "mb-c14",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5639",
+      "line_code": "RT15",
+      "line_name": "BELMONTE",
+      "route_id_candidate": "mb-c15",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5640",
+      "line_code": "RT16",
+      "line_name": "ESTADIO",
+      "route_id_candidate": "mb-c16",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5641",
+      "line_code": "RT17",
+      "line_name": "GALICIA",
+      "route_id_candidate": "mb-c17",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5642",
+      "line_code": "RT18",
+      "line_name": "CERRITOS",
+      "route_id_candidate": "mb-c18",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5644",
+      "line_code": "RT20",
+      "line_name": "MIRAFLORES",
+      "route_id_candidate": "mb-c20",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5645",
+      "line_code": "RT21",
+      "line_name": "SAN FERNANDO",
+      "route_id_candidate": "mb-c21",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5646",
+      "line_code": "RT22",
+      "line_name": "ALTAVISTA",
+      "route_id_candidate": "mb-c22",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5647",
+      "line_code": "RT23",
+      "line_name": "ESTADIO II",
+      "route_id_candidate": "mb-c23",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5648",
+      "line_code": "RT24",
+      "line_name": "PUERTO CALDAS",
+      "route_id_candidate": "mb-c24",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5649",
+      "line_code": "RT 25",
+      "line_name": "AEROPUERTO ",
+      "route_id_candidate": "mb-c25",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5650",
+      "line_code": "RT 26",
+      "line_name": "SALAMANCA",
+      "route_id_candidate": "mb-c26",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5651",
+      "line_code": "RT 27",
+      "line_name": "UTP",
+      "route_id_candidate": "mb-c27",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5652",
+      "line_code": "RT28",
+      "line_name": "LA VIRGINIA",
+      "route_id_candidate": "mb-c28",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5654",
+      "line_code": "RT30",
+      "line_name": "MALAGA",
+      "route_id_candidate": "mb-30",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5659",
+      "line_code": "RT32",
+      "line_name": "Guayabal - MEGACABLE",
+      "route_id_candidate": "mb-32",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5660",
+      "line_code": "RT33",
+      "line_name": "Tokio - MEGACABLE",
+      "route_id_candidate": "mb-33",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5661",
+      "line_code": "RT34",
+      "line_name": "Margaritas - Otoño - MEGACABLE",
+      "route_id_candidate": "mb-34",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5662",
+      "line_code": "RT35",
+      "line_name": "Monserrate_Canceles",
+      "route_id_candidate": "mb-35",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5664",
+      "line_code": "RT4",
+      "line_name": "CAMILO TORRES",
+      "route_id_candidate": "mb-d4",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5665",
+      "line_code": "RT5",
+      "line_name": "PABLO SEXTO",
+      "route_id_candidate": "mb-d5",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5666",
+      "line_code": "RT6",
+      "line_name": "BOMBAY",
+      "route_id_candidate": "mb-d6",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5667",
+      "line_code": "RT7",
+      "line_name": "CALLE 52",
+      "route_id_candidate": "mb-d7",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5668",
+      "line_code": "RT8",
+      "line_name": "LA MARIANA",
+      "route_id_candidate": "mb-d8",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5669",
+      "line_code": "RT9",
+      "line_name": "PINOS",
+      "route_id_candidate": "mb-d9",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5670",
+      "line_code": "RT010",
+      "line_name": "BOSQUES",
+      "route_id_candidate": "mb-d10",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5671",
+      "line_code": "RT011",
+      "line_name": "SAN DIEGO",
+      "route_id_candidate": "mb-d11",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5672",
+      "line_code": "RT012",
+      "line_name": "BOQUERON",
+      "route_id_candidate": "mb-d12",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5673",
+      "line_code": "RT013",
+      "line_name": "PRIMAVERA AZUL",
+      "route_id_candidate": "mb-d13",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5674",
+      "line_code": "RT014",
+      "line_name": "PLAYA RICA",
+      "route_id_candidate": "mb-d14",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5675",
+      "line_code": "RT015",
+      "line_name": "PUEBLO SOL",
+      "route_id_candidate": "mb-d15",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "5676",
+      "line_code": "RT016",
+      "line_name": "MILAN",
+      "route_id_candidate": "mb-d16",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "7964",
+      "line_code": "MG",
+      "line_name": "MEGACABLE",
+      "route_id_candidate": "megacable",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "7965",
+      "line_code": "RUT03",
+      "line_name": "RUTA 3",
+      "route_id_candidate": "mb-r3",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": "nominal"
+    },
+    {
+      "id": "7966",
+      "line_code": "RUT02",
+      "line_name": "RUTA 2",
+      "route_id_candidate": null,
+      "static_route_exists": false,
+      "status": "R2 absent from current post-earthquake GTFS",
+      "source_service_variant": "nominal"
+    },
+    {
+      "id": "7967",
+      "line_code": "RUT01",
+      "line_name": "RUTA 1",
+      "route_id_candidate": "mb-r1",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": "nominal"
+    },
+    {
+      "id": "7977",
+      "line_code": "CONTIN",
+      "line_name": "Contingencia",
+      "route_id_candidate": null,
+      "static_route_exists": false,
+      "status": "generic contingency; no verified identity",
+      "source_service_variant": null
+    },
+    {
+      "id": "7982",
+      "line_code": "LLG",
+      "line_name": "MIRADOR DE LLANO GRANDE",
+      "route_id_candidate": "mb-llano-grande",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "7983",
+      "line_code": "Rem",
+      "line_name": "REMANSO",
+      "route_id_candidate": "mb-31",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "7984",
+      "line_code": "MOL",
+      "line_name": "MOLIVENTO",
+      "route_id_candidate": "mb-d17",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "7986",
+      "line_code": "RUT19",
+      "line_name": "MONTELIBANO",
+      "route_id_candidate": "mb-c19",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": null
+    },
+    {
+      "id": "7989",
+      "line_code": "Pcampo",
+      "line_name": "Prueba de campo",
+      "route_id_candidate": null,
+      "static_route_exists": false,
+      "status": "field test line",
+      "source_service_variant": null
+    },
+    {
+      "id": "7994",
+      "line_code": "RUT01C",
+      "line_name": "RUTA 1-CONTINGENCIA",
+      "route_id_candidate": "mb-r1",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": "contingency"
+    },
+    {
+      "id": "7995",
+      "line_code": "RUT03C",
+      "line_name": "RUTA 3-CONTINGENCIA",
+      "route_id_candidate": "mb-r3",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": "contingency"
+    },
+    {
+      "id": "7996",
+      "line_code": "RC",
+      "line_name": "RUTA CENTRO CONTINGENCIA",
+      "route_id_candidate": "mb-centro",
+      "static_route_exists": true,
+      "status": "route_family_candidate",
+      "source_service_variant": "contingency"
+    }
+  ],
+  "sampled_ordered_joins": [
+    {
+      "line_id": 7994,
+      "journey_id": 9857,
+      "route_id_candidate": "mb-r1",
+      "patterns": [
+        {
+          "trip_template": "mb-r1-0-saturday",
+          "source_count": 19,
+          "ordered_exact_matches": 18,
+          "missing_source_ids_in_static": [
+            "b18291"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18291"
+          ]
+        },
+        {
+          "trip_template": "mb-r1-1-saturday",
+          "source_count": 19,
+          "ordered_exact_matches": 1,
+          "missing_source_ids_in_static": [
+            "b18291"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18291",
+            "b18297"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": 7995,
+      "journey_id": 9859,
+      "route_id_candidate": "mb-r3",
+      "patterns": [
+        {
+          "trip_template": "mb-r3-0-saturday",
+          "source_count": 13,
+          "ordered_exact_matches": 12,
+          "missing_source_ids_in_static": [
+            "b18262"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18262"
+          ]
+        },
+        {
+          "trip_template": "mb-r3-1-saturday",
+          "source_count": 13,
+          "ordered_exact_matches": 1,
+          "missing_source_ids_in_static": [
+            "b18262"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18262"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": 7996,
+      "journey_id": 9861,
+      "route_id_candidate": "mb-centro",
+      "patterns": [
+        {
+          "trip_template": "mb-centro-saturday",
+          "source_count": 14,
+          "ordered_exact_matches": 14,
+          "missing_source_ids_in_static": [],
+          "source_ids_absent_from_trip": []
+        }
+      ]
+    },
+    {
+      "line_id": 7964,
+      "journey_id": 9756,
+      "route_id_candidate": "megacable",
+      "patterns": [
+        {
+          "trip_template": "megacable-0-saturday",
+          "source_count": 4,
+          "ordered_exact_matches": 1,
+          "missing_source_ids_in_static": [
+            "b18259",
+            "b18260",
+            "b18261"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18259",
+            "b18260",
+            "b18261"
+          ]
+        },
+        {
+          "trip_template": "megacable-1-saturday",
+          "source_count": 4,
+          "ordered_exact_matches": 1,
+          "missing_source_ids_in_static": [
+            "b18259",
+            "b18260",
+            "b18261"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18259",
+            "b18260",
+            "b18261"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": 7964,
+      "journey_id": 9757,
+      "route_id_candidate": "megacable",
+      "patterns": [
+        {
+          "trip_template": "megacable-0-saturday",
+          "source_count": 4,
+          "ordered_exact_matches": 1,
+          "missing_source_ids_in_static": [
+            "b18259",
+            "b18260",
+            "b18261"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18259",
+            "b18260",
+            "b18261"
+          ]
+        },
+        {
+          "trip_template": "megacable-1-saturday",
+          "source_count": 4,
+          "ordered_exact_matches": 1,
+          "missing_source_ids_in_static": [
+            "b18259",
+            "b18260",
+            "b18261"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18259",
+            "b18260",
+            "b18261"
+          ]
+        }
+      ]
+    },
+    {
+      "line_id": 7967,
+      "journey_id": 9762,
+      "route_id_candidate": "mb-r1",
+      "patterns": [
+        {
+          "trip_template": "mb-r1-0-saturday",
+          "source_count": 21,
+          "ordered_exact_matches": 20,
+          "missing_source_ids_in_static": [
+            "b18262"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18262"
+          ]
+        },
+        {
+          "trip_template": "mb-r1-1-saturday",
+          "source_count": 21,
+          "ordered_exact_matches": 1,
+          "missing_source_ids_in_static": [
+            "b18262"
+          ],
+          "source_ids_absent_from_trip": [
+            "b18262",
+            "b18297"
+          ]
+        }
+      ]
+    }
+  ]
+}

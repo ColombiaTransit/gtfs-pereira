@@ -1,0 +1,254 @@
+[
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7967,
+      "journey_id": 9762
+    },
+    "observed_at": "2026-12-26T16:32:46.610855-05:00",
+    "http_status": 200,
+    "sha256": "f66faa9d2dd19726ad0513b97ecf20cdfdda4309d986737ea22a2f524fcbfab8",
+    "bytes": 81,
+    "summary": {
+      "data_type": "list",
+      "items": 1,
+      "distinct_bus_ids": 1,
+      "stop_ids": [
+        "18288"
+      ],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": [
+        "bus_id",
+        "stop_id"
+      ]
+    }
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7967,
+      "journey_id": 9763
+    },
+    "observed_at": "2026-12-26T16:32:54.562794-05:00",
+    "http_status": 200,
+    "sha256": "9fc43002658195bdfac95eb511d6b021f182a978e269a4200f4e03d165df766b",
+    "bytes": 50,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    }
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7965,
+      "journey_id": 9758
+    },
+    "observed_at": "2026-12-26T16:33:00.535029-05:00",
+    "http_status": 200,
+    "sha256": "9fc43002658195bdfac95eb511d6b021f182a978e269a4200f4e03d165df766b",
+    "bytes": 50,
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    }
+  },
+  {
+    "endpoint": "line/get-line-timing",
+    "fields": {
+      "line_id": 7964,
+      "device_date": "2026-12-26",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:33:05.885098-05:00",
+    "http_status": 200,
+    "sha256": "67f22024408c480f9228ecdf1e50d135e260ac344fd8f34b4ae3d31592822179",
+    "bytes": 1472,
+    "schedule": [
+      {
+        "journey_id": "9756",
+        "schedule_time_type": "1",
+        "schedule_time": [
+          {
+            "from_time": "05:00",
+            "to_time": "22:30",
+            "each": "5"
+          }
+        ],
+        "working_weekdays": {
+          "mon": 1,
+          "tue": 1,
+          "wed": 1,
+          "thu": 1,
+          "fri": 1,
+          "sat": 1,
+          "sun": 1
+        }
+      },
+      {
+        "journey_id": "9757",
+        "schedule_time_type": "1",
+        "schedule_time": [
+          {
+            "from_time": "05:00",
+            "to_time": "22:30",
+            "each": "5"
+          }
+        ],
+        "working_weekdays": {
+          "mon": 1,
+          "tue": 1,
+          "wed": 1,
+          "thu": 1,
+          "fri": 1,
+          "sat": 1,
+          "sun": 1
+        }
+      }
+    ]
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7996,
+      "journey_id": 9861
+    },
+    "observed_at": "2026-12-26T16:33:14.089259-05:00",
+    "http_status": 200,
+    "sha256": "45d36bfae6ad1cf63b6f43c8629764be7eb982a459e8cce957c7ee5cc9229502",
+    "bytes": 209,
+    "summary": {
+      "data_type": "list",
+      "items": 5,
+      "distinct_bus_ids": 5,
+      "stop_ids": [
+        "18275",
+        "18277",
+        "20423",
+        "20425",
+        "20426"
+      ],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": [
+        "bus_id",
+        "stop_id"
+      ]
+    }
+  },
+  {
+    "endpoint": "buses/get-bus-details",
+    "fields": {
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:33:19.295417-05:00",
+    "requested_vehicle_count": 1,
+    "http_status": 200,
+    "sha256": "b71e9e99bc7c9e8774e1f02d343905b453fd0f6040a837760ade83984cda27f7",
+    "bytes": 281,
+    "summary": {
+      "data_type": "list",
+      "items": 1,
+      "distinct_bus_ids": 1,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 1,
+      "log_time_fields": 1,
+      "observed_fields": [
+        "bus_id",
+        "current_stop_id",
+        "latitude",
+        "log_time",
+        "longitude"
+      ]
+    },
+    "coordinate_checks": [
+      {
+        "zero_pair": false,
+        "regional": true
+      }
+    ]
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 7996,
+      "journey_id": 9861
+    },
+    "observed_at": "2026-12-26T16:33:48.738114-05:00",
+    "http_status": 200,
+    "sha256": "45d36bfae6ad1cf63b6f43c8629764be7eb982a459e8cce957c7ee5cc9229502",
+    "bytes": 209,
+    "summary": {
+      "data_type": "list",
+      "items": 5,
+      "distinct_bus_ids": 5,
+      "stop_ids": [
+        "18275",
+        "18277",
+        "20423",
+        "20425",
+        "20426"
+      ],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": [
+        "bus_id",
+        "stop_id"
+      ]
+    },
+    "comparison": {
+      "first_count": 5,
+      "second_count": 5,
+      "common_ids": 5,
+      "changed_stop_ids": 0,
+      "unchanged_stop_ids": 5
+    }
+  }
+]

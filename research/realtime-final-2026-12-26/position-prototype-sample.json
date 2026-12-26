@@ -1,0 +1,90 @@
+{
+  "requests": [
+    {
+      "endpoint": "line/synoptic-service",
+      "route_id_candidate": "mb-centro",
+      "observed_at": "2026-12-26T16:36:08.633309-05:00",
+      "http_status": 200,
+      "sha256": "0442ce4e4b2f16db5b1ccf31b8c68cb3eed2a73fe0d2056e4e436b76288c82e9",
+      "bytes": 209,
+      "source_vehicle_count": 5
+    },
+    {
+      "endpoint": "buses/get-bus-details",
+      "route_id_candidate": "mb-centro",
+      "observed_at": "2026-12-26T16:36:21.632222-05:00",
+      "http_status": 200,
+      "sha256": "3b9e34053da12628f014f2f204bc48727f2896c0f7e3911a08010a65873ba532",
+      "bytes": 282,
+      "matched_count": 1,
+      "immediate_gate": "eligible",
+      "distance_metres": 5.2,
+      "age_seconds": 28
+    },
+    {
+      "endpoint": "line/synoptic-service",
+      "route_id_candidate": "mb-r1",
+      "observed_at": "2026-12-26T16:36:28.977660-05:00",
+      "http_status": 200,
+      "sha256": "f45e6f2cf8587f6d31caeb15db62dff900dbfd030b0882abc2ad57f18840df96",
+      "bytes": 81,
+      "source_vehicle_count": 1
+    },
+    {
+      "endpoint": "buses/get-bus-details",
+      "route_id_candidate": "mb-r1",
+      "observed_at": "2026-12-26T16:36:41.217725-05:00",
+      "http_status": 200,
+      "sha256": "6ae33b89677df1332531c945ff78b19472da158ff5046b860ceb956c0cac4fa6",
+      "bytes": 366,
+      "matched_count": 1,
+      "immediate_gate": "eligible",
+      "distance_metres": 4.6,
+      "age_seconds": 8
+    },
+    {
+      "endpoint": "line/synoptic-service",
+      "route_id_candidate": "mb-c4",
+      "observed_at": "2026-12-26T16:36:48.500937-05:00",
+      "http_status": 200,
+      "sha256": "c22a0ab5323fcaea2c927d78b522577398c8d32ad472d8e77b5f18eaf4e1d828",
+      "bytes": 81,
+      "source_vehicle_count": 1
+    },
+    {
+      "endpoint": "buses/get-bus-details",
+      "route_id_candidate": "mb-c4",
+      "observed_at": "2026-12-26T16:36:54.104741-05:00",
+      "http_status": 200,
+      "sha256": "983a7af939e38df3f0e8c05a3f6dc243449c2c0e5f3bd3193a9d8449a6d40630",
+      "bytes": 369,
+      "matched_count": 1,
+      "immediate_gate": "eligible",
+      "distance_metres": 2.7,
+      "age_seconds": 21
+    }
+  ],
+  "prototype": {
+    "entity_count": 3,
+    "byte_count": 277,
+    "roundtrip_initialized": true,
+    "audit": [
+      {
+        "route_id": "mb-centro",
+        "result": "eligible",
+        "distance_metres": 5.2
+      },
+      {
+        "route_id": "mb-r1",
+        "result": "eligible",
+        "distance_metres": 4.6
+      },
+      {
+        "route_id": "mb-c4",
+        "result": "eligible",
+        "distance_metres": 2.7
+      }
+    ],
+    "no_raw_payload_saved": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "observed_at": "2026-12-26T16:31:02.981861-05:00",
+  "endpoint": "telephone/feed",
+  "fields": {
+    "company_id": 4257,
+    "page": 1
+  },
+  "http_status": 200,
+  "content_type": "application/rss+xml; charset=utf-8",
+  "sha256": "a7dac99acdf4f6c13913bac71af80b8be2b998b19de0ad329a39538ffcbde7d1",
+  "bytes": 1032,
+  "tag_counts": {},
+  "headings": [
+    "News Feed",
+    "Habilitado Intercambiador de cuba",
+    "Prueba 23 de nov",
+    "Prueba",
+    "Prueba app"
+  ],
+  "time_dates": [],
+  "date_tokens": [],
+  "is_empty": false
+}

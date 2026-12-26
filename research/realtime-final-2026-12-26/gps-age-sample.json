@@ -1,0 +1,51 @@
+{
+  "observations": [
+    {
+      "endpoint": "line/synoptic-service",
+      "observed_at": "2026-12-26T16:34:28.521122-05:00",
+      "http_status": 200,
+      "sha256": "c5bf8b2a0d2c3c1697a2731ba021883f998f26ed9f554bc326aa187fcd2ff5c1",
+      "bytes": 209,
+      "source_route_id": 7996,
+      "journey_id": 9861,
+      "vehicle_count": 5
+    },
+    {
+      "endpoint": "buses/get-bus-details",
+      "observed_at": "2026-12-26T16:34:37.610337-05:00",
+      "http_status": 200,
+      "sha256": "5c5205378ac29f9ead68a8e35f111828edbe0c17fc771a86d8c4a6814b880a25",
+      "bytes": 281,
+      "vehicle_id_matches_request": true,
+      "coordinate_region_valid": true,
+      "coordinate_zero_pair": false,
+      "log_time_unit_app": "Unix seconds",
+      "age_seconds": 32,
+      "time_not_future": true,
+      "fresh_within_90_seconds": true,
+      "current_stop_id": null,
+      "eta_field_present": false
+    },
+    {
+      "endpoint": "buses/get-bus-details",
+      "observed_at": "2026-12-26T16:35:04.576795-05:00",
+      "http_status": 200,
+      "sha256": "5c5205378ac29f9ead68a8e35f111828edbe0c17fc771a86d8c4a6814b880a25",
+      "bytes": 281,
+      "vehicle_id_matches_request": true,
+      "coordinate_region_valid": true,
+      "coordinate_zero_pair": false,
+      "log_time_unit_app": "Unix seconds",
+      "age_seconds": 56,
+      "time_not_future": true,
+      "fresh_within_90_seconds": true,
+      "current_stop_id": null,
+      "eta_field_present": false
+    }
+  ],
+  "comparison": {
+    "same_vehicle": true,
+    "coordinate_change_metres": 0.0,
+    "log_time_change_seconds": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "observed_at": "2026-12-26T16:31:36.593028-05:00",
+  "endpoint": "telephone/feed",
+  "fields": {
+    "company_id": 4257,
+    "page": 1
+  },
+  "http_status": 200,
+  "content_type": "application/rss+xml; charset=utf-8",
+  "sha256": "a7dac99acdf4f6c13913bac71af80b8be2b998b19de0ad329a39538ffcbde7d1",
+  "bytes": 1032,
+  "root": "rss",
+  "items": [
+    {
+      "fields": [
+        "title",
+        "description",
+        "pubDate",
+        "status"
+      ],
+      "title": "Habilitado Intercambiador de cuba",
+      "pubDate": "Wed, 25 Nov 2026 16:07:50 +0000",
+      "description_chars": 77
+    },
+    {
+      "fields": [
+        "title",
+        "description",
+        "pubDate",
+        "status"
+      ],
+      "title": "Prueba 23 de nov",
+      "pubDate": "Mon, 23 Nov 2026 18:56:26 +0000",
+      "description_chars": 23
+    },
+    {
+      "fields": [
+        "title",
+        "description",
+        "pubDate",
+        "status"
+      ],
+      "title": "Prueba",
+      "pubDate": "Thu, 12 Nov 2026 21:07:18 +0000",
+      "description_chars": 26
+    },
+    {
+      "fields": [
+        "title",
+        "description",
+        "pubDate",
+        "status"
+      ],
+      "title": "Prueba app",
+      "pubDate": "Wed, 30 Sep 2026 19:26:38 +0000",
+      "description_chars": 30
+    }
+  ]
+}
