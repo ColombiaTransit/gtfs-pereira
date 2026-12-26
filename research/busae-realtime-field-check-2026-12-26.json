@@ -1,0 +1,29 @@
+{
+  "observed_at": "2026-12-26T16:22:44.141112-05:00",
+  "http_status": 200,
+  "sha256": "627aeb7bc6eac0e43efe348206fd9145051f95ffad2e7fdb91224be7a77b2600",
+  "rows": [
+    {
+      "field_types": {
+        "bus_id": "int",
+        "plate_number": "str",
+        "bus_number": "str",
+        "capacity": "str",
+        "meters": "str",
+        "latitude": "int",
+        "longitude": "int",
+        "speed": "int",
+        "last_stop": "int",
+        "current_stop_id": "int",
+        "log_time": "int",
+        "sequence": "int",
+        "last_sanitize": "int",
+        "is_scheduled_bus": "int"
+      },
+      "latitude_valid_region": false,
+      "longitude_valid_region": false,
+      "sequence": 1,
+      "current_stop_id": 19865
+    }
+  ]
+}

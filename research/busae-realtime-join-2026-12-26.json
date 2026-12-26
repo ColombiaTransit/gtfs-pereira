@@ -1,0 +1,176 @@
+{
+  "feed_info": {
+    "feed_publisher_name": "ColombiaTransit",
+    "feed_publisher_url": "https://colombiatransit.co",
+    "feed_lang": "es",
+    "feed_start_date": "20261224",
+    "feed_end_date": "20270323",
+    "feed_version": "20261224",
+    "feed_contact_url": "https://github.com/ColombiaTransit/gtfs-pereira/issues"
+  },
+  "routes": 97,
+  "trips": 716,
+  "stops": 2107,
+  "stop_times": 56040,
+  "frequency_rows": 578,
+  "non_exact_frequency_rows": 578,
+  "joins": [
+    {
+      "route_id": "mb-c4",
+      "role": "synoptic",
+      "source_stop_id": "18444",
+      "route_exists": true,
+      "stop_exists": true,
+      "trip_stop_sequences": {
+        "mb-c4-weekday": [
+          14
+        ],
+        "mb-c4-saturday": [
+          14
+        ],
+        "mb-c4-sunday": [
+          14
+        ]
+      },
+      "ambiguous_occurrence": false
+    },
+    {
+      "route_id": "mb-c4",
+      "role": "requested",
+      "source_stop_id": "18432",
+      "route_exists": true,
+      "stop_exists": true,
+      "trip_stop_sequences": {
+        "mb-c4-weekday": [
+          2
+        ],
+        "mb-c4-saturday": [
+          2
+        ],
+        "mb-c4-sunday": [
+          2
+        ]
+      },
+      "ambiguous_occurrence": false
+    },
+    {
+      "route_id": "mb-c4",
+      "role": "current",
+      "source_stop_id": "19865",
+      "route_exists": true,
+      "stop_exists": true,
+      "trip_stop_sequences": {
+        "mb-c4-weekday": [
+          1,
+          44
+        ],
+        "mb-c4-saturday": [
+          1,
+          44
+        ],
+        "mb-c4-sunday": [
+          1,
+          44
+        ]
+      },
+      "ambiguous_occurrence": true
+    },
+    {
+      "route_id": "mb-d7",
+      "role": "synoptic",
+      "source_stop_id": "18352",
+      "route_exists": true,
+      "stop_exists": true,
+      "trip_stop_sequences": {
+        "mb-d7-weekday": [
+          2,
+          24
+        ],
+        "mb-d7-saturday": [
+          2,
+          24
+        ],
+        "mb-d7-sunday": [
+          2,
+          24
+        ]
+      },
+      "ambiguous_occurrence": true
+    },
+    {
+      "route_id": "mb-d7",
+      "role": "requested",
+      "source_stop_id": "18343",
+      "route_exists": true,
+      "stop_exists": true,
+      "trip_stop_sequences": {
+        "mb-d7-weekday": [
+          11,
+          15
+        ],
+        "mb-d7-saturday": [
+          11,
+          15
+        ],
+        "mb-d7-sunday": [
+          11,
+          15
+        ]
+      },
+      "ambiguous_occurrence": true
+    },
+    {
+      "route_id": "mb-d7",
+      "role": "current",
+      "source_stop_id": "19007",
+      "route_exists": true,
+      "stop_exists": false,
+      "trip_stop_sequences": {},
+      "ambiguous_occurrence": false
+    },
+    {
+      "route_id": "mb-c24",
+      "role": "synoptic",
+      "source_stop_id": "19787",
+      "route_exists": true,
+      "stop_exists": true,
+      "trip_stop_sequences": {
+        "mb-c24-weekday": [
+          1,
+          41
+        ],
+        "mb-c24-saturday": [
+          1,
+          41
+        ],
+        "mb-c24-sunday": [
+          1,
+          41
+        ]
+      },
+      "ambiguous_occurrence": true
+    },
+    {
+      "route_id": "mb-c24",
+      "role": "requested",
+      "source_stop_id": "19360",
+      "route_exists": true,
+      "stop_exists": true,
+      "trip_stop_sequences": {
+        "mb-c24-weekday": [
+          2,
+          40
+        ],
+        "mb-c24-saturday": [
+          2,
+          40
+        ],
+        "mb-c24-sunday": [
+          2,
+          40
+        ]
+      },
+      "ambiguous_occurrence": true
+    }
+  ]
+}
