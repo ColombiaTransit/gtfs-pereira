@@ -1,0 +1,10 @@
+{
+  "observed_at": "2026-12-26T16:30:36.487393-05:00",
+  "endpoint": "telephone/feed",
+  "fields": {
+    "company_id": 4257,
+    "page": 1
+  },
+  "http_status": 200,
+  "error": "JSONDecodeError"
+}
