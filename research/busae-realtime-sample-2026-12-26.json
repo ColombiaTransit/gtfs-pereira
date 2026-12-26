@@ -1,0 +1,203 @@
+[
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 5628,
+      "journey_id": 9261
+    },
+    "observed_at": "2026-12-26T16:21:32.150206-05:00",
+    "http_status": 200,
+    "bytes": 81,
+    "sha256": "5222dbeb80cb6bceb07f209bb833584b22b7a9e6120a026bf59fb957e193d637",
+    "summary": {
+      "data_type": "list",
+      "items": 1,
+      "distinct_bus_ids": 1,
+      "stop_ids": [
+        "18444"
+      ],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": [
+        "bus_id",
+        "stop_id"
+      ]
+    },
+    "route_id_candidate": "mb-c4"
+  },
+  {
+    "endpoint": "stops/next-bus",
+    "fields": {
+      "journey_id": 9261,
+      "stop_id": 18432,
+      "date_time": "2026-12-26 16:21:40",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:21:40.555073-05:00",
+    "http_status": 200,
+    "bytes": 291,
+    "sha256": "627aeb7bc6eac0e43efe348206fd9145051f95ffad2e7fdb91224be7a77b2600",
+    "summary": {
+      "data_type": "list",
+      "items": 1,
+      "distinct_bus_ids": 1,
+      "stop_ids": [],
+      "current_stop_ids": [
+        "19865"
+      ],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 1,
+      "log_time_fields": 1,
+      "observed_fields": [
+        "bus_id",
+        "current_stop_id",
+        "latitude",
+        "log_time",
+        "longitude",
+        "sequence"
+      ]
+    },
+    "route_id_candidate": "mb-c4"
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 5667,
+      "journey_id": 9300
+    },
+    "observed_at": "2026-12-26T16:21:52.627286-05:00",
+    "http_status": 200,
+    "bytes": 81,
+    "sha256": "2073e3067c90d2d9220d11ea1fa6c5ce32f2f5bf2e5449b78731f5f6b1a6c973",
+    "summary": {
+      "data_type": "list",
+      "items": 1,
+      "distinct_bus_ids": 1,
+      "stop_ids": [
+        "18352"
+      ],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": [
+        "bus_id",
+        "stop_id"
+      ]
+    },
+    "route_id_candidate": "mb-d7"
+  },
+  {
+    "endpoint": "stops/next-bus",
+    "fields": {
+      "journey_id": 9300,
+      "stop_id": 18343,
+      "date_time": "2026-12-26 16:21:58",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:21:58.755411-05:00",
+    "http_status": 200,
+    "bytes": 291,
+    "sha256": "01df25cdeb6fa31df54633f18c1ea3857a97813947f0ba1e9d5041bf35e906c0",
+    "summary": {
+      "data_type": "list",
+      "items": 1,
+      "distinct_bus_ids": 1,
+      "stop_ids": [],
+      "current_stop_ids": [
+        "19007"
+      ],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 1,
+      "log_time_fields": 1,
+      "observed_fields": [
+        "bus_id",
+        "current_stop_id",
+        "latitude",
+        "log_time",
+        "longitude",
+        "sequence"
+      ]
+    },
+    "route_id_candidate": "mb-d7"
+  },
+  {
+    "endpoint": "line/synoptic-service",
+    "fields": {
+      "line_id": 5648,
+      "journey_id": 9831
+    },
+    "observed_at": "2026-12-26T16:22:09.263508-05:00",
+    "http_status": 200,
+    "bytes": 113,
+    "sha256": "ba18b7e34fff57f7f6987ba2ac50e0112c20752e12c460b6c335fa65dc97c0f5",
+    "summary": {
+      "data_type": "list",
+      "items": 2,
+      "distinct_bus_ids": 2,
+      "stop_ids": [
+        "19787"
+      ],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": [
+        "bus_id",
+        "stop_id"
+      ]
+    },
+    "route_id_candidate": "mb-c24"
+  },
+  {
+    "endpoint": "stops/next-bus",
+    "fields": {
+      "journey_id": 9831,
+      "stop_id": 19360,
+      "date_time": "2026-12-26 16:22:14",
+      "lang": "es"
+    },
+    "observed_at": "2026-12-26T16:22:14.524639-05:00",
+    "http_status": 200,
+    "bytes": 45,
+    "sha256": "e73ff7c99440d897bbd58ff82ada5d6b5f74d7db6224b410d718e8a7993fca0a",
+    "summary": {
+      "data_type": "list",
+      "items": 0,
+      "distinct_bus_ids": 0,
+      "stop_ids": [],
+      "current_stop_ids": [],
+      "eta_minutes": [],
+      "eta_seconds": [],
+      "approximate": [],
+      "disabled": [],
+      "next_bus_objects": 0,
+      "coordinate_field_pairs": 0,
+      "log_time_fields": 0,
+      "observed_fields": []
+    },
+    "route_id_candidate": "mb-c24"
+  }
+]

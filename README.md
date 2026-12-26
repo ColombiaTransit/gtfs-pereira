@@ -29,6 +29,8 @@ This writes `build/gtfs-pereira.zip` from the tables in `data/`. The calendar co
 - [Headways of the city buses](research/amco_headways.csv), with the resolution
 - [Count of the Megabús buses](research/megabus_counts.csv) on 23 December 2026, with the headways made from it
 
+- [GTFS-Realtime source assessment](research/busae-realtime-2026-12-26.md), bounded Busae live probe and static identifier audit
+
 The full research of December 2026 is in the [history](https://github.com/ColombiaTransit/gtfs-pereira/tree/b6b6954).
 
 ## Next steps

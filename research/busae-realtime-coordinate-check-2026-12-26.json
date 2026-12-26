@@ -1,0 +1,14 @@
+{
+  "observed_at": "2026-12-26T16:23:29.025802-05:00",
+  "http_status": 200,
+  "sha256": "f6200b179dab56b360b39ed16dee7174b099242abeaeb8c9b9792036c397215c",
+  "rows": [
+    {
+      "coordinate_zero_pair": true,
+      "log_time_zero": false,
+      "log_time_type": "int",
+      "coordinate_region_scales": [],
+      "plausible_epoch_seconds_age_s": -14551
+    }
+  ]
+}
